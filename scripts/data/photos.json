@@ -2708,8 +2708,8 @@
  "beforeAfter": [
   {
    "slug": "porcelain-pool-deck",
-   "width": 900,
-   "height": 1200,
+   "width": 960,
+   "height": 720,
    "before": "assets/work/before-after/porcelain-pool-deck-before.webp",
    "after": "assets/work/before-after/porcelain-pool-deck-after.webp"
   }

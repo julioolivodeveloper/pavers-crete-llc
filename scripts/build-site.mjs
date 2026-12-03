@@ -14,7 +14,7 @@ import { ui } from "./i18n.mjs";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(projectRoot, "dist");
-const ASSET_VERSION = "33";
+const ASSET_VERSION = "34";
 const PREVIEW_COUNT = 9;
 const LANGS = ["en", "es"];
 
@@ -277,7 +277,7 @@ function beforeAfterSection(ctx, { extraClass = "" } = {}) {
   const { t, root } = ctx;
   const ba = t.beforeAfter;
   const pairs = [
-    { frame: "portrait", before: porcelainPair.before, after: porcelainPair.after, width: porcelainPair.width, height: porcelainPair.height },
+    { frame: "landscape", before: porcelainPair.before, after: porcelainPair.after, width: porcelainPair.width, height: porcelainPair.height },
     { frame: "landscape", before: "assets/before-after-stonework-before.jpg", after: "assets/before-after-stonework-after.jpg" },
   ];
   const articles = pairs

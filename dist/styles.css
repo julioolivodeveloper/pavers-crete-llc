@@ -4452,8 +4452,8 @@ a {
 
 .portfolio-preview {
   padding: 104px 0 110px;
-  color: #ffffff;
-  background: var(--navy);
+  color: var(--ink);
+  background: var(--paper);
 }
 
 .portfolio-preview-head {
@@ -4464,18 +4464,13 @@ a {
   gap: 40px;
 }
 
-.portfolio-preview .section-kicker {
-  color: #e8c38a;
-}
-
 .portfolio-preview-head .section-title {
   margin: 0;
-  color: #ffffff;
+  color: var(--navy);
 }
 
 .portfolio-preview-head .section-copy {
   max-width: 440px;
-  color: rgba(255, 255, 255, 0.76);
 }
 
 .portfolio-preview-grid {

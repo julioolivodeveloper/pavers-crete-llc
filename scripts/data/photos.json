@@ -2704,5 +2704,14 @@
   "F28": "assets/og/f28.jpg",
   "L11": "assets/og/l11.jpg",
   "R04": "assets/og/r04.jpg"
- }
+ },
+ "beforeAfter": [
+  {
+   "slug": "porcelain-pool-deck",
+   "width": 900,
+   "height": 1200,
+   "before": "assets/work/before-after/porcelain-pool-deck-before.webp",
+   "after": "assets/work/before-after/porcelain-pool-deck-after.webp"
+  }
+ ]
 }

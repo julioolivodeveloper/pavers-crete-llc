@@ -1,3 +1,116 @@
+const pageLang = document.documentElement.lang === "es" ? "es" : "en";
+
+const i18n = {
+  en: {
+    compareValue: (value) => `${value}% of the before photo revealed`,
+    viewerLabel: "Project photos",
+    viewOnGoogle: "View on Google",
+    contactTeam: "Contact the team",
+    faq: {
+      price: "There isn't one price for every project. Cost depends on the area, site, materials, and work involved. Call or text (843) 251-8864 to discuss an estimate.",
+      time: "The time needed depends on the project size, materials, site conditions, and scope. Contact the team with a few details to discuss scheduling.",
+      area: "Service availability depends on location. Call or text the team with your city or ZIP code and they can confirm whether they can help.",
+      process: "Start by sharing what you want to build and where. The team can talk through the site, materials, scope, and next steps for your project.",
+      reviews: "The Google review summaries mention punctuality, attention to detail, and cleanup. Use View on Google to read the original reviews.",
+      care: "Care depends on the surface and materials. Ask the team about cleanup, sealing, and maintenance for the specific work at your property.",
+      contact: "Call, text, or message Pavers' Crete LLC on WhatsApp at (843) 251-8864. Choose Contact the team below to pick an option.",
+      services: "The team builds paver patios and walkways, pool decks, natural stone and porcelain surfaces, retaining walls and steps, fire pits and outdoor kitchens, outdoor lighting, and concrete. Browse the portfolio to see each kind of work.",
+      fallback: "I don't have that detail. Contact the team at (843) 251-8864 and choose WhatsApp, text, or call to ask about your project.",
+    },
+    estimate: {
+      rates: {
+        "paver-patio": { label: "Paver patio", unit: "sq ft", market: "Published Horry County paver-hardscape range" },
+        "paver-pool-deck": { label: "Paver pool deck", unit: "sq ft", market: "Published Horry County paver-hardscape range" },
+        "paver-walkway": { label: "Paver walkway or landing", unit: "sq ft", market: "Published Horry County paver-hardscape range" },
+        "concrete-flatwork": { label: "Concrete patio or slab", unit: "sq ft", market: "Published Horry County standard patio range" },
+        "concrete-pool-deck": { label: "Concrete pool deck", unit: "sq ft", market: "Published concrete pool-deck planning range" },
+        "retaining-wall": { label: "Retaining wall", unit: "sq ft of exposed wall face", market: "Published South Carolina retaining-wall planning range" },
+      },
+      custom: {
+        "stone-porcelain": "Natural stone or porcelain",
+        "fire-kitchen": "Fire pit, fireplace, or outdoor kitchen",
+        lighting: "Outdoor lighting",
+        "steps-details": "Steps or finishing details",
+      },
+      wallDimensions: (length, height) => `${length} ft long × ${height} ft average height`,
+      surfaceDimensions: (length, width, area) => `${length} ft × ${width} ft (${area} sq ft)`,
+      defaultLocation: "Horry County, SC planning range",
+      greeting: "Hi, I used the project estimator on your website.",
+      project: "Project",
+      location: "Location",
+      heading: "Estimated project range",
+      summary: (dimensions, low, high, unit) => `${dimensions} · ${low}–${high} per ${unit}.`,
+      note: (market) => `${market}. This is a preliminary budget range, not a company quote. Site review may change it.`,
+      size: "Approximate size",
+      range: (low, high) => `Preliminary market range: ${low}–${high} (not a final quote)`,
+      customHeading: "This work needs a closer look.",
+      customSummary: "This kind of work depends on the layout, materials, and access at the property.",
+      customNote: "There is no reliable flat rate for this kind of work. Send a short description and the team can talk through the next step.",
+      details: "Project details",
+      detailsDefault: (label) => `I'd like help estimating: ${label.toLowerCase()}.`,
+      removal: "Existing surface removal may be needed",
+      siteWork: "Limited access, grading, or drainage may be involved",
+      notIncluded: (list) => ` Not included: ${list}.`,
+      siteNotes: "Site notes",
+    },
+  },
+  es: {
+    compareValue: (value) => `${value}% de la foto de antes visible`,
+    viewerLabel: "Fotos de proyectos",
+    viewOnGoogle: "Ver en Google",
+    contactTeam: "Contactar al equipo",
+    faq: {
+      price: "No hay un solo precio para todos los proyectos. El costo depende del área, el terreno, los materiales y el trabajo. Llame o envíe un mensaje al (843) 251-8864 para hablar de un presupuesto.",
+      time: "El tiempo depende del tamaño del proyecto, los materiales, las condiciones del terreno y el alcance. Contacte al equipo con algunos detalles para platicar sobre las fechas.",
+      area: "La disponibilidad depende de la ubicación. Llame o envíe un mensaje al equipo con su ciudad o código postal y le confirmarán si pueden ayudarle.",
+      process: "Empiece por contarnos qué quiere construir y dónde. El equipo puede platicar sobre el terreno, los materiales, el alcance y los siguientes pasos de su proyecto.",
+      reviews: "Los resúmenes de reseñas de Google mencionan puntualidad, atención al detalle y limpieza. Use “Ver en Google” para leer las reseñas originales.",
+      care: "El cuidado depende de la superficie y los materiales. Pregunte al equipo sobre limpieza, sellado y mantenimiento para el trabajo en su propiedad.",
+      contact: "Llame, envíe un mensaje de texto o escriba por WhatsApp a Pavers' Crete LLC al (843) 251-8864. Elija “Contactar al equipo” abajo para escoger una opción.",
+      services: "El equipo construye patios y caminos de adoquín, áreas de piscina, superficies de piedra natural y porcelanato, muros de contención y escalones, fogateros y cocinas exteriores, iluminación exterior y concreto. Vea el portafolio para conocer cada tipo de trabajo.",
+      fallback: "No tengo ese dato. Contacte al equipo al (843) 251-8864 y elija WhatsApp, mensaje de texto o llamada para preguntar sobre su proyecto.",
+    },
+    estimate: {
+      rates: {
+        "paver-patio": { label: "Patio de adoquín", unit: "pie cuadrado", market: "Rango publicado para adoquín en el condado de Horry" },
+        "paver-pool-deck": { label: "Área de piscina de adoquín", unit: "pie cuadrado", market: "Rango publicado para adoquín en el condado de Horry" },
+        "paver-walkway": { label: "Camino o descanso de adoquín", unit: "pie cuadrado", market: "Rango publicado para adoquín en el condado de Horry" },
+        "concrete-flatwork": { label: "Patio o losa de concreto", unit: "pie cuadrado", market: "Rango publicado para patios estándar en el condado de Horry" },
+        "concrete-pool-deck": { label: "Área de piscina de concreto", unit: "pie cuadrado", market: "Rango publicado para áreas de piscina de concreto" },
+        "retaining-wall": { label: "Muro de contención", unit: "pie cuadrado de cara visible del muro", market: "Rango publicado para muros de contención en Carolina del Sur" },
+      },
+      custom: {
+        "stone-porcelain": "Piedra natural o porcelanato",
+        "fire-kitchen": "Fogatero, chimenea o cocina exterior",
+        lighting: "Iluminación exterior",
+        "steps-details": "Escalones o detalles de acabado",
+      },
+      wallDimensions: (length, height) => `${length} pies de largo × ${height} pies de altura promedio`,
+      surfaceDimensions: (length, width, area) => `${length} × ${width} pies (${area} pies cuadrados)`,
+      defaultLocation: "Rango de referencia del condado de Horry, SC",
+      greeting: "Hola, usé la calculadora de proyectos de su sitio web.",
+      project: "Proyecto",
+      location: "Ubicación",
+      heading: "Rango estimado del proyecto",
+      summary: (dimensions, low, high, unit) => `${dimensions} · ${low}–${high} por ${unit}.`,
+      note: (market) => `${market}. Es un rango preliminar para presupuestar, no una cotización de la empresa. La revisión del sitio puede cambiarlo.`,
+      size: "Tamaño aproximado",
+      range: (low, high) => `Rango preliminar del mercado: ${low}–${high} (no es una cotización final)`,
+      customHeading: "Este trabajo necesita una revisión más detallada.",
+      customSummary: "Este tipo de trabajo depende del trazo, los materiales y el acceso en la propiedad.",
+      customNote: "No hay una tarifa fija confiable para este tipo de trabajo. Envíe una breve descripción y el equipo le dirá cuál es el siguiente paso.",
+      details: "Detalles del proyecto",
+      detailsDefault: (label) => `Me gustaría ayuda para estimar: ${label.toLowerCase()}.`,
+      removal: "Puede ser necesario quitar la superficie existente",
+      siteWork: "Puede haber acceso limitado, nivelación o drenaje",
+      notIncluded: (list) => ` No incluye: ${list.charAt(0).toLowerCase()}${list.slice(1).replace(/; P/g, "; p")}.`,
+      siteNotes: "Notas del sitio",
+    },
+  },
+};
+
+const text = i18n[pageLang];
+
 const header = document.querySelector("[data-header]");
 const navToggle = document.querySelector("[data-nav-toggle]");
 const nav = document.querySelector("[data-nav]");
@@ -203,7 +316,7 @@ comparisonSliders.forEach((comparison) => {
 
   const updateComparison = () => {
     comparison.style.setProperty("--compare-position", `${range.value}%`);
-    range.setAttribute("aria-valuetext", `${range.value}% of the before photo revealed`);
+    range.setAttribute("aria-valuetext", text.compareValue(range.value));
   };
 
   const updateFromPointer = (event) => {
@@ -381,35 +494,23 @@ function closeChat() {
   chatToggle.focus();
 }
 
+const faqTopics = [
+  ["price", /\b(price|pricing|cost|estimate|quote|budget|precios?|costos?|cuanto cuesta|cotizacion|presupuestos?|estimado)\b/],
+  ["time", /\b(how long|timeline|time|schedule|duration|days|weeks|cuanto tarda|cuanto tiempo|tiempos?|tarda|duracion|dias|semanas|fechas)\b/],
+  ["area", pageLang === "es" ? /\b(zonas?|ubicacion|donde|condado|ciudad|ciudades|where|service area|location)\b/ : /\b(area|areas|location|locations|serve|service area|where|zona|zonas|donde)\b/],
+  ["process", /\b(process|start|begin|first|steps|proceso|empezar|comenzar|iniciar|primer paso|pasos)\b/],
+  ["reviews", /\b(review|reviews|rating|google|resenas?|calificacion|opiniones)\b/],
+  ["care", /\b(clean|cleanup|maintenance|maintain|sealing|seal|limpieza|limpiar|mantenimiento|sellado|sellar|sellador)\b/],
+  ["contact", /\b(contact|call|text|whatsapp|phone|human|person|talk|contacto|contactar|llamar|llamada|mensaje|telefono|persona|hablar)\b/],
+  ["services", /\b(services?|pavers?|patios?|pools?|walkways?|concrete|retaining wall|steps?|install|stone|travertine|porcelain|fire ?pits?|fireplaces?|kitchens?|grill|lights?|lighting|servicios?|adoquin|adoquines|piscinas?|albercas?|caminos?|concreto|muros?|escalones|piedra|travertino|porcelanato|porcelana|fogateros?|fogatas?|chimeneas?|cocinas?|parrillas?|asador|luces|iluminacion|instalan|ofrecen)\b/],
+];
+
+const normalizeQuestion = (question) => question.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'¿?¡!]/g, "").trim();
+
 function getFaqAnswer(question) {
-  const value = question.toLowerCase().replace(/[’']/g, "").trim();
-
-  if (/\b(price|pricing|cost|estimate|quote|budget)\b/.test(value)) {
-    return "There isn't one price for every project. Cost depends on the area, site, materials, and work involved. Call or text (843) 251-8864 to discuss an estimate.";
-  }
-  if (/\b(how long|timeline|time|schedule|duration|days|weeks)\b/.test(value)) {
-    return "The time needed depends on the project size, materials, site conditions, and scope. Contact the team with a few details to discuss scheduling.";
-  }
-  if (/\b(area|areas|location|locations|serve|service area|where)\b/.test(value)) {
-    return "Service availability depends on location. Call or text the team with your city or ZIP code and they can confirm whether they can help.";
-  }
-  if (/\b(process|start|begin|first|steps)\b/.test(value)) {
-    return "Start by sharing what you want to build and where. The team can talk through the site, materials, scope, and next steps for your project.";
-  }
-  if (/\b(review|reviews|rating|google)\b/.test(value)) {
-    return "The Google review summaries mention punctuality, attention to detail, and cleanup. Use View on Google to read the original reviews.";
-  }
-  if (/\b(clean|cleanup|maintenance|maintain|sealing|seal)\b/.test(value)) {
-    return "Care depends on the surface and materials. Ask the team about cleanup, sealing, and maintenance for the specific work at your property.";
-  }
-  if (/\b(contact|call|text|whatsapp|phone|human|person|talk)\b/.test(value)) {
-    return "Call, text, or message Pavers' Crete LLC on WhatsApp at (843) 251-8864. Choose Contact the team below to pick an option.";
-  }
-  if (/\b(services?|pavers?|patios?|pools?|walkways?|concrete|retaining wall|steps?|install|stone|travertine|porcelain|fire ?pits?|fireplaces?|kitchens?|grill|lights?|lighting)\b/.test(value)) {
-    return "The team builds paver patios and walkways, pool decks, natural stone and porcelain surfaces, retaining walls and steps, fire pits and outdoor kitchens, outdoor lighting, and concrete. Browse the portfolio to see each kind of work.";
-  }
-
-  return "I don't have that detail. Contact the team at (843) 251-8864 and choose WhatsApp, text, or call to ask about your project.";
+  const value = normalizeQuestion(question);
+  const topic = faqTopics.find(([, pattern]) => pattern.test(value));
+  return text.faq[topic ? topic[0] : "fallback"];
 }
 
 function appendChatMessage(message, sender, includeReviewLink = false) {
@@ -427,14 +528,14 @@ function appendChatMessage(message, sender, includeReviewLink = false) {
       reviewLink.href = "https://www.google.com/maps?cid=13667308921485443592";
       reviewLink.target = "_blank";
       reviewLink.rel = "noopener";
-      reviewLink.textContent = "View on Google";
+      reviewLink.textContent = text.viewOnGoogle;
       article.append(reviewLink);
     }
     const contactButton = document.createElement("button");
     contactButton.className = "chat-contact-button";
     contactButton.type = "button";
     contactButton.dataset.chatContact = "";
-    contactButton.textContent = "Contact the team";
+    contactButton.textContent = text.contactTeam;
     article.append(contactButton);
   }
 
@@ -446,7 +547,8 @@ function submitChatQuestion(question) {
   const cleanQuestion = question.trim();
   if (!cleanQuestion) return;
   appendChatMessage(cleanQuestion, "user");
-  appendChatMessage(getFaqAnswer(cleanQuestion), "bot", /\b(review|reviews|rating|google)\b/i.test(cleanQuestion));
+  const asksAboutReviews = faqTopics.find(([topic]) => topic === "reviews")[1].test(normalizeQuestion(cleanQuestion));
+  appendChatMessage(getFaqAnswer(cleanQuestion), "bot", asksAboutReviews);
   if (chatSuggestions) chatSuggestions.hidden = true;
   if (chatInput) chatInput.value = "";
   if (chatInput) chatInput.focus();
@@ -491,26 +593,20 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+// Published planning rates (USD). Labels and notes come from `text.estimate`.
 const estimateRates = {
-  "paver-patio": { label: "Paver patio", low: 20, high: 40, unit: "sq ft", market: "Published Horry County paver-hardscape range" },
-  "paver-pool-deck": { label: "Paver pool deck", low: 20, high: 40, unit: "sq ft", market: "Published Horry County paver-hardscape range" },
-  "paver-walkway": { label: "Paver walkway or landing", low: 20, high: 40, unit: "sq ft", market: "Published Horry County paver-hardscape range" },
-  "concrete-flatwork": { label: "Concrete patio or slab", low: 6, high: 12, unit: "sq ft", market: "Published Horry County standard patio range" },
-  "concrete-pool-deck": { label: "Concrete pool deck", low: 6, high: 18, unit: "sq ft", market: "Published concrete pool-deck planning range" },
-  "retaining-wall": { label: "Retaining wall", low: 20, high: 60, unit: "sq ft of exposed wall face", market: "Published South Carolina retaining-wall planning range" },
-};
-
-const customEstimateLabels = {
-  "stone-porcelain": "Natural stone or porcelain",
-  "fire-kitchen": "Fire pit, fireplace, or outdoor kitchen",
-  lighting: "Outdoor lighting",
-  "steps-details": "Steps or finishing details",
+  "paver-patio": { low: 20, high: 40 },
+  "paver-pool-deck": { low: 20, high: 40 },
+  "paver-walkway": { low: 20, high: 40 },
+  "concrete-flatwork": { low: 6, high: 12 },
+  "concrete-pool-deck": { low: 6, high: 18 },
+  "retaining-wall": { low: 20, high: 60 },
 };
 
 function updateEstimateFields() {
   if (!estimateService) return;
   const service = estimateService.value;
-  const fieldType = service === "retaining-wall" ? "wall" : customEstimateLabels[service] ? "custom" : "surface";
+  const fieldType = service === "retaining-wall" ? "wall" : text.estimate.custom[service] ? "custom" : "surface";
 
   estimateFieldGroups.forEach((group) => {
     const isActive = group.dataset.estimateFields === fieldType;
@@ -523,6 +619,7 @@ function updateEstimateFields() {
 }
 
 if (estimatorForm && estimateService) {
+  const copy = text.estimate;
   const currency = new Intl.NumberFormat("en-US", {
     style: "currency",
     currency: "USD",
@@ -536,7 +633,7 @@ if (estimatorForm && estimateService) {
     event.preventDefault();
 
     const service = estimateService.value;
-    const rate = estimateRates[service];
+    const rate = estimateRates[service] ? { ...estimateRates[service], ...copy.rates[service] } : null;
     const location = estimatorForm.elements.location.value.trim();
     const removalNeeded = estimatorForm.elements.removal.checked;
     const siteWork = estimatorForm.elements.siteWork.checked;
@@ -548,49 +645,48 @@ if (estimatorForm && estimateService) {
       const length = Number(estimatorForm.elements.wallLength.value);
       const height = Number(estimatorForm.elements.wallHeight.value);
       quantity = length * height;
-      dimensions = `${length} ft long × ${height} ft average height`;
+      dimensions = copy.wallDimensions(length, height);
     } else if (rate) {
       const length = Number(estimatorForm.elements.surfaceLength.value);
       const width = Number(estimatorForm.elements.width.value);
       quantity = length * width;
-      dimensions = `${length} ft × ${width} ft (${Math.round(quantity)} sq ft)`;
+      dimensions = copy.surfaceDimensions(length, width, Math.round(quantity));
     }
 
     estimateEmpty.hidden = true;
     estimateReady.hidden = false;
 
-    const locationLabel = location || "Horry County, SC planning range";
-    let messageLines = [
-      "Hi, I used the project estimator on your website.",
-      `Project: ${rate ? rate.label : customEstimateLabels[service]}`,
-      `Location: ${locationLabel}`,
+    const messageLines = [
+      copy.greeting,
+      `${copy.project}: ${rate ? rate.label : copy.custom[service]}`,
+      `${copy.location}: ${location || copy.defaultLocation}`,
     ];
 
     if (rate) {
-      const low = quantity * rate.low;
-      const high = quantity * rate.high;
+      const low = currency.format(quantity * rate.low);
+      const high = currency.format(quantity * rate.high);
       estimateTotals.hidden = false;
-      estimateHeading.textContent = "Estimated project range";
-      estimateLow.textContent = currency.format(low);
-      estimateHigh.textContent = currency.format(high);
-      estimateSummary.textContent = `${dimensions} · ${currency.format(rate.low)}–${currency.format(rate.high)} per ${rate.unit}.`;
-      estimateNote.textContent = `${rate.market}. This is a preliminary budget range, not a company quote. Site review may change it.`;
-      messageLines.push(`Approximate size: ${dimensions}`);
-      messageLines.push(`Preliminary market range: ${currency.format(low)}–${currency.format(high)} (not a final quote)`);
+      estimateHeading.textContent = copy.heading;
+      estimateLow.textContent = low;
+      estimateHigh.textContent = high;
+      estimateSummary.textContent = copy.summary(dimensions, currency.format(rate.low), currency.format(rate.high), rate.unit);
+      estimateNote.textContent = copy.note(rate.market);
+      messageLines.push(`${copy.size}: ${dimensions}`);
+      messageLines.push(copy.range(low, high));
     } else {
       estimateTotals.hidden = true;
-      estimateHeading.textContent = "This work needs a closer look.";
-      estimateSummary.textContent = details || "This kind of work depends on the layout, materials, and access at the property.";
-      estimateNote.textContent = "There is no reliable flat rate for this kind of work. Send a short description and the team can talk through the next step.";
-      messageLines.push(`Project details: ${details || `I'd like help estimating: ${customEstimateLabels[service].toLowerCase()}.`}`);
+      estimateHeading.textContent = copy.customHeading;
+      estimateSummary.textContent = details || copy.customSummary;
+      estimateNote.textContent = copy.customNote;
+      messageLines.push(`${copy.details}: ${details || copy.detailsDefault(copy.custom[service])}`);
     }
 
     const conditions = [];
-    if (removalNeeded) conditions.push("Existing surface removal may be needed");
-    if (siteWork) conditions.push("Limited access, grading, or drainage may be involved");
+    if (removalNeeded) conditions.push(copy.removal);
+    if (siteWork) conditions.push(copy.siteWork);
     if (conditions.length) {
-      estimateNote.textContent += ` Not included: ${conditions.join("; ")}.`;
-      messageLines.push(`Site notes: ${conditions.join("; ")}`);
+      estimateNote.textContent += copy.notIncluded(conditions.join("; "));
+      messageLines.push(`${copy.siteNotes}: ${conditions.join("; ")}`);
     }
 
     contactWhatsAppLink.href = `https://wa.me/18432518864?text=${encodeURIComponent(messageLines.join("\n"))}`;
@@ -717,7 +813,7 @@ if (photoViewer) {
     const collection = trigger.closest("[data-pf-collection]");
     const triggers = collection ? Array.from(collection.querySelectorAll("[data-pf-open]")) : [trigger];
     viewerItems = triggers.map((button) => ({ src: button.dataset.src, caption: button.dataset.caption || "" }));
-    viewerLabel = collection?.dataset.pfLabel || "Project photos";
+    viewerLabel = collection?.dataset.pfLabel || text.viewerLabel;
     viewerReturnFocus = trigger;
     photoViewer.hidden = false;
     document.body.classList.add("modal-open");

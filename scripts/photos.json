@@ -1644,5 +1644,33 @@
   "F28",
   "L11",
   "R04"
+ ],
+ "beforeAfter": [
+  {
+   "slug": "porcelain-pool-deck",
+   "before": {
+    "folder": "porcelain pavers",
+    "file": "PHOTO-2026-12-03-13-23-42 29.jpg"
+   },
+   "after": {
+    "folder": "porcelain pavers",
+    "file": "PHOTO-2026-12-03-13-23-42 30.jpg"
+   },
+   "crop": [
+    69,
+    200,
+    834,
+    1220
+   ],
+   "afterScale": 0.85,
+   "afterOffset": [
+    69,
+    -26
+   ],
+   "size": [
+    900,
+    1200
+   ]
+  }
  ]
 }

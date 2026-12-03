@@ -1,28 +1,27 @@
-// Builds the generated parts of the site from scripts/site-data.mjs and scripts/data/photos.json:
-//   dist/services/*.html, dist/portfolio.html, dist/sitemap.xml, dist/robots.txt,
-//   and the marked regions of dist/index.html (<!-- build:name --> ... <!-- /build:name -->).
+// Builds every HTML page of the site, in English (dist/) and Spanish (dist/es/), from:
+//   scripts/site-data.mjs + scripts/site-data-es.mjs  (services, categories, reviews)
+//   scripts/i18n.mjs                                  (interface text)
+//   scripts/data/photos.json + scripts/captions-es.json (photos and captions)
+// The build stops with an error if any Spanish text is missing.
 // Run `python3 scripts/process-photos.py <originals>` first whenever the photo selection changes.
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import {
-  SITE_URL,
-  business,
-  galleryCategories,
-  homePhotos,
-  services,
-  redirects,
-  googleReviews,
-  facebookReels,
-} from "./site-data.mjs";
+import { SITE_URL, business, galleryCategories, homePhotos, services, redirects, googleReviews, facebookReels } from "./site-data.mjs";
+import { businessEs, galleryCategoriesEs, homePhotosEs, servicesEs, googleReviewsEs } from "./site-data-es.mjs";
+import { ui } from "./i18n.mjs";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(projectRoot, "dist");
-const ASSET_VERSION = "32";
+const ASSET_VERSION = "33";
 const PREVIEW_COUNT = 9;
+const LANGS = ["en", "es"];
+
+// ----- data -----
 
 const photoData = JSON.parse(await readFile(path.join(projectRoot, "scripts", "data", "photos.json"), "utf8"));
+const captionsEs = JSON.parse(await readFile(path.join(projectRoot, "scripts", "captions-es.json"), "utf8"));
 const photosByRef = new Map();
 const photosByCategory = new Map();
 for (const category of photoData.categories) {
@@ -30,9 +29,60 @@ for (const category of photoData.categories) {
   for (const item of category.items) photosByRef.set(item.ref, item);
 }
 for (const [ref, item] of Object.entries(photoData.extras)) photosByRef.set(ref, item);
+for (const ref of photosByRef.keys()) {
+  if (!captionsEs[ref]) throw new Error(`Missing Spanish caption for photo ${ref} in scripts/captions-es.json`);
+}
 const uniquePhotoCount = new Set(photoData.categories.flatMap((category) => category.items.map((item) => item.src))).size;
+const porcelainPair = photoData.beforeAfter?.find((pair) => pair.slug === "porcelain-pool-deck");
+if (!porcelainPair) throw new Error("scripts/data/photos.json has no porcelain-pool-deck before/after pair");
 
-const serviceBySlug = new Map(services.map((service) => [service.slug, service]));
+const NON_TEXT_KEYS = new Set(["slug", "icon", "category", "gallery", "heroImage", "detailImage", "related", "service"]);
+
+// Returns the Spanish version of an English content object, failing loudly on any missing text.
+function localize(enValue, esValue, where) {
+  if (typeof enValue === "string") {
+    if (typeof esValue !== "string" || !esValue.trim()) throw new Error(`Missing Spanish text: ${where}`);
+    return esValue;
+  }
+  if (Array.isArray(enValue)) {
+    if (!Array.isArray(esValue) || esValue.length !== enValue.length) throw new Error(`Spanish list does not match English: ${where}`);
+    return enValue.map((value, index) => localize(value, esValue[index], `${where}[${index}]`));
+  }
+  if (enValue && typeof enValue === "object") {
+    const output = {};
+    for (const [key, value] of Object.entries(enValue)) {
+      output[key] = NON_TEXT_KEYS.has(key) || value === null ? value : localize(value, esValue?.[key], `${where}.${key}`);
+    }
+    return output;
+  }
+  return enValue;
+}
+
+const content = {
+  en: {
+    business,
+    services,
+    categories: galleryCategories,
+    heroAlt: (ref) => homePhotos.heroSlides.find((slide) => slide.ref === ref).alt,
+    review: (review) => review.summary,
+    caption: (item) => item.caption,
+  },
+  es: {
+    business: { ...business, tagline: businessEs.tagline },
+    services: services.map((service) => localize(service, servicesEs[service.slug], `service ${service.slug}`)),
+    categories: galleryCategories.map((category) => localize(category, galleryCategoriesEs[category.slug], `category ${category.slug}`)),
+    heroAlt: (ref) => {
+      if (!homePhotosEs[ref]) throw new Error(`Missing Spanish alt text for hero photo ${ref}`);
+      return homePhotosEs[ref];
+    },
+    review: (review) => {
+      if (!googleReviewsEs[review.name]) throw new Error(`Missing Spanish review summary for ${review.name}`);
+      return googleReviewsEs[review.name];
+    },
+    caption: (item) => captionsEs[item.ref],
+  },
+};
+
 for (const category of galleryCategories) {
   if (!photosByCategory.has(category.slug)) throw new Error(`No photos for category ${category.slug}`);
 }
@@ -43,10 +93,27 @@ function photo(ref) {
   return item;
 }
 
+// ----- helpers -----
+
 const esc = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const pad = (value) => String(value).padStart(2, "0");
-const numberWord = (value) => ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][value] ?? String(value);
-const absolute = (relativePath) => `${SITE_URL}/${relativePath}`.replace(/\/index\.html$/, "/");
+const absolute = (sitePath) => `${SITE_URL}/${sitePath}`.replace(/\/index\.html$/, "/");
+
+// Paths for one page. `pagePath` is relative to the language root, e.g. "services/pool-decks.html".
+function pageContext(lang, pagePath) {
+  const depth = pagePath.split("/").length - 1;
+  const toSiteRoot = "../".repeat(depth + (lang === "es" ? 1 : 0));
+  return {
+    lang,
+    t: ui[lang],
+    c: content[lang],
+    root: toSiteRoot,
+    base: "../".repeat(depth),
+    pagePath,
+    sitePath: (lang === "es" ? "es/" : "") + pagePath,
+    switchHref: toSiteRoot + (lang === "es" ? "" : "es/") + pagePath,
+  };
+}
 
 function shareImage(ref) {
   const og = photoData.og[ref];
@@ -55,17 +122,21 @@ function shareImage(ref) {
   return { url: absolute(item.src), type: "image/webp", width: item.width, height: item.height };
 }
 
-function headTags({ title, description, pagePath, imageRef, imageAlt, rel }) {
+function headTags(ctx, { title, description, imageRef, imageAlt }) {
   const image = shareImage(imageRef);
-  const url = absolute(pagePath);
+  const url = absolute(ctx.sitePath);
   return `<meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="${esc(description)}" />
     <title>${esc(title)}</title>
     <link rel="canonical" href="${url}" />
+    <link rel="alternate" hreflang="en" href="${absolute(ctx.pagePath)}" />
+    <link rel="alternate" hreflang="es" href="${absolute(`es/${ctx.pagePath}`)}" />
+    <link rel="alternate" hreflang="x-default" href="${absolute(ctx.pagePath)}" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="${esc(business.name)}" />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content="${ctx.t.ogLocale}" />
+    <meta property="og:locale:alternate" content="${ctx.lang === "es" ? ui.en.ogLocale : ui.es.ogLocale}" />
     <meta property="og:url" content="${url}" />
     <meta property="og:title" content="${esc(title)}" />
     <meta property="og:description" content="${esc(description)}" />
@@ -83,79 +154,86 @@ function headTags({ title, description, pagePath, imageRef, imageAlt, rel }) {
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
-    <link rel="icon" href="${rel}assets/logo.jpg" />
-    <link rel="stylesheet" href="${rel}styles.css?v=${ASSET_VERSION}" />
+    <link rel="icon" href="${ctx.root}assets/logo.jpg" />
+    <link rel="stylesheet" href="${ctx.root}styles.css?v=${ASSET_VERSION}" />
     <script>document.documentElement.classList.add("js");</script>`;
 }
 
-function serviceMenu({ rel, currentSlug = "", indent = "          " }) {
-  return services
-    .map((service) => `${indent}<a href="${rel}services/${service.slug}.html"${service.slug === currentSlug ? ' aria-current="page"' : ""}><i class="nav-icon" data-lucide="${service.icon}" aria-hidden="true"></i><span>${esc(service.title)}</span></a>`)
+function serviceMenu(ctx, currentSlug = "") {
+  return ctx.c.services
+    .map((service) => `          <a href="${ctx.base}services/${service.slug}.html"${service.slug === currentSlug ? ' aria-current="page"' : ""}><i class="nav-icon" data-lucide="${service.icon}" aria-hidden="true"></i><span>${esc(service.title)}</span></a>`)
     .join("\n");
 }
 
-// `home` is true on index.html, where section links stay on the page.
-function siteHeader({ rel, home = false, current = "", currentService = "" }) {
-  const page = home ? "" : `${rel}index.html`;
-  const portfolioCurrent = current === "portfolio" ? ' aria-current="page"' : "";
+// `current` is "home", "portfolio", or "service". On the home page, section links stay on the page.
+function siteHeader(ctx, { current, currentService = "" }) {
+  const { t, c } = ctx;
+  const page = current === "home" ? "" : `${ctx.base}index.html`;
+  const reviewsHref = current === "home" ? "#reviews" : "#reviews";
+  const otherLang = ctx.lang === "es" ? "en" : "es";
   return `<header class="site-header" data-header>
-      <a class="brand" href="${page}#home" aria-label="${esc(business.name)} home">
-        <img class="brand-mark" src="${rel}assets/logo.jpg" alt="" aria-hidden="true" />
+      <a class="brand" href="${page}#home" aria-label="${esc(t.nav.home(business.name))}">
+        <img class="brand-mark" src="${ctx.root}assets/logo.jpg" alt="" aria-hidden="true" />
         <span>
           <strong>${esc(business.name)}</strong>
-          <small>${esc(business.tagline)}</small>
+          <small>${esc(c.business.tagline)}</small>
         </span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+      <a class="lang-switch" href="${ctx.switchHref}" hreflang="${otherLang}" lang="${otherLang}" aria-label="${esc(t.switchAria)}"><i data-lucide="globe" aria-hidden="true"></i><span>${esc(t.switchLabel)}</span></a>
+
+      <button class="nav-toggle" type="button" aria-label="${esc(t.nav.openMenu)}" aria-expanded="false" data-nav-toggle>
         <i data-lucide="menu"></i>
       </button>
 
-      <nav class="main-nav" data-nav aria-label="Main navigation">
-        <a href="${page}#about"><i class="nav-icon" data-lucide="info" aria-hidden="true"></i><span>About</span></a>
-        <a class="nav-services-link" href="${page}#services"><i class="nav-icon" data-lucide="blocks" aria-hidden="true"></i><span>Services</span></a>
+      <nav class="main-nav" data-nav aria-label="${esc(t.nav.mainNav)}">
+        <a href="${page}#about"><i class="nav-icon" data-lucide="info" aria-hidden="true"></i><span>${esc(t.nav.about)}</span></a>
+        <a class="nav-services-link" href="${page}#services"><i class="nav-icon" data-lucide="blocks" aria-hidden="true"></i><span>${esc(t.nav.services)}</span></a>
         <button class="nav-services-toggle" type="button" aria-expanded="false" aria-controls="mobile-service-menu" data-services-toggle>
-          <i class="nav-icon" data-lucide="blocks" aria-hidden="true"></i><span>Services</span><i class="nav-chevron" data-lucide="chevron-down" aria-hidden="true"></i>
+          <i class="nav-icon" data-lucide="blocks" aria-hidden="true"></i><span>${esc(t.nav.services)}</span><i class="nav-chevron" data-lucide="chevron-down" aria-hidden="true"></i>
         </button>
         <div class="nav-service-submenu" id="mobile-service-menu" data-services-menu hidden>
-${serviceMenu({ rel, currentSlug: currentService })}
+${serviceMenu(ctx, currentService)}
         </div>
-        <a href="${page}#process"><i class="nav-icon" data-lucide="list-checks" aria-hidden="true"></i><span>Process</span></a>
-        <a href="${rel}portfolio.html"${portfolioCurrent}><i class="nav-icon" data-lucide="images" aria-hidden="true"></i><span>Portfolio</span></a>
-        <a href="${current === "portfolio" || current === "service" ? "#reviews" : `${page}#reviews`}"><i class="nav-icon" data-lucide="star" aria-hidden="true"></i><span>Reviews</span></a>
-        <button class="nav-cta contact-trigger" type="button"><i class="nav-icon" data-lucide="message-circle" aria-hidden="true"></i><span>Contact</span></button>
+        <a href="${page}#process"><i class="nav-icon" data-lucide="list-checks" aria-hidden="true"></i><span>${esc(t.nav.process)}</span></a>
+        <a href="${ctx.base}portfolio.html"${current === "portfolio" ? ' aria-current="page"' : ""}><i class="nav-icon" data-lucide="images" aria-hidden="true"></i><span>${esc(t.nav.portfolio)}</span></a>
+        <a href="${reviewsHref}"><i class="nav-icon" data-lucide="star" aria-hidden="true"></i><span>${esc(t.nav.reviews)}</span></a>
+        <button class="nav-cta contact-trigger" type="button"><i class="nav-icon" data-lucide="message-circle" aria-hidden="true"></i><span>${esc(t.nav.contact)}</span></button>
       </nav>
     </header>`;
 }
 
-function photoTile(item, { featured = false, rel = "" } = {}) {
+function photoTile(ctx, item, { featured = false } = {}) {
+  const caption = esc(ctx.c.caption(item));
   const image = featured
-    ? `<img src="${rel}${item.src}" width="${item.width}" height="${item.height}" alt="${esc(item.caption)}" loading="lazy" decoding="async" />`
-    : `<img src="${rel}${item.thumb}" width="${item.thumbWidth}" height="${item.thumbHeight}" alt="${esc(item.caption)}" loading="lazy" decoding="async" />`;
-  return `<li class="pf-item${featured ? " is-featured" : ""}"><button class="pf-tile" type="button" data-pf-open data-src="${rel}${item.src}" data-caption="${esc(item.caption)}">${image}<span class="pf-tile-caption" aria-hidden="true">${esc(item.caption)}</span></button></li>`;
+    ? `<img src="${ctx.root}${item.src}" width="${item.width}" height="${item.height}" alt="${caption}" loading="lazy" decoding="async" />`
+    : `<img src="${ctx.root}${item.thumb}" width="${item.thumbWidth}" height="${item.thumbHeight}" alt="${caption}" loading="lazy" decoding="async" />`;
+  return `<li class="pf-item${featured ? " is-featured" : ""}"><button class="pf-tile" type="button" data-pf-open data-src="${ctx.root}${item.src}" data-caption="${caption}">${image}<span class="pf-tile-caption" aria-hidden="true">${caption}</span></button></li>`;
 }
 
-function reviewsSection({ id = "reviews", titleId, title, copy, extraClass = "" }) {
+function reviewsSection(ctx, { variant, titleId, extraClass = "" }) {
+  const { t } = ctx;
+  const copy = t.reviews[variant];
   const cards = googleReviews
-    .map((review) => `<article class="review-card reveal" data-review-slide><div class="stars" aria-label="5 star review">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>${esc(review.summary)}</p><footer>${esc(review.name)} <span>Google review summary</span></footer></article>`)
+    .map((review) => `<article class="review-card reveal" data-review-slide><div class="stars" aria-label="${esc(t.reviews.stars)}">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>${esc(ctx.c.review(review))}</p><footer>${esc(review.name)} <span>${esc(t.reviews.summary)}</span></footer></article>`)
     .join("\n            ");
-  return `<section class="reviews section-shell${extraClass}" id="${id}" aria-labelledby="${titleId}">
+  return `<section class="reviews section-shell${extraClass}" id="reviews" aria-labelledby="${titleId}">
         <div class="review-head">
           <div>
-            <p class="section-kicker reveal">Google Reviews</p>
-            <h2 class="section-title reveal" id="${titleId}">${esc(title)}</h2>
-            <p class="section-copy reveal">${esc(copy)}</p>
+            <p class="section-kicker reveal">${esc(t.reviews.kicker)}</p>
+            <h2 class="section-title reveal" id="${titleId}">${esc(copy.title)}</h2>
+            <p class="section-copy reveal">${esc(copy.copy)}</p>
           </div>
           <div class="review-actions">
-            <div class="review-carousel-controls" role="group" aria-label="Review carousel controls">
+            <div class="review-carousel-controls" role="group" aria-label="${esc(t.reviews.controls)}">
               <span class="review-count" data-review-count aria-live="polite">01-03 / ${pad(googleReviews.length)}</span>
-              <button class="review-arrow" type="button" data-review-prev aria-label="Previous reviews" title="Previous reviews" disabled><i data-lucide="arrow-left"></i></button>
-              <button class="review-arrow" type="button" data-review-next aria-label="Next reviews" title="Next reviews"><i data-lucide="arrow-right"></i></button>
+              <button class="review-arrow" type="button" data-review-prev aria-label="${esc(t.reviews.prev)}" title="${esc(t.reviews.prev)}" disabled><i data-lucide="arrow-left"></i></button>
+              <button class="review-arrow" type="button" data-review-next aria-label="${esc(t.reviews.next)}" title="${esc(t.reviews.next)}"><i data-lucide="arrow-right"></i></button>
             </div>
-            <a class="google-btn reveal" href="${business.googleProfile}" target="_blank" rel="noopener"><i data-lucide="external-link"></i>View on Google</a>
+            <a class="google-btn reveal" href="${business.googleProfile}" target="_blank" rel="noopener"><i data-lucide="external-link"></i>${esc(t.reviews.viewOnGoogle)}</a>
           </div>
         </div>
-        <div class="review-viewport" data-review-viewport role="region" aria-label="${esc(business.name)} customer reviews carousel" tabindex="0">
+        <div class="review-viewport" data-review-viewport role="region" aria-label="${esc(t.reviews.carousel(business.name))}" tabindex="0">
           <div class="review-grid review-track" data-review-track>
             ${cards}
           </div>
@@ -163,29 +241,30 @@ function reviewsSection({ id = "reviews", titleId, title, copy, extraClass = "" 
       </section>`;
 }
 
-function videosSection() {
+function videosSection(ctx) {
+  const { t } = ctx;
   const slides = facebookReels
     .map((id, index) => {
       const number = pad(index + 1);
       const embed = `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(`https://www.facebook.com/reel/${id}/`)}&amp;show_text=false&amp;width=267`;
-      return `<article class="reel-slide"><div class="reel-frame"><iframe loading="lazy" title="${esc(business.name)} Facebook Reel ${number}" src="${embed}" width="267" height="475" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="reel-meta"><span class="reel-index">${number}</span><a class="reel-link" href="https://www.facebook.com/reel/${id}" target="_blank" rel="noopener noreferrer" aria-label="Open Facebook Reel ${number}"><span>Open on Facebook</span><i data-lucide="external-link"></i></a></div></article>`;
+      return `<article class="reel-slide"><div class="reel-frame"><iframe loading="lazy" title="${esc(t.videos.reelTitle(business.name, number))}" src="${embed}" width="267" height="475" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="reel-meta"><span class="reel-index">${number}</span><a class="reel-link" href="https://www.facebook.com/reel/${id}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t.videos.openAria(number))}"><span>${esc(t.videos.open)}</span><i data-lucide="external-link"></i></a></div></article>`;
     })
     .join("\n              ");
   return `<section class="videos-section" id="videos" aria-labelledby="videos-title">
         <div class="section-shell">
           <div class="video-carousel-head">
             <div class="video-head-copy">
-              <p class="section-kicker reveal">From Our Job Sites</p>
-              <h2 class="section-title reveal" id="videos-title">Project videos from Facebook.</h2>
-              <p class="section-copy reveal">Browse videos shared by ${esc(business.name)}. If a reel cannot be embedded, open it on Facebook.</p>
+              <p class="section-kicker reveal">${esc(t.videos.kicker)}</p>
+              <h2 class="section-title reveal" id="videos-title">${esc(t.videos.title)}</h2>
+              <p class="section-copy reveal">${esc(t.videos.copy(business.name))}</p>
             </div>
-            <div class="video-carousel-controls" role="group" aria-label="Video carousel controls">
+            <div class="video-carousel-controls" role="group" aria-label="${esc(t.videos.controls)}">
               <span class="video-count" data-video-count aria-live="polite">01-04 / ${pad(facebookReels.length)}</span>
-              <button class="video-arrow" type="button" data-video-prev aria-label="Previous videos" title="Previous videos" disabled><i data-lucide="arrow-left"></i></button>
-              <button class="video-arrow" type="button" data-video-next aria-label="Next videos" title="Next videos"><i data-lucide="arrow-right"></i></button>
+              <button class="video-arrow" type="button" data-video-prev aria-label="${esc(t.videos.prev)}" title="${esc(t.videos.prev)}" disabled><i data-lucide="arrow-left"></i></button>
+              <button class="video-arrow" type="button" data-video-next aria-label="${esc(t.videos.next)}" title="${esc(t.videos.next)}"><i data-lucide="arrow-right"></i></button>
             </div>
           </div>
-          <div class="video-viewport" data-video-viewport role="region" aria-label="${esc(business.name)} video carousel" tabindex="0">
+          <div class="video-viewport" data-video-viewport role="region" aria-label="${esc(t.videos.carousel(business.name))}" tabindex="0">
             <div class="video-track" data-video-track>
               ${slides}
             </div>
@@ -194,141 +273,153 @@ function videosSection() {
       </section>`;
 }
 
-function beforeAfterSection({ extraClass = "" } = {}) {
-  return `<section class="before-after-section${extraClass}" id="before-after" aria-labelledby="before-after-title">
+function beforeAfterSection(ctx, { extraClass = "" } = {}) {
+  const { t, root } = ctx;
+  const ba = t.beforeAfter;
+  const pairs = [
+    { frame: "portrait", before: porcelainPair.before, after: porcelainPair.after, width: porcelainPair.width, height: porcelainPair.height },
+    { frame: "landscape", before: "assets/before-after-stonework-before.jpg", after: "assets/before-after-stonework-after.jpg" },
+  ];
+  const articles = pairs
+    .map((pair, index) => {
+      const text = ba.projects[index];
+      const size = pair.width ? ` width="${pair.width}" height="${pair.height}"` : "";
+      return `<article class="before-after-project reveal">
+            <div class="comparison-frame comparison-frame-${pair.frame}" data-comparison style="--compare-position: 50%">
+              <img class="comparison-after-image" src="${root}${pair.after}"${size} alt="${esc(text.afterAlt)}" loading="lazy" />
+              <div class="comparison-before-layer"><img src="${root}${pair.before}"${size} alt="${esc(text.beforeAlt)}" loading="lazy" /></div>
+              <span class="comparison-label comparison-label-before">${esc(ba.before)}</span>
+              <span class="comparison-label comparison-label-after">${esc(ba.after)}</span>
+              <span class="comparison-divider" aria-hidden="true"><span><i data-lucide="arrow-left-right"></i></span></span>
+              <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="${esc(text.range)}" data-comparison-range />
+            </div>
+            <div class="comparison-copy">
+              <div class="comparison-title-row"><span>${pad(index + 1)}</span><h3>${esc(text.title)}</h3></div>
+              <p>${esc(text.copy)}</p>
+            </div>
+          </article>`;
+    })
+    .join("\n          ");
+  return `<section class="before-after-section portfolio-before-after${extraClass}" id="before-after" aria-labelledby="before-after-title">
         <div class="before-after-head">
           <div>
-            <p class="section-kicker reveal">Project Transformations</p>
-            <h2 class="section-title reveal" id="before-after-title">Compare the project photos.</h2>
+            <p class="section-kicker reveal">${esc(ba.kicker)}</p>
+            <h2 class="section-title reveal" id="before-after-title">${esc(ba.title)}</h2>
           </div>
-          <p class="section-copy reveal">Drag the divider to compare the two views in each pair. The first shows a walkway in daylight and after dark; the second follows stonework from construction to completion.</p>
+          <p class="section-copy reveal">${esc(ba.copy)}</p>
         </div>
         <div class="before-after-grid">
-          <article class="before-after-project reveal">
-            <div class="comparison-frame comparison-frame-portrait" data-comparison style="--compare-position: 50%">
-              <img class="comparison-after-image" src="assets/before-after-walkway-after.jpg" alt="Paver walkway illuminated by landscape lights at dusk" loading="lazy" />
-              <div class="comparison-before-layer"><img src="assets/before-after-walkway-before.jpg" alt="Paver walkway and landscape in daylight" loading="lazy" /></div>
-              <span class="comparison-label comparison-label-before">Before</span>
-              <span class="comparison-label comparison-label-after">After</span>
-              <span class="comparison-divider" aria-hidden="true"><span><i data-lucide="arrow-left-right"></i></span></span>
-              <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Reveal the before photo of the paver walkway by moving right; reveal the after photo by moving left" data-comparison-range />
-            </div>
-            <div class="comparison-copy">
-              <div class="comparison-title-row"><span>01</span><h3>Paver Walkway &amp; Lighting</h3></div>
-              <p>The same path is shown in daylight and with the landscape lights on after dusk.</p>
-            </div>
-          </article>
-          <article class="before-after-project reveal">
-            <div class="comparison-frame comparison-frame-landscape" data-comparison style="--compare-position: 50%">
-              <img class="comparison-after-image" src="assets/before-after-stonework-after.jpg" alt="Completed residential exterior with finished entry stonework" loading="lazy" />
-              <div class="comparison-before-layer"><img src="assets/before-after-stonework-before.jpg" alt="Residential stonework during construction" loading="lazy" /></div>
-              <span class="comparison-label comparison-label-before">Before</span>
-              <span class="comparison-label comparison-label-after">After</span>
-              <span class="comparison-divider" aria-hidden="true"><span><i data-lucide="arrow-left-right"></i></span></span>
-              <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Reveal the before photo of the residential stonework by moving right; reveal the after photo by moving left" data-comparison-range />
-            </div>
-            <div class="comparison-copy">
-              <div class="comparison-title-row"><span>02</span><h3>Residential Stonework</h3></div>
-              <p>Compare the stonework during construction with the completed exterior.</p>
-            </div>
-          </article>
+          ${articles}
         </div>
       </section>`;
 }
 
-function contactBand({ kicker, title, copy, extraClass = "" }) {
-  return `<section class="contact-band${extraClass}" id="contact">
+function contactBand(ctx, variant) {
+  const copy = ctx.t.contactBand[variant];
+  return `<section class="contact-band" id="contact">
         <div class="contact-bg"></div>
         <div class="section-shell contact-content">
-          <p class="section-kicker reveal">${esc(kicker)}</p>
-          <h2 class="section-title reveal">${esc(title)}</h2>
-          <p class="section-copy reveal">${esc(copy)}</p>
-          <button class="primary-btn contact-trigger reveal" type="button"><i data-lucide="message-circle"></i>Contact ${esc(business.name)}</button>
+          <p class="section-kicker reveal">${esc(copy.kicker)}</p>
+          <h2 class="section-title reveal">${esc(copy.title)}</h2>
+          <p class="section-copy reveal">${esc(copy.copy)}</p>
+          <button class="primary-btn contact-trigger reveal" type="button"><i data-lucide="message-circle"></i>${esc(ctx.t.contactBand.button(business.name))}</button>
         </div>
       </section>`;
 }
 
-function pageFooter(rel) {
+function pageFooter(ctx) {
   return `<footer class="site-footer">
       <div class="footer-inner">
-        <a class="brand footer-brand" href="${rel}index.html#home" aria-label="${esc(business.name)} home">
-          <img class="brand-mark" src="${rel}assets/logo.jpg" alt="" aria-hidden="true" />
-          <span><strong>${esc(business.name)}</strong><small>${esc(business.tagline)}</small></span>
+        <a class="brand footer-brand" href="${ctx.base}index.html#home" aria-label="${esc(ctx.t.nav.home(business.name))}">
+          <img class="brand-mark" src="${ctx.root}assets/logo.jpg" alt="" aria-hidden="true" />
+          <span><strong>${esc(business.name)}</strong><small>${esc(ctx.c.business.tagline)}</small></span>
         </a>
         <button class="footer-contact contact-trigger" type="button"><i data-lucide="phone"></i>${esc(business.phoneDisplay)}</button>
       </div>
     </footer>`;
 }
 
-function overlays(rel, inputId) {
-  return `<button class="chat-launcher" type="button" aria-label="Ask a question" aria-expanded="false" aria-controls="faq-chat" data-chat-toggle><i data-lucide="messages-square"></i><span>Ask a question</span></button>
+function overlays(ctx) {
+  const { t } = ctx;
+  const suggestions = t.chat.suggestions.map(([label, question]) => `<button type="button" data-chat-question="${esc(question)}">${esc(label)}</button>`).join("\n          ");
+  return `<button class="chat-launcher" type="button" aria-label="${esc(t.chat.launcher)}" aria-expanded="false" aria-controls="faq-chat" data-chat-toggle><i data-lucide="messages-square"></i><span>${esc(t.chat.launcher)}</span></button>
 
-    <section class="faq-chat" id="faq-chat" aria-label="Frequently asked questions assistant" aria-hidden="true" data-chat-panel>
+    <section class="faq-chat" id="faq-chat" aria-label="${esc(t.chat.panel)}" aria-hidden="true" data-chat-panel>
       <header class="chat-header">
         <span class="chat-avatar" aria-hidden="true"><i data-lucide="message-circle"></i></span>
-        <div class="chat-heading"><strong>Project Questions</strong><span><i></i>Quick answers</span></div>
-        <button class="chat-close" type="button" aria-label="Close assistant" data-chat-close><i data-lucide="x"></i></button>
+        <div class="chat-heading"><strong>${esc(t.chat.title)}</strong><span><i></i>${esc(t.chat.status)}</span></div>
+        <button class="chat-close" type="button" aria-label="${esc(t.chat.close)}" data-chat-close><i data-lucide="x"></i></button>
       </header>
       <div class="chat-log" role="log" aria-live="polite" aria-relevant="additions" data-chat-log>
-        <article class="chat-message is-bot"><p>Hi! Ask about services, estimates, timing, or service areas. For details about your property, I can connect you with the team.</p></article>
-        <div class="chat-suggestions" data-chat-suggestions aria-label="Popular questions">
-          <button type="button" data-chat-question="What services do you offer?">Services</button>
-          <button type="button" data-chat-question="How can I get an estimate?">Estimates</button>
-          <button type="button" data-chat-question="How long does a project take?">Timing</button>
-          <button type="button" data-chat-question="What areas do you serve?">Service area</button>
+        <article class="chat-message is-bot"><p>${esc(t.chat.greeting)}</p></article>
+        <div class="chat-suggestions" data-chat-suggestions aria-label="${esc(t.chat.suggestionsAria)}">
+          ${suggestions}
         </div>
       </div>
       <form class="chat-composer" data-chat-form>
-        <label class="visually-hidden" for="${inputId}">Ask a question</label>
-        <input id="${inputId}" name="question" type="text" placeholder="Type your question..." autocomplete="off" data-chat-input />
-        <button type="submit" aria-label="Send question"><i data-lucide="arrow-up"></i></button>
+        <label class="visually-hidden" for="chat-question">${esc(t.chat.inputLabel)}</label>
+        <input id="chat-question" name="question" type="text" placeholder="${esc(t.chat.placeholder)}" autocomplete="off" data-chat-input />
+        <button type="submit" aria-label="${esc(t.chat.send)}"><i data-lucide="arrow-up"></i></button>
       </form>
-      <div class="chat-contact-row"><span>Rather talk with someone?</span><button type="button" data-chat-contact>Contact the team</button></div>
+      <div class="chat-contact-row"><span>${esc(t.chat.talk)}</span><button type="button" data-chat-contact>${esc(t.chat.contactTeam)}</button></div>
     </section>
 
     <div class="contact-modal" data-modal aria-hidden="true">
       <div class="modal-backdrop" data-close-modal></div>
       <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
-        <button class="modal-close" type="button" aria-label="Close contact options" data-close-modal><i data-lucide="x"></i></button>
-        <p class="section-kicker">Contact Options</p>
-        <h2 id="contact-modal-title">Reach ${esc(business.name)}</h2>
-        <p class="modal-copy">No form to fill out. Choose call, text, or WhatsApp and tell the team what you are planning. Reach ${esc(business.name)} at ${esc(business.phoneDisplay)}.</p>
+        <button class="modal-close" type="button" aria-label="${esc(t.modal.close)}" data-close-modal><i data-lucide="x"></i></button>
+        <p class="section-kicker">${esc(t.modal.kicker)}</p>
+        <h2 id="contact-modal-title">${esc(t.modal.title(business.name))}</h2>
+        <p class="modal-copy">${esc(t.modal.copy(business.name, business.phoneDisplay))}</p>
         <div class="modal-actions">
-          <a href="tel:${business.phoneE164}"><i data-lucide="phone-call"></i>Call</a>
-          <a href="sms:${business.phoneE164}"><i data-lucide="message-square"></i>Text</a>
-          <a href="${business.whatsapp}" target="_blank" rel="noopener" data-contact-whatsapp><i data-lucide="send"></i>WhatsApp</a>
+          <a href="tel:${business.phoneE164}"><i data-lucide="phone-call"></i>${esc(t.modal.call)}</a>
+          <a href="sms:${business.phoneE164}"><i data-lucide="message-square"></i>${esc(t.modal.text)}</a>
+          <a href="${business.whatsapp}" target="_blank" rel="noopener" data-contact-whatsapp><i data-lucide="send"></i>${esc(t.modal.whatsapp)}</a>
         </div>
       </section>
     </div>
 
-${lightboxMarkup()}
-
-    <script src="${rel}assets/lucide.min.js"></script>
-    <script src="${rel}script.js?v=${ASSET_VERSION}"></script>`;
-}
-
-function lightboxMarkup() {
-  return `    <div class="pf-lightbox" data-pf-lightbox role="dialog" aria-modal="true" aria-label="Project photo viewer" hidden>
+    <div class="pf-lightbox" data-pf-lightbox role="dialog" aria-modal="true" aria-label="${esc(t.lightbox.dialog)}" hidden>
       <div class="pf-lightbox-bar">
         <p class="pf-lightbox-count" data-pf-count aria-live="polite"></p>
-        <button class="pf-lightbox-close" type="button" aria-label="Close photo viewer" data-pf-close><i data-lucide="x"></i></button>
+        <button class="pf-lightbox-close" type="button" aria-label="${esc(t.lightbox.close)}" data-pf-close><i data-lucide="x"></i></button>
       </div>
-      <button class="pf-lightbox-nav is-prev" type="button" aria-label="Previous photo" data-pf-prev><i data-lucide="chevron-left"></i></button>
+      <button class="pf-lightbox-nav is-prev" type="button" aria-label="${esc(t.lightbox.prev)}" data-pf-prev><i data-lucide="chevron-left"></i></button>
       <figure class="pf-lightbox-stage" data-pf-stage>
         <img alt="" data-pf-image />
         <figcaption data-pf-caption></figcaption>
       </figure>
-      <button class="pf-lightbox-nav is-next" type="button" aria-label="Next photo" data-pf-next><i data-lucide="chevron-right"></i></button>
-    </div>`;
+      <button class="pf-lightbox-nav is-next" type="button" aria-label="${esc(t.lightbox.next)}" data-pf-next><i data-lucide="chevron-right"></i></button>
+    </div>
+
+    <script src="${ctx.root}assets/lucide.min.js"></script>
+    <script src="${ctx.root}script.js?v=${ASSET_VERSION}"></script>`;
 }
 
-function renderServicePage(service) {
-  const rel = "../";
+function htmlPage(ctx, { head, bodyClass, body }) {
+  return `<!doctype html>
+<html lang="${ctx.t.htmlLang}">
+  <head>
+    ${head}
+  </head>
+  <body${bodyClass ? ` class="${bodyClass}"` : ""}>
+    ${body}
+  </body>
+</html>
+`;
+}
+
+// ----- pages -----
+
+function renderServicePage(lang, slug) {
+  const ctx = pageContext(lang, `services/${slug}.html`);
+  const { t, c } = ctx;
+  const s = t.service;
+  const service = c.services.find((item) => item.slug === slug);
   const title = esc(service.title);
   const hero = photo(service.heroImage);
   const detail = photo(service.detailImage);
   const galleryItems = service.category ? photosByCategory.get(service.category) : service.gallery.map(photo);
-  const galleryCount = galleryItems.length;
   const hasPortfolio = Boolean(service.category);
   const bullets = service.bullets.map((item) => `<li><i data-lucide="check" aria-hidden="true"></i><span>${esc(item)}</span></li>`).join("\n            ");
   const proofPoints = service.proofPoints.map((item) => `<span><i data-lucide="check" aria-hidden="true"></i>${esc(item)}</span>`).join("\n          ");
@@ -336,38 +427,32 @@ function renderServicePage(service) {
   const planningItems = service.planningItems.map((item, index) => `<article class="service-planning-item reveal"><span>${pad(index + 1)}</span><div><h3>${esc(item.title)}</h3><p>${esc(item.body)}</p></div></article>`).join("\n            ");
   const faqs = service.faqs.map((faq) => `<details class="service-faq-item"><summary><span>${esc(faq.question)}</span><i data-lucide="plus" aria-hidden="true"></i></summary><p>${esc(faq.answer)}</p></details>`).join("\n            ");
   const relatedLinks = service.related
-    .map((slug) => serviceBySlug.get(slug))
+    .map((relatedSlug) => c.services.find((item) => item.slug === relatedSlug))
     .map((item) => `
             <a class="service-related-link" href="./${item.slug}.html">
               <span>${esc(item.title)}</span><i data-lucide="arrow-up-right" aria-hidden="true"></i>
             </a>`)
     .join("");
-  const tiles = galleryItems.map((item, index) => photoTile(item, { featured: hasPortfolio && index === 0, rel })).join("\n            ");
+  const tiles = galleryItems.map((item, index) => photoTile(ctx, item, { featured: hasPortfolio && index === 0 })).join("\n            ");
   const galleryAction = hasPortfolio
-    ? `<a class="pf-more-btn reveal" href="../portfolio.html#${service.category}">See all ${galleryCount} photos in the portfolio <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>`
-    : `<a class="pf-more-btn reveal" href="../portfolio.html">Browse the full portfolio <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>`;
+    ? `<a class="pf-more-btn reveal" href="../portfolio.html#${service.category}">${esc(s.seeAll(galleryItems.length))} <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>`
+    : `<a class="pf-more-btn reveal" href="../portfolio.html">${esc(s.browseAll)} <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>`;
 
-  return `<!doctype html>
-<html lang="en">
-  <head>
-    ${headTags({ title: `${service.title} | ${business.name}`, description: service.description, pagePath: `services/${service.slug}.html`, imageRef: service.heroImage, imageAlt: service.heroAlt, rel })}
-  </head>
-  <body class="service-detail-page">
-    ${siteHeader({ rel, current: "service", currentService: service.slug })}
+  const body = `${siteHeader(ctx, { current: "service", currentService: slug })}
 
     <main>
-      <section class="service-page-hero" style="--service-page-image: url('../${hero.src}')" aria-label="${title}">
+      <section class="service-page-hero" style="--service-page-image: url('${ctx.root}${hero.src}')" aria-label="${title}">
         <div class="service-page-hero-inner section-shell">
-          <p class="service-page-kicker reveal">${esc(business.name)} Services</p>
+          <p class="service-page-kicker reveal">${esc(s.kicker(business.name))}</p>
           <h1 class="service-page-title reveal">${title}</h1>
           <p class="service-page-lead reveal">${esc(service.lead)}</p>
           <div class="service-page-actions reveal">
-            <button class="primary-btn contact-trigger" type="button"><i data-lucide="message-circle"></i>Discuss Your Project</button>
-            <a class="secondary-btn" href="#project-photos"><i data-lucide="images"></i>See Project Photos</a>
+            <button class="primary-btn contact-trigger" type="button"><i data-lucide="message-circle"></i>${esc(s.discuss)}</button>
+            <a class="secondary-btn" href="#project-photos"><i data-lucide="images"></i>${esc(s.seePhotos)}</a>
           </div>
-          <nav class="service-breadcrumb" aria-label="Breadcrumb">
-            <a href="../index.html">Home</a><span aria-hidden="true">/</span>
-            <a href="../index.html#services">Services</a><span aria-hidden="true">/</span>
+          <nav class="service-breadcrumb" aria-label="${esc(s.breadcrumb)}">
+            <a href="../index.html">${esc(s.home)}</a><span aria-hidden="true">/</span>
+            <a href="../index.html#services">${esc(s.services)}</a><span aria-hidden="true">/</span>
             <span aria-current="page">${title}</span>
           </nav>
         </div>
@@ -385,10 +470,10 @@ function renderServicePage(service) {
           <h2 class="section-title reveal">${esc(service.overviewTitle)}</h2>
           <p class="section-copy reveal">${esc(service.overview)}</p>
           <ul class="service-feature-list">${bullets}</ul>
-          <button class="text-link contact-trigger reveal" type="button">Talk through your project<i data-lucide="arrow-up-right" aria-hidden="true"></i></button>
+          <button class="text-link contact-trigger reveal" type="button">${esc(s.talk)}<i data-lucide="arrow-up-right" aria-hidden="true"></i></button>
         </div>
         <figure class="service-overview-image reveal">
-          <img src="../${detail.src}" width="${detail.width}" height="${detail.height}" alt="${esc(service.detailAlt)}" loading="lazy" decoding="async" />
+          <img src="${ctx.root}${detail.src}" width="${detail.width}" height="${detail.height}" alt="${esc(service.detailAlt)}" loading="lazy" decoding="async" />
         </figure>
       </section>
 
@@ -396,9 +481,9 @@ function renderServicePage(service) {
         <div class="section-shell">
           <div class="service-gallery-head">
             <div>
-              <p class="section-kicker reveal">Project Photos</p>
+              <p class="section-kicker reveal">${esc(s.photosKicker)}</p>
               <h2 class="section-title reveal" id="service-gallery-title">${esc(service.galleryTitle)}</h2>
-              <p class="section-copy reveal">Select a photo to see it larger and browse the rest of this ${hasPortfolio ? "category" : "set"}.</p>
+              <p class="section-copy reveal">${esc(hasPortfolio ? s.photosCopyCategory : s.photosCopySet)}</p>
             </div>
             ${galleryAction}
           </div>
@@ -411,10 +496,10 @@ function renderServicePage(service) {
       <section class="service-planning">
         <div class="section-shell service-planning-layout">
           <div class="service-planning-intro">
-            <p class="section-kicker reveal">A Few Things to Think Through</p>
+            <p class="section-kicker reveal">${esc(s.planningKicker)}</p>
             <h2 class="section-title reveal">${esc(service.planningTitle)}</h2>
             <p class="section-copy reveal">${esc(service.planningCopy)}</p>
-            <button class="text-link contact-trigger reveal" type="button">Talk through the details<i data-lucide="arrow-up-right" aria-hidden="true"></i></button>
+            <button class="text-link contact-trigger reveal" type="button">${esc(s.talkDetails)}<i data-lucide="arrow-up-right" aria-hidden="true"></i></button>
           </div>
           <div class="service-planning-list">
             ${planningItems}
@@ -425,8 +510,8 @@ function renderServicePage(service) {
       <section class="service-method">
         <div class="section-shell">
           <div class="service-method-heading">
-            <p class="service-page-kicker reveal">How the Work Comes Together</p>
-            <h2 class="section-title reveal">The steps for this project.</h2>
+            <p class="service-page-kicker reveal">${esc(s.methodKicker)}</p>
+            <h2 class="section-title reveal">${esc(s.methodTitle)}</h2>
             <p class="section-copy reveal">${esc(service.methodIntro)}</p>
           </div>
           <div class="service-method-grid">
@@ -437,21 +522,21 @@ function renderServicePage(service) {
 
       <section class="service-related section-shell">
         <div class="service-related-heading">
-          <p class="section-kicker reveal">Related Services</p>
-          <h2 class="section-title reveal">Other work to consider</h2>
+          <p class="section-kicker reveal">${esc(s.relatedKicker)}</p>
+          <h2 class="section-title reveal">${esc(s.relatedTitle)}</h2>
           <p class="section-copy reveal">${esc(service.relatedCopy)}</p>
         </div>
         <div class="service-related-links">${relatedLinks}
-          <a class="service-related-link" href="../index.html#services"><span>View all services</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          <a class="service-related-link" href="../index.html#services"><span>${esc(s.viewAll)}</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
         </div>
       </section>
 
       <section class="service-faq-section" aria-labelledby="service-faq-title">
         <div class="section-shell service-faq-layout">
           <div class="service-faq-heading">
-            <p class="section-kicker reveal">Questions About ${title}</p>
-            <h2 class="section-title reveal" id="service-faq-title">A few useful things to know.</h2>
-            <p class="section-copy reveal">Every property is different. These answers can help you prepare for a conversation about the site and the work.</p>
+            <p class="section-kicker reveal">${esc(s.faqKicker(service.title))}</p>
+            <h2 class="section-title reveal" id="service-faq-title">${esc(s.faqTitle)}</h2>
+            <p class="section-copy reveal">${esc(s.faqCopy)}</p>
           </div>
           <div class="service-faq-list">
             ${faqs}
@@ -459,35 +544,39 @@ function renderServicePage(service) {
         </div>
       </section>
 
-      ${reviewsSection({ titleId: "service-reviews-title", title: "What customers say about the work.", copy: "These are summaries of customer reviews, not direct quotes. Read the original reviews on Google.", extraClass: " service-reviews" })}
+      ${reviewsSection(ctx, { variant: "service", titleId: "service-reviews-title", extraClass: " service-reviews" })}
 
       <section class="contact-band service-page-contact" id="contact">
         <div class="contact-bg"></div>
         <div class="section-shell contact-content">
-          <p class="section-kicker reveal">Contact ${esc(business.name)}</p>
-          <h2 class="section-title reveal">Let's talk about your project.</h2>
-          <p class="section-copy reveal">No form to fill out. Call, text, or send a WhatsApp message to ${esc(business.phoneDisplay)}. Tell the team what you are planning and where the project is located.</p>
-          <button class="primary-btn contact-trigger reveal" type="button"><i data-lucide="phone-call"></i>Contact the Team</button>
+          <p class="section-kicker reveal">${esc(s.contactKicker(business.name))}</p>
+          <h2 class="section-title reveal">${esc(s.contactTitle)}</h2>
+          <p class="section-copy reveal">${esc(s.contactCopy(business.phoneDisplay))}</p>
+          <button class="primary-btn contact-trigger reveal" type="button"><i data-lucide="phone-call"></i>${esc(s.contactButton)}</button>
         </div>
       </section>
     </main>
 
-    ${pageFooter(rel)}
+    ${pageFooter(ctx)}
 
-    ${overlays(rel, "chat-question")}
-  </body>
-</html>
-`;
+    ${overlays(ctx)}`;
+
+  return htmlPage(ctx, {
+    head: headTags(ctx, { title: s.titleSuffix(service.title, business.name), description: service.description, imageRef: service.heroImage, imageAlt: service.heroAlt }),
+    bodyClass: "service-detail-page",
+    body,
+  });
 }
 
 function renderRedirect({ slug, to, title }) {
+  const target = path.posix.normalize(`services/${to}`).replace(/#.*$/, "");
   return `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="robots" content="noindex" />
     <title>${esc(title)} | ${esc(business.name)}</title>
-    <link rel="canonical" href="${absolute(path.posix.normalize(`services/${to}`).replace(/#.*$/, ""))}" />
+    <link rel="canonical" href="${absolute(target)}" />
     <meta http-equiv="refresh" content="0; url=${to}" />
   </head>
   <body>
@@ -498,20 +587,21 @@ function renderRedirect({ slug, to, title }) {
 `;
 }
 
-function renderPortfolio() {
-  const rel = "";
-  const filterChips = [
-    `<a class="pf-chip" href="#all" data-pf-filter="all" aria-current="true"><span>All</span><span class="pf-chip-count">${uniquePhotoCount}</span></a>`,
-    ...galleryCategories.map((category) => `<a class="pf-chip" href="#${category.slug}" data-pf-filter="${category.slug}" aria-current="false"><span>${esc(category.chip)}</span><span class="pf-chip-count">${photosByCategory.get(category.slug).length}</span></a>`),
+function renderPortfolio(lang) {
+  const ctx = pageContext(lang, "portfolio.html");
+  const { t, c } = ctx;
+  const p = t.portfolio;
+  const chips = [
+    `<a class="pf-chip" href="#all" data-pf-filter="all" aria-current="true"><span>${esc(p.all)}</span><span class="pf-chip-count">${uniquePhotoCount}</span></a>`,
+    ...c.categories.map((category) => `<a class="pf-chip" href="#${category.slug}" data-pf-filter="${category.slug}" aria-current="false"><span>${esc(category.chip)}</span><span class="pf-chip-count">${photosByCategory.get(category.slug).length}</span></a>`),
   ].join("\n            ");
 
-  const groups = galleryCategories
+  const groups = c.categories
     .map((category, index) => {
       const items = photosByCategory.get(category.slug);
-      const service = serviceBySlug.get(category.service);
-      const tiles = items.map((item, itemIndex) => photoTile(item, { featured: itemIndex === 0 })).join("\n            ");
+      const tiles = items.map((item, itemIndex) => photoTile(ctx, item, { featured: itemIndex === 0 })).join("\n            ");
       const more = items.length > PREVIEW_COUNT
-        ? `<div class="pf-group-more"><a class="pf-more-btn" href="#${category.slug}" data-pf-filter="${category.slug}">View all ${items.length} photos <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>`
+        ? `<div class="pf-group-more"><a class="pf-more-btn" href="#${category.slug}" data-pf-filter="${category.slug}">${esc(p.viewAll(items.length))} <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>`
         : "";
       return `<section class="pf-group" id="${category.slug}" data-pf-group="${category.slug}" aria-labelledby="pf-title-${category.slug}">
           <div class="pf-group-head">
@@ -521,8 +611,8 @@ function renderPortfolio() {
               <p>${esc(category.intro)}</p>
             </div>
             <div class="pf-group-meta">
-              <span class="pf-group-count">${items.length} photos</span>
-              <a class="pf-group-link" href="services/${service.slug}.html">About this service <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+              <span class="pf-group-count">${esc(p.photos(items.length))}</span>
+              <a class="pf-group-link" href="services/${category.service}.html">${esc(p.aboutService)} <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
             </div>
           </div>
           <ul class="pf-grid" data-pf-collection data-pf-label="${esc(category.title)}" role="list">
@@ -533,39 +623,31 @@ function renderPortfolio() {
     })
     .join("\n\n        ");
 
-  const description = `Browse ${uniquePhotoCount} project photos from ${business.name}, organized by service: paver patios and walkways, pool decks, natural stone, porcelain pavers, retaining walls, fire pits and outdoor kitchens, and outdoor lighting.`;
   const heroPhoto = photo("P03");
-
-  return `<!doctype html>
-<html lang="en">
-  <head>
-    ${headTags({ title: `Project Portfolio | ${business.name}`, description, pagePath: "portfolio.html", imageRef: "P03", imageAlt: "Paver patio with a gas fire pit, pergola, and outdoor kitchen", rel })}
-  </head>
-  <body class="portfolio-page">
-    ${siteHeader({ rel, current: "portfolio" })}
+  const body = `${siteHeader(ctx, { current: "portfolio" })}
 
     <main>
-      <section class="service-page-hero pf-hero" style="--service-page-image: url('${heroPhoto.src}')" aria-labelledby="portfolio-title">
+      <section class="service-page-hero pf-hero" style="--service-page-image: url('${ctx.root}${heroPhoto.src}')" aria-labelledby="portfolio-title">
         <div class="service-page-hero-inner section-shell">
-          <p class="service-page-kicker reveal">${esc(business.name)} Portfolio</p>
-          <h1 class="service-page-title reveal" id="portfolio-title">Our work, organized by service.</h1>
-          <p class="service-page-lead reveal">Patios, pool decks, stone, walls, fire features, and lighting from finished projects. Pick a category to see every photo of that kind of work, then select any photo to view it full size.</p>
+          <p class="service-page-kicker reveal">${esc(p.kicker(business.name))}</p>
+          <h1 class="service-page-title reveal" id="portfolio-title">${esc(p.title)}</h1>
+          <p class="service-page-lead reveal">${esc(p.lead)}</p>
           <div class="service-page-actions reveal">
-            <a class="primary-btn" href="#gallery"><i data-lucide="images"></i>Browse the Gallery</a>
-            <button class="secondary-btn contact-trigger" type="button"><i data-lucide="message-circle"></i>Start a Project</button>
+            <a class="primary-btn" href="#gallery"><i data-lucide="images"></i>${esc(p.browse)}</a>
+            <button class="secondary-btn contact-trigger" type="button"><i data-lucide="message-circle"></i>${esc(p.start)}</button>
           </div>
           <dl class="pf-hero-stats reveal">
-            <div><dt>Project photos</dt><dd>${uniquePhotoCount}</dd></div>
-            <div><dt>Service categories</dt><dd>${galleryCategories.length}</dd></div>
-            <div><dt>Google rating</dt><dd>5.0</dd></div>
+            <div><dt>${esc(p.stats[0])}</dt><dd>${uniquePhotoCount}</dd></div>
+            <div><dt>${esc(p.stats[1])}</dt><dd>${c.categories.length}</dd></div>
+            <div><dt>${esc(p.stats[2])}</dt><dd>5.0</dd></div>
           </dl>
         </div>
       </section>
 
       <div class="pf-gallery" id="gallery">
-        <nav class="pf-filter" aria-label="Filter photos by service" data-pf-filterbar>
+        <nav class="pf-filter" aria-label="${esc(p.filterAria)}" data-pf-filterbar>
           <div class="pf-filter-inner section-shell" data-pf-filter-scroll>
-            ${filterChips}
+            ${chips}
           </div>
         </nav>
 
@@ -574,121 +656,357 @@ function renderPortfolio() {
         </div>
       </div>
 
-      ${beforeAfterSection({ extraClass: " portfolio-before-after" })}
+      ${beforeAfterSection(ctx)}
 
-      ${videosSection()}
+      ${videosSection(ctx)}
 
-      ${reviewsSection({ titleId: "portfolio-reviews-title", title: "What customers mention in their Google reviews.", copy: "These cards are short summaries, not word-for-word quotes. Read each review as originally posted on Google.", extraClass: " portfolio-reviews" })}
+      ${reviewsSection(ctx, { variant: "portfolio", titleId: "portfolio-reviews-title", extraClass: " portfolio-reviews" })}
 
-      ${contactBand({ kicker: "Contact", title: "Have a project in mind?", copy: "Tell us what you are considering and where the project is located. Choose a call, text, or WhatsApp message to reach the team." })}
+      ${contactBand(ctx, "portfolio")}
     </main>
 
-    ${pageFooter(rel)}
+    ${pageFooter(ctx)}
 
-    ${overlays(rel, "portfolio-chat-question")}
-  </body>
-</html>
-`;
+    ${overlays(ctx)}`;
+
+  return htmlPage(ctx, {
+    head: headTags(ctx, { title: p.metaTitle(business.name), description: p.description(uniquePhotoCount, business.name), imageRef: "P03", imageAlt: p.heroAlt }),
+    bodyClass: "portfolio-page",
+    body,
+  });
 }
 
-// ----- index.html regions -----
+function renderHome(lang) {
+  const ctx = pageContext(lang, "index.html");
+  const { t, c, root } = ctx;
+  const h = t.home;
+  const img = (ref) => `${root}${photo(ref).src}`;
 
-function homeRegions() {
   const heroSlides = homePhotos.heroSlides
-    .map((slide, index) => `<div class="hero-bg${index === 0 ? " is-active" : ""}" style="background-image: url('${photo(slide.ref).src}')" role="img" aria-label="${esc(slide.alt)}"></div>`)
+    .map((slide, index) => `<div class="hero-bg${index === 0 ? " is-active" : ""}" style="background-image: url('${img(slide.ref)}')" role="img" aria-label="${esc(c.heroAlt(slide.ref))}"></div>`)
     .join("\n        ");
   const heroDots = homePhotos.heroSlides
-    .map((_, index) => `<button class="hero-dot${index === 0 ? " is-active" : ""}" type="button" data-hero-dot="${index}" aria-label="Show project image ${index + 1}" aria-pressed="${index === 0}"></button>`)
+    .map((_, index) => `<button class="hero-dot${index === 0 ? " is-active" : ""}" type="button" data-hero-dot="${index}" aria-label="${esc(h.hero.dot(index + 1))}" aria-pressed="${index === 0}"></button>`)
     .join("\n          ");
+  const proofValues = ["5.0", "13", "736+"];
+  const proof = proofValues.map((value, index) => `<div><strong>${value}</strong><span>${esc(h.hero.proof[index])}</span></div>`).join("\n          ");
 
-  const serviceCards = services
-    .map((service) => {
-      const cover = service.category ? photosByCategory.get(service.category)[0] : photo(service.heroImage);
-      return `<article class="service-card reveal" id="service-${service.slug}" style="--service-card-image: url('${cover.thumb}')">
-            <i data-lucide="${service.icon}"></i>
-            <h3>${esc(service.title)}</h3>
-            <p>${esc(service.cardCopy)}</p>
-            <a class="service-learn-link" href="services/${service.slug}.html">Explore ${esc(service.title)} <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
-          </article>`;
-    })
-    .join("\n          ");
+  const offerings = Object.entries(h.about.offerings)
+    .map(([slug, label]) => `<a class="reveal" href="services/${slug}.html"><i data-lucide="${services.find((service) => service.slug === slug).icon}" aria-hidden="true"></i><span>${esc(label)}</span></a>`)
+    .join("\n              ");
 
-  const tiles = galleryCategories
+  const tiles = c.categories
     .map((category, index) => {
       const items = photosByCategory.get(category.slug);
       const cover = items[0];
       const featured = index === 0;
       const image = featured
-        ? `<img src="${cover.src}" width="${cover.width}" height="${cover.height}" alt="" loading="lazy" decoding="async" />`
-        : `<img src="${cover.thumb}" width="${cover.thumbWidth}" height="${cover.thumbHeight}" alt="" loading="lazy" decoding="async" />`;
+        ? `<img src="${root}${cover.src}" width="${cover.width}" height="${cover.height}" alt="" loading="lazy" decoding="async" />`
+        : `<img src="${root}${cover.thumb}" width="${cover.thumbWidth}" height="${cover.thumbHeight}" alt="" loading="lazy" decoding="async" />`;
       return `<a class="pp-tile${featured ? " is-featured" : ""} reveal" href="portfolio.html#${category.slug}">
             ${image}
-            <span class="pp-tile-body"><span class="pp-tile-count">${items.length} photos</span><strong>${esc(category.title)}</strong></span>
+            <span class="pp-tile-body"><span class="pp-tile-count">${esc(h.portfolioPreview.count(items.length))}</span><strong>${esc(category.title)}</strong></span>
             <span class="pp-tile-arrow" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
           </a>`;
     })
     .join("\n          ");
-  const ctaThumbs = ["D61", "N38", "L37"].map((ref) => `<img src="${photo(ref).thumb}" alt="" loading="lazy" decoding="async" />`).join("");
-  const portfolioPreview = `<section class="portfolio-preview" id="portfolio" aria-labelledby="portfolio-preview-title">
+  const ctaThumbs = ["D61", "N38", "L37"].map((ref) => `<img src="${root}${photo(ref).thumb}" alt="" loading="lazy" decoding="async" />`).join("");
+  const categoriesWord = t.numberWords[c.categories.length] ?? String(c.categories.length);
+
+  const serviceCards = c.services
+    .map((service) => {
+      const cover = service.category ? photosByCategory.get(service.category)[0] : photo(service.heroImage);
+      return `<article class="service-card reveal" id="service-${service.slug}" style="--service-card-image: url('${root}${cover.thumb}')">
+            <i data-lucide="${service.icon}"></i>
+            <h3>${esc(service.title)}</h3>
+            <p>${esc(service.cardCopy)}</p>
+            <a class="service-learn-link" href="services/${service.slug}.html">${esc(h.services.learn(service.title))} <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          </article>`;
+    })
+    .join("\n          ");
+
+  const e = h.estimator;
+  const options = e.options.map(([value, label]) => `<option value="${value}">${esc(label)}</option>`).join("\n                    ");
+  const steps = h.process.steps
+    .map(([title, text], index) => `<article class="timeline-item reveal">
+            <span>${pad(index + 1)}</span>
+            <h3>${esc(title)}</h3>
+            <p>${esc(text)}</p>
+          </article>`)
+    .join("\n          ");
+
+  const body = `${siteHeader(ctx, { current: "home" })}
+
+    <main>
+      <section class="hero" id="home" aria-label="${esc(business.name)}">
+        ${heroSlides}
+
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 class="hero-title reveal">${esc(business.name)}</h1>
+          <p class="hero-typewriter reveal">
+            <span data-typewriter data-phrases="${esc(h.hero.phrases.join("|"))}" aria-hidden="true">${esc(h.hero.phrases[0])}</span>
+            <span class="typewriter-cursor" aria-hidden="true"></span>
+          </p>
+          <p class="hero-copy reveal">${esc(h.hero.copy)}</p>
+          <div class="hero-actions reveal">
+            <button class="primary-btn contact-trigger" type="button"><i data-lucide="phone-call"></i>${esc(h.hero.start)}</button>
+            <a class="secondary-btn" href="portfolio.html"><i data-lucide="images"></i>${esc(h.hero.portfolio)}</a>
+          </div>
+        </div>
+
+        <div class="hero-proof reveal" aria-label="${esc(h.hero.proofAria)}">
+          ${proof}
+        </div>
+        <div class="hero-dots" role="group" aria-label="${esc(h.hero.dotsAria)}">
+          ${heroDots}
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-layout">
+          <div class="about-visual" role="group" aria-label="${esc(h.about.visualAria(business.name))}">
+            <figure class="about-photo about-photo-main reveal">
+              <img src="${img("P05")}" alt="${esc(h.about.mainAlt)}" loading="lazy" />
+            </figure>
+            <figure class="about-photo about-photo-detail reveal">
+              <img src="${img("L37")}" alt="${esc(h.about.detailAlt)}" loading="lazy" />
+            </figure>
+            <div class="about-stamp reveal">
+              <img src="${root}assets/logo.jpg" alt="" aria-hidden="true" />
+              <span>
+                <strong>${esc(business.name)}</strong>
+                <small>${esc(h.about.stamp)}</small>
+              </span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="section-kicker reveal">${esc(h.about.kicker(business.name))}</p>
+            <h2 class="section-title reveal" id="about-title">${esc(h.about.title)}</h2>
+            ${h.about.paragraphs.map((text) => `<p class="section-copy reveal">${esc(text)}</p>`).join("\n            ")}
+
+            <ul class="about-points">
+              ${h.about.points.map((point) => `<li class="reveal"><i data-lucide="check" aria-hidden="true"></i><span>${esc(point)}</span></li>`).join("\n              ")}
+            </ul>
+
+            <div class="about-offerings" role="group" aria-label="${esc(h.about.offeringsAria)}">
+              ${offerings}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-preview" id="portfolio" aria-labelledby="portfolio-preview-title">
         <div class="section-shell">
           <div class="portfolio-preview-head">
             <div>
-              <p class="section-kicker reveal">Portfolio</p>
-              <h2 class="section-title reveal" id="portfolio-preview-title">Browse the work by service.</h2>
+              <p class="section-kicker reveal">${esc(h.portfolioPreview.kicker)}</p>
+              <h2 class="section-title reveal" id="portfolio-preview-title">${esc(h.portfolioPreview.title)}</h2>
             </div>
-            <p class="section-copy reveal">${uniquePhotoCount} photos from finished projects, organized into ${numberWord(galleryCategories.length)} categories. Choose one to see every photo of that kind of work.</p>
+            <p class="section-copy reveal">${esc(h.portfolioPreview.copy(uniquePhotoCount, categoriesWord))}</p>
           </div>
           <div class="portfolio-preview-grid">
           ${tiles}
           <a class="pp-cta reveal" href="portfolio.html">
             <span class="pp-cta-thumbs" aria-hidden="true">${ctaThumbs}</span>
             <span class="pp-cta-copy">
-              <span class="pp-cta-kicker">Full portfolio</span>
-              <strong>See all ${uniquePhotoCount} project photos</strong>
-              <span class="pp-cta-link">Open the portfolio <i data-lucide="arrow-right" aria-hidden="true"></i></span>
+              <span class="pp-cta-kicker">${esc(h.portfolioPreview.ctaKicker)}</span>
+              <strong>${esc(h.portfolioPreview.ctaTitle(uniquePhotoCount))}</strong>
+              <span class="pp-cta-link">${esc(h.portfolioPreview.ctaLink)} <i data-lucide="arrow-right" aria-hidden="true"></i></span>
             </span>
           </a>
           </div>
         </div>
-      </section>`;
+      </section>
 
-  const description = `${business.name} builds paver patios and walkways, pool decks, natural stone and porcelain surfaces, retaining walls, fire pits, outdoor kitchens, lighting, and concrete. Browse project photos and contact the team.`;
-  const meta = headTags({
-    title: `${business.name} | Paver Patios, Pool Decks & Outdoor Living`,
-    description,
-    pagePath: "index.html",
-    imageRef: homePhotos.shareImage,
-    imageAlt: "Pool deck and spa at sunset by Pavers' Crete LLC",
-    rel: "",
+      <section class="mission-vision" id="mission-vision" aria-labelledby="mission-vision-title">
+        <div class="mission-vision-layout section-shell">
+          <div class="mission-vision-heading">
+            <p class="section-kicker reveal">${esc(h.mission.kicker)}</p>
+            <h2 class="section-title reveal" id="mission-vision-title">${esc(h.mission.title)}</h2>
+            <p class="mission-vision-intro reveal">${esc(h.mission.intro)}</p>
+          </div>
+          <div class="mission-vision-values">
+            <article class="mission-vision-value reveal">
+              <p class="mission-vision-label">${esc(h.mission.missionLabel)}</p>
+              <h3>${esc(h.mission.missionTitle)}</h3>
+              <p>${esc(h.mission.missionBody)}</p>
+            </article>
+            <article class="mission-vision-value reveal">
+              <p class="mission-vision-label">${esc(h.mission.visionLabel)}</p>
+              <h3>${esc(h.mission.visionTitle)}</h3>
+              <p>${esc(h.mission.visionBody)}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section-shell" id="services">
+        <div class="section-heading">
+          <p class="section-kicker reveal">${esc(h.services.kicker)}</p>
+          <h2 class="section-title reveal">${esc(h.services.title)}</h2>
+          <p class="section-copy reveal">${esc(h.services.copy)}</p>
+        </div>
+        <a class="estimate-section-link reveal" href="#estimate">${esc(h.services.estimateLink)} <i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
+
+        <div class="service-grid">
+          ${serviceCards}
+        </div>
+      </section>
+
+      <section class="estimator-section" id="estimate" aria-labelledby="estimate-title">
+        <div class="section-shell">
+          <div class="estimator-heading">
+            <p class="section-kicker reveal">${esc(e.kicker)}</p>
+            <h2 class="section-title reveal" id="estimate-title">${esc(e.title)}</h2>
+            <p class="section-copy reveal">${esc(e.copy)}</p>
+          </div>
+
+          <div class="estimator-layout">
+            <form class="estimator-form reveal" data-estimator>
+              <div class="estimator-form-grid">
+                <label class="estimate-control estimate-control-wide">
+                  ${esc(e.planning)}
+                  <select name="service" data-estimate-service>
+                    ${options}
+                  </select>
+                </label>
+
+                <fieldset class="estimate-fields" data-estimate-fields="surface">
+                  <legend>${esc(e.surfaceLegend)}</legend>
+                  <label class="estimate-control">
+                    ${esc(e.length)}
+                    <input name="surfaceLength" type="number" min="1" max="500" step="0.5" placeholder="${esc(e.example(20))}" required data-estimate-length />
+                  </label>
+                  <label class="estimate-control">
+                    ${esc(e.width)}
+                    <input name="width" type="number" min="1" max="500" step="0.5" placeholder="${esc(e.example(15))}" required data-estimate-width />
+                  </label>
+                </fieldset>
+
+                <fieldset class="estimate-fields" data-estimate-fields="wall" hidden disabled>
+                  <legend>${esc(e.wallLegend)}</legend>
+                  <label class="estimate-control">
+                    ${esc(e.wallLength)}
+                    <input name="wallLength" type="number" min="1" max="500" step="0.5" placeholder="${esc(e.example(20))}" required data-estimate-wall-length />
+                  </label>
+                  <label class="estimate-control">
+                    ${esc(e.wallHeight)}
+                    <input name="wallHeight" type="number" min="0.5" max="4" step="0.5" placeholder="${esc(e.example(2))}" required data-estimate-wall-height />
+                  </label>
+                  <p class="estimate-field-note">${esc(e.wallNote)}</p>
+                </fieldset>
+
+                <fieldset class="estimate-fields estimate-fields-custom" data-estimate-fields="custom" hidden disabled>
+                  <legend>${esc(e.customLegend)}</legend>
+                  <label class="estimate-control estimate-control-wide">
+                    ${esc(e.customLabel)}
+                    <textarea name="details" rows="3" placeholder="${esc(e.customPlaceholder)}" data-estimate-details></textarea>
+                  </label>
+                  <p class="estimate-field-note">${esc(e.customNote)}</p>
+                </fieldset>
+
+                <label class="estimate-control estimate-control-wide">
+                  ${esc(e.location)} <span class="estimate-optional">${esc(e.optional)}</span>
+                  <input name="location" type="text" maxlength="80" placeholder="${esc(e.locationPlaceholder)}" data-estimate-location />
+                </label>
+
+                <fieldset class="estimate-checks estimate-control-wide">
+                  <legend>${esc(e.checksLegend)}</legend>
+                  <label><input type="checkbox" name="removal" data-estimate-removal /> ${esc(e.removal)}</label>
+                  <label><input type="checkbox" name="siteWork" data-estimate-sitework /> ${esc(e.sitework)}</label>
+                </fieldset>
+
+                <button class="primary-btn estimator-submit estimate-control-wide" type="submit">
+                  <i data-lucide="calculator" aria-hidden="true"></i>${esc(e.submit)}
+                </button>
+              </div>
+            </form>
+
+            <aside class="estimator-result reveal" data-estimate-result aria-live="polite" aria-atomic="true">
+              <div class="estimate-empty" data-estimate-empty>
+                <i data-lucide="ruler" aria-hidden="true"></i>
+                <h3>${esc(e.emptyTitle)}</h3>
+                <p>${esc(e.emptyCopy)}</p>
+              </div>
+              <div class="estimate-ready" data-estimate-ready hidden>
+                <p class="estimate-result-kicker" data-estimate-kicker>${esc(e.resultKicker)}</p>
+                <h3 data-estimate-heading>${esc(e.heading)}</h3>
+                <div class="estimate-total-row" data-estimate-totals>
+                  <div><span>${esc(e.lower)}</span><strong data-estimate-low></strong></div>
+                  <div><span>${esc(e.upper)}</span><strong data-estimate-high></strong></div>
+                </div>
+                <p class="estimate-result-summary" data-estimate-summary></p>
+                <p class="estimate-result-note" data-estimate-note></p>
+                <button class="estimate-whatsapp contact-trigger" type="button" data-estimate-contact>
+                  <i data-lucide="message-circle" aria-hidden="true"></i>${esc(e.contact)}
+                </button>
+              </div>
+            </aside>
+          </div>
+
+          <p class="estimate-disclaimer reveal">${esc(e.disclaimer)}</p>
+        </div>
+      </section>
+
+      <section class="feature-split">
+        <div class="feature-image reveal">
+          <img src="${img("L38")}" alt="${esc(h.feature.alt)}" loading="lazy" />
+        </div>
+        <div class="feature-copy section-shell">
+          <p class="section-kicker reveal">${esc(h.feature.kicker)}</p>
+          <h2 class="section-title reveal">${esc(h.feature.title)}</h2>
+          <p class="section-copy reveal">${esc(h.feature.copy)}</p>
+          <button class="text-link contact-trigger reveal" type="button">${esc(h.feature.button)}<i data-lucide="arrow-up-right"></i></button>
+        </div>
+      </section>
+
+      <section class="process section-shell" id="process">
+        <div class="section-heading">
+          <p class="section-kicker reveal">${esc(h.process.kicker)}</p>
+          <h2 class="section-title reveal">${esc(h.process.title)}</h2>
+          <p class="section-copy reveal">${esc(h.process.copy)}</p>
+        </div>
+
+        <div class="timeline">
+          ${steps}
+        </div>
+      </section>
+
+      ${beforeAfterSection(ctx, { extraClass: " home-before-after" })}
+
+      ${videosSection(ctx)}
+
+      ${reviewsSection(ctx, { variant: "home", titleId: "home-reviews-title" })}
+
+      ${contactBand(ctx, "home")}
+    </main>
+
+    ${pageFooter(ctx)}
+
+    ${overlays(ctx)}`;
+
+  return htmlPage(ctx, {
+    head: headTags(ctx, { title: h.metaTitle(business.name), description: h.description(business.name), imageRef: homePhotos.shareImage, imageAlt: h.shareAlt(business.name) }),
+    body,
   });
-
-  return {
-    meta,
-    header: siteHeader({ rel: "", home: true }),
-    "hero-slides": heroSlides,
-    "hero-dots": heroDots,
-    "service-cards": serviceCards,
-    "portfolio-preview": portfolioPreview,
-  };
-}
-
-function replaceRegions(html, regions) {
-  let output = html;
-  for (const [name, content] of Object.entries(regions)) {
-    const pattern = new RegExp(`(<!-- build:${name} -->)[\\s\\S]*?(<!-- /build:${name} -->)`);
-    if (!pattern.test(output)) throw new Error(`index.html is missing the build:${name} markers`);
-    output = output.replace(pattern, (_, start, end) => `${start}\n    ${content}\n    ${end}`);
-  }
-  // Single photos placed by hand in index.html: <img src="..." data-photo="REF" ...>
-  output = output.replace(/(<img\b[^>]*?\bsrc=")[^"]*("[^>]*?\bdata-photo="([A-Z]\d+)")/g, (_, before, after, ref) => `${before}${photo(ref).src}${after}`);
-  return output;
 }
 
 function sitemap() {
   const pages = ["index.html", "portfolio.html", ...services.map((service) => `services/${service.slug}.html`)];
-  const entries = pages.map((page) => `  <url><loc>${absolute(page)}</loc></url>`).join("\n");
+  const entries = pages
+    .flatMap((page) => LANGS.map((lang) => {
+      const own = absolute((lang === "es" ? "es/" : "") + page);
+      return `  <url>
+    <loc>${own}</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="${absolute(page)}" />
+    <xhtml:link rel="alternate" hreflang="es" href="${absolute(`es/${page}`)}" />
+  </url>`;
+    }))
+    .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${entries}
 </urlset>
 `;
@@ -696,19 +1014,21 @@ ${entries}
 
 // ----- write everything -----
 
-await mkdir(path.join(dist, "services"), { recursive: true });
-for (const service of services) {
-  await writeFile(path.join(dist, "services", `${service.slug}.html`), renderServicePage(service));
+let pageCount = 0;
+for (const lang of LANGS) {
+  const languageRoot = lang === "es" ? path.join(dist, "es") : dist;
+  await mkdir(path.join(languageRoot, "services"), { recursive: true });
+  await writeFile(path.join(languageRoot, "index.html"), renderHome(lang));
+  await writeFile(path.join(languageRoot, "portfolio.html"), renderPortfolio(lang));
+  for (const service of services) {
+    await writeFile(path.join(languageRoot, "services", `${service.slug}.html`), renderServicePage(lang, service.slug));
+  }
+  pageCount += 2 + services.length;
 }
 for (const redirect of redirects) {
   await writeFile(path.join(dist, "services", `${redirect.slug}.html`), renderRedirect(redirect));
 }
-await writeFile(path.join(dist, "portfolio.html"), renderPortfolio());
-
-const indexPath = path.join(dist, "index.html");
-await writeFile(indexPath, replaceRegions(await readFile(indexPath, "utf8"), homeRegions()));
-
 await writeFile(path.join(dist, "sitemap.xml"), sitemap());
 await writeFile(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 
-console.log(`Built ${services.length} service pages, ${redirects.length} redirects, portfolio (${uniquePhotoCount} photos), index regions, sitemap.`);
+console.log(`Built ${pageCount} pages (English and Spanish), ${redirects.length} redirects, sitemap. Portfolio: ${uniquePhotoCount} photos.`);

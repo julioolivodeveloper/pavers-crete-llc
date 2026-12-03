@@ -71,6 +71,29 @@ def save_og(image: Image.Image, path: Path) -> None:
     cropped.save(path, "JPEG", quality=84, optimize=True, progressive=True)
 
 
+def save_before_after(source_root: Path, pair: dict) -> dict:
+    """Crop a before/after pair so both photos frame the same spot.
+
+    The two photos were taken from slightly different positions, so the "after"
+    photo is scaled by `afterScale` and shifted by `afterOffset` (both measured
+    against the "before" photo) before the shared `crop` box is cut from each.
+    """
+    before = load_image(source_root / pair["before"]["folder"] / pair["before"]["file"])
+    after = load_image(source_root / pair["after"]["folder"] / pair["after"]["file"])
+    x0, y0, x1, y1 = pair["crop"]
+    scale = pair["afterScale"]
+    dx, dy = pair["afterOffset"]
+    size = tuple(pair["size"])
+    before = before.crop((x0, y0, x1, y1)).resize(size, Image.LANCZOS)
+    after = after.crop(((x0 - dx) / scale, (y0 - dy) / scale, (x1 - dx) / scale, (y1 - dy) / scale)).resize(size, Image.LANCZOS)
+    paths = {}
+    for key, image in (("before", before), ("after", after)):
+        name = f"{pair['slug']}-{key}.webp"
+        save_webp(image, WORK_DIR / "before-after" / name, 80)
+        paths[key] = f"assets/work/before-after/{name}"
+    return {"slug": pair["slug"], "width": size[0], "height": size[1], **paths}
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(__doc__)
@@ -132,9 +155,11 @@ def main() -> None:
         save_og(stored["_image"], path)
         og_images[ref] = f"assets/og/{path.name}"
 
+    before_after = [save_before_after(source_root, pair) for pair in manifest.get("beforeAfter", [])]
+
     DATA_OUT.parent.mkdir(parents=True, exist_ok=True)
     DATA_OUT.write_text(
-        json.dumps({"categories": categories_out, "extras": extras, "og": og_images}, indent=1) + "\n"
+        json.dumps({"categories": categories_out, "extras": extras, "og": og_images, "beforeAfter": before_after}, indent=1) + "\n"
     )
 
     unique = len(by_hash)

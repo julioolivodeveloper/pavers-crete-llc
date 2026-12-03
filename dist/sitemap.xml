@@ -1,13 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pavers-crete-llc.vercel.app/</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/portfolio.html</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/services/paver-patios.html</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/services/pool-decks.html</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/services/natural-stone.html</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/services/porcelain-pavers.html</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/services/retaining-walls.html</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/services/fire-pits-outdoor-kitchens.html</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/services/outdoor-lighting.html</loc></url>
-  <url><loc>https://pavers-crete-llc.vercel.app/services/concrete-installation.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/portfolio.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/portfolio.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/portfolio.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/portfolio.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/services/paver-patios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/paver-patios.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/paver-patios.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/services/paver-patios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/paver-patios.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/paver-patios.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/services/pool-decks.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/pool-decks.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/pool-decks.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/services/pool-decks.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/pool-decks.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/pool-decks.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/services/natural-stone.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/natural-stone.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/natural-stone.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/services/natural-stone.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/natural-stone.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/natural-stone.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/services/porcelain-pavers.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/porcelain-pavers.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/porcelain-pavers.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/services/porcelain-pavers.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/porcelain-pavers.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/porcelain-pavers.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/services/retaining-walls.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/retaining-walls.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/retaining-walls.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/services/retaining-walls.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/retaining-walls.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/retaining-walls.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/services/fire-pits-outdoor-kitchens.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/fire-pits-outdoor-kitchens.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/fire-pits-outdoor-kitchens.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/services/fire-pits-outdoor-kitchens.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/fire-pits-outdoor-kitchens.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/fire-pits-outdoor-kitchens.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/services/outdoor-lighting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/outdoor-lighting.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/outdoor-lighting.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/services/outdoor-lighting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/outdoor-lighting.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/outdoor-lighting.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/services/concrete-installation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/concrete-installation.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/concrete-installation.html" />
+  </url>
+  <url>
+    <loc>https://pavers-crete-llc.vercel.app/es/services/concrete-installation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/concrete-installation.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/concrete-installation.html" />
+  </url>
 </urlset>

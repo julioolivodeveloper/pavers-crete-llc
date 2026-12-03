@@ -6,9 +6,13 @@
     <meta name="description" content="Browse 247 project photos from Pavers' Crete LLC, organized by service: paver patios and walkways, pool decks, natural stone, porcelain pavers, retaining walls, fire pits and outdoor kitchens, and outdoor lighting." />
     <title>Project Portfolio | Pavers' Crete LLC</title>
     <link rel="canonical" href="https://pavers-crete-llc.vercel.app/portfolio.html" />
+    <link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/portfolio.html" />
+    <link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/portfolio.html" />
+    <link rel="alternate" hreflang="x-default" href="https://pavers-crete-llc.vercel.app/portfolio.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Pavers' Crete LLC" />
     <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_US" />
     <meta property="og:url" content="https://pavers-crete-llc.vercel.app/portfolio.html" />
     <meta property="og:title" content="Project Portfolio | Pavers' Crete LLC" />
     <meta property="og:description" content="Browse 247 project photos from Pavers' Crete LLC, organized by service: paver patios and walkways, pool decks, natural stone, porcelain pavers, retaining walls, fire pits and outdoor kitchens, and outdoor lighting." />
@@ -27,7 +31,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
     <link rel="icon" href="assets/logo.jpg" />
-    <link rel="stylesheet" href="styles.css?v=32" />
+    <link rel="stylesheet" href="styles.css?v=33" />
     <script>document.documentElement.classList.add("js");</script>
   </head>
   <body class="portfolio-page">
@@ -39,6 +43,8 @@
           <small>Paving Stones and Concrete Installation</small>
         </span>
       </a>
+
+      <a class="lang-switch" href="es/portfolio.html" hreflang="es" lang="es" aria-label="Ver este sitio en español"><i data-lucide="globe" aria-hidden="true"></i><span>Español</span></a>
 
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
         <i data-lucide="menu"></i>
@@ -489,21 +495,21 @@
             <p class="section-kicker reveal">Project Transformations</p>
             <h2 class="section-title reveal" id="before-after-title">Compare the project photos.</h2>
           </div>
-          <p class="section-copy reveal">Drag the divider to compare the two views in each pair. The first shows a walkway in daylight and after dark; the second follows stonework from construction to completion.</p>
+          <p class="section-copy reveal">Drag the divider to compare the two views in each pair. The first shows a porcelain pool deck during installation and after it was finished; the second follows stonework from construction to completion.</p>
         </div>
         <div class="before-after-grid">
           <article class="before-after-project reveal">
             <div class="comparison-frame comparison-frame-portrait" data-comparison style="--compare-position: 50%">
-              <img class="comparison-after-image" src="assets/before-after-walkway-after.jpg" alt="Paver walkway illuminated by landscape lights at dusk" loading="lazy" />
-              <div class="comparison-before-layer"><img src="assets/before-after-walkway-before.jpg" alt="Paver walkway and landscape in daylight" loading="lazy" /></div>
+              <img class="comparison-after-image" src="assets/work/before-after/porcelain-pool-deck-after.webp" width="900" height="1200" alt="Finished porcelain pool deck inside the screened enclosure" loading="lazy" />
+              <div class="comparison-before-layer"><img src="assets/work/before-after/porcelain-pool-deck-before.webp" width="900" height="1200" alt="Porcelain pavers being installed around a screened pool" loading="lazy" /></div>
               <span class="comparison-label comparison-label-before">Before</span>
               <span class="comparison-label comparison-label-after">After</span>
               <span class="comparison-divider" aria-hidden="true"><span><i data-lucide="arrow-left-right"></i></span></span>
-              <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Reveal the before photo of the paver walkway by moving right; reveal the after photo by moving left" data-comparison-range />
+              <input class="comparison-range" type="range" min="0" max="100" value="50" aria-label="Reveal the before photo of the porcelain pool deck by moving right; reveal the after photo by moving left" data-comparison-range />
             </div>
             <div class="comparison-copy">
-              <div class="comparison-title-row"><span>01</span><h3>Paver Walkway &amp; Lighting</h3></div>
-              <p>The same path is shown in daylight and with the landscape lights on after dusk.</p>
+              <div class="comparison-title-row"><span>01</span><h3>Porcelain Pool Deck</h3></div>
+              <p>The same screened pool area while the porcelain was being installed and after the deck was finished.</p>
             </div>
           </article>
           <article class="before-after-project reveal">
@@ -615,8 +621,8 @@
         </div>
       </div>
       <form class="chat-composer" data-chat-form>
-        <label class="visually-hidden" for="portfolio-chat-question">Ask a question</label>
-        <input id="portfolio-chat-question" name="question" type="text" placeholder="Type your question..." autocomplete="off" data-chat-input />
+        <label class="visually-hidden" for="chat-question">Ask a question</label>
+        <input id="chat-question" name="question" type="text" placeholder="Type your question..." autocomplete="off" data-chat-input />
         <button type="submit" aria-label="Send question"><i data-lucide="arrow-up"></i></button>
       </form>
       <div class="chat-contact-row"><span>Rather talk with someone?</span><button type="button" data-chat-contact>Contact the team</button></div>
@@ -651,6 +657,6 @@
     </div>
 
     <script src="assets/lucide.min.js"></script>
-    <script src="script.js?v=32"></script>
+    <script src="script.js?v=33"></script>
   </body>
 </html>

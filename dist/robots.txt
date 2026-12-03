@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pavers-crete-llc.vercel.app/sitemap.xml

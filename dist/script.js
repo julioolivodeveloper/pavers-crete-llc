@@ -10,12 +10,6 @@ const videoSlides = Array.from(document.querySelectorAll(".reel-slide"));
 const videoPrev = document.querySelector("[data-video-prev]");
 const videoNext = document.querySelector("[data-video-next]");
 const videoCount = document.querySelector("[data-video-count]");
-const galleryViewport = document.querySelector("[data-gallery-viewport]");
-const galleryTrack = document.querySelector("[data-gallery-track]");
-const gallerySlides = Array.from(document.querySelectorAll("[data-gallery-slide]"));
-const galleryPrev = document.querySelector("[data-gallery-prev]");
-const galleryNext = document.querySelector("[data-gallery-next]");
-const galleryCount = document.querySelector("[data-gallery-count]");
 const reviewViewport = document.querySelector("[data-review-viewport]");
 const reviewTrack = document.querySelector("[data-review-track]");
 const reviewSlides = Array.from(document.querySelectorAll("[data-review-slide]"));
@@ -28,11 +22,6 @@ const contactModal = document.querySelector("[data-modal]");
 const contactWhatsAppLink = document.querySelector("[data-contact-whatsapp]");
 const closeModalButtons = Array.from(document.querySelectorAll("[data-close-modal]"));
 const contactTriggers = Array.from(document.querySelectorAll(".contact-trigger"));
-const lightbox = document.querySelector("[data-lightbox-modal]");
-const lightboxImage = document.querySelector("[data-lightbox-image]");
-const lightboxCaption = document.querySelector("[data-lightbox-caption]");
-const lightboxClose = document.querySelector("[data-close-lightbox]");
-const galleryButtons = Array.from(document.querySelectorAll("[data-lightbox]"));
 const chatToggle = document.querySelector("[data-chat-toggle]");
 const chatPanel = document.querySelector("[data-chat-panel]");
 const chatClose = document.querySelector("[data-chat-close]");
@@ -148,64 +137,6 @@ if (videoViewport && videoTrack && videoSlides.length) {
     }
   });
   updateVideoCarousel();
-}
-
-function updateGalleryCarousel() {
-  if (!galleryViewport || !galleryTrack || !gallerySlides.length) return;
-
-  const gap = Number.parseFloat(window.getComputedStyle(galleryTrack).columnGap) || 0;
-  const step = gallerySlides[0].getBoundingClientRect().width + gap;
-  if (!step) return;
-
-  const index = Math.max(0, Math.min(gallerySlides.length - 1, Math.round(galleryViewport.scrollLeft / step)));
-  const visibleCount = Math.max(1, Math.floor((galleryViewport.clientWidth + gap) / step));
-  const lastVisible = Math.min(gallerySlides.length, index + visibleCount);
-  const formatIndex = (value) => String(value).padStart(2, "0");
-
-  if (galleryCount) {
-    galleryCount.textContent = `${formatIndex(index + 1)}-${formatIndex(lastVisible)} / ${formatIndex(gallerySlides.length)}`;
-  }
-  if (galleryPrev) galleryPrev.disabled = galleryViewport.scrollLeft <= 2;
-  if (galleryNext) {
-    galleryNext.disabled = galleryViewport.scrollLeft + galleryViewport.clientWidth >= galleryViewport.scrollWidth - 2;
-  }
-}
-
-function scrollGalleryCarousel(direction) {
-  if (!galleryViewport || !galleryTrack || !gallerySlides.length) return;
-
-  const gap = Number.parseFloat(window.getComputedStyle(galleryTrack).columnGap) || 0;
-  const step = gallerySlides[0].getBoundingClientRect().width + gap;
-  const visibleCount = Math.max(1, Math.floor((galleryViewport.clientWidth + gap) / step));
-  galleryViewport.scrollBy({
-    left: direction * step * Math.max(1, visibleCount - 1),
-    behavior: prefersReducedMotion ? "auto" : "smooth",
-  });
-}
-
-if (galleryViewport && galleryTrack && gallerySlides.length) {
-  let galleryScrollFrame = 0;
-  galleryViewport.addEventListener(
-    "scroll",
-    () => {
-      if (galleryScrollFrame) return;
-      galleryScrollFrame = window.requestAnimationFrame(() => {
-        galleryScrollFrame = 0;
-        updateGalleryCarousel();
-      });
-    },
-    { passive: true }
-  );
-  window.addEventListener("resize", updateGalleryCarousel);
-  if (galleryPrev) galleryPrev.addEventListener("click", () => scrollGalleryCarousel(-1));
-  if (galleryNext) galleryNext.addEventListener("click", () => scrollGalleryCarousel(1));
-  galleryViewport.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
-      event.preventDefault();
-      scrollGalleryCarousel(event.key === "ArrowLeft" ? -1 : 1);
-    }
-  });
-  updateGalleryCarousel();
 }
 
 function updateReviewCarousel() {
@@ -474,8 +405,8 @@ function getFaqAnswer(question) {
   if (/\b(contact|call|text|whatsapp|phone|human|person|talk)\b/.test(value)) {
     return "Call, text, or message Pavers' Crete LLC on WhatsApp at (843) 251-8864. Choose Contact the team below to pick an option.";
   }
-  if (/\b(services?|pavers?|patios?|pools?|walkways?|concrete|retaining wall|steps?|install)\b/.test(value)) {
-    return "The team installs paver patios, pool decks, walkways, steps, retaining walls, and concrete surfaces. Borders and finishing details can be part of the project too.";
+  if (/\b(services?|pavers?|patios?|pools?|walkways?|concrete|retaining wall|steps?|install|stone|travertine|porcelain|fire ?pits?|fireplaces?|kitchens?|grill|lights?|lighting)\b/.test(value)) {
+    return "The team builds paver patios and walkways, pool decks, natural stone and porcelain surfaces, retaining walls and steps, fire pits and outdoor kitchens, outdoor lighting, and concrete. Browse the portfolio to see each kind of work.";
   }
 
   return "I don't have that detail. Contact the team at (843) 251-8864 and choose WhatsApp, text, or call to ask about your project.";
@@ -551,46 +482,9 @@ closeModalButtons.forEach((button) => {
   button.addEventListener("click", closeContactModal);
 });
 
-function openLightbox(button) {
-  if (!lightbox || !lightboxImage || !lightboxCaption) return;
-  const src = button.getAttribute("data-lightbox");
-  const caption = button.getAttribute("data-caption") || "Pavers' Crete LLC project";
-  lightboxImage.src = src;
-  lightboxImage.alt = caption;
-  lightboxCaption.textContent = caption;
-  lightbox.classList.add("is-open");
-  lightbox.setAttribute("aria-hidden", "false");
-  document.body.classList.add("modal-open");
-  if (lightboxClose) lightboxClose.focus();
-}
-
-function closeLightbox() {
-  if (!lightbox || !lightboxImage || !lightboxCaption) return;
-  lightbox.classList.remove("is-open");
-  lightbox.setAttribute("aria-hidden", "true");
-  lightboxImage.src = "";
-  lightboxCaption.textContent = "";
-  document.body.classList.remove("modal-open");
-}
-
-galleryButtons.forEach((button) => {
-  button.addEventListener("click", () => openLightbox(button));
-});
-
-if (lightboxClose) {
-  lightboxClose.addEventListener("click", closeLightbox);
-}
-
-if (lightbox) {
-  lightbox.addEventListener("click", (event) => {
-    if (event.target === lightbox) closeLightbox();
-  });
-}
-
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
   closeContactModal();
-  closeLightbox();
   if (chatPanel && chatPanel.classList.contains("is-open")) closeChat();
   if (nav && nav.classList.contains("is-open")) {
     closeMobileNav();
@@ -606,10 +500,17 @@ const estimateRates = {
   "retaining-wall": { label: "Retaining wall", low: 20, high: 60, unit: "sq ft of exposed wall face", market: "Published South Carolina retaining-wall planning range" },
 };
 
+const customEstimateLabels = {
+  "stone-porcelain": "Natural stone or porcelain",
+  "fire-kitchen": "Fire pit, fireplace, or outdoor kitchen",
+  lighting: "Outdoor lighting",
+  "steps-details": "Steps or finishing details",
+};
+
 function updateEstimateFields() {
   if (!estimateService) return;
   const service = estimateService.value;
-  const fieldType = service === "retaining-wall" ? "wall" : service === "steps-details" ? "custom" : "surface";
+  const fieldType = service === "retaining-wall" ? "wall" : customEstimateLabels[service] ? "custom" : "surface";
 
   estimateFieldGroups.forEach((group) => {
     const isActive = group.dataset.estimateFields === fieldType;
@@ -661,7 +562,7 @@ if (estimatorForm && estimateService) {
     const locationLabel = location || "Horry County, SC planning range";
     let messageLines = [
       "Hi, I used the project estimator on your website.",
-      `Project: ${service === "steps-details" ? "Steps or finishing details" : rate.label}`,
+      `Project: ${rate ? rate.label : customEstimateLabels[service]}`,
       `Location: ${locationLabel}`,
     ];
 
@@ -679,9 +580,9 @@ if (estimatorForm && estimateService) {
     } else {
       estimateTotals.hidden = true;
       estimateHeading.textContent = "This work needs a closer look.";
-      estimateSummary.textContent = details || "Steps and finishing details depend on the layout, materials, and access at the property.";
-      estimateNote.textContent = "There is no reliable flat rate for these details. Send a short description and the team can talk through the next step.";
-      messageLines.push(`Project details: ${details || "I'd like help estimating steps or finishing details."}`);
+      estimateSummary.textContent = details || "This kind of work depends on the layout, materials, and access at the property.";
+      estimateNote.textContent = "There is no reliable flat rate for this kind of work. Send a short description and the team can talk through the next step.";
+      messageLines.push(`Project details: ${details || `I'd like help estimating: ${customEstimateLabels[service].toLowerCase()}.`}`);
     }
 
     const conditions = [];
@@ -693,5 +594,190 @@ if (estimatorForm && estimateService) {
     }
 
     contactWhatsAppLink.href = `https://wa.me/18432518864?text=${encodeURIComponent(messageLines.join("\n"))}`;
+  });
+}
+
+// ----- Portfolio filters -----
+
+const portfolioGroupsWrap = document.querySelector("[data-pf-groups]");
+
+if (portfolioGroupsWrap) {
+  const groups = Array.from(portfolioGroupsWrap.querySelectorAll("[data-pf-group]"));
+  const groupSlugs = groups.map((group) => group.dataset.pfGroup);
+  const filterBar = document.querySelector("[data-pf-filterbar]");
+  const filterScroller = document.querySelector("[data-pf-filter-scroll]");
+  const chips = Array.from(document.querySelectorAll("[data-pf-filterbar] [data-pf-filter]"));
+  const gallery = document.getElementById("gallery");
+  let activeFilter = "all";
+
+  const applyFilter = (slug) => {
+    activeFilter = groupSlugs.includes(slug) ? slug : "all";
+    portfolioGroupsWrap.dataset.pfMode = activeFilter === "all" ? "all" : "single";
+    groups.forEach((group) => {
+      group.hidden = activeFilter !== "all" && group.dataset.pfGroup !== activeFilter;
+    });
+    chips.forEach((chip) => {
+      const isActive = chip.dataset.pfFilter === activeFilter;
+      chip.setAttribute("aria-current", String(isActive));
+      if (isActive && filterScroller) {
+        const left = chip.offsetLeft - (filterScroller.clientWidth - chip.offsetWidth) / 2;
+        filterScroller.scrollTo({ left: Math.max(0, left), behavior: prefersReducedMotion ? "auto" : "smooth" });
+      }
+    });
+  };
+
+  const scrollToGallery = () => {
+    if (!gallery) return;
+    const top = gallery.getBoundingClientRect().top + window.scrollY - (header ? header.offsetHeight : 0) + 1;
+    if (window.scrollY > top || window.scrollY < top - window.innerHeight * 0.4) {
+      window.scrollTo({ top, behavior: prefersReducedMotion ? "auto" : "smooth" });
+    }
+  };
+
+  document.addEventListener("click", (event) => {
+    const trigger = event.target.closest("[data-pf-filter]");
+    if (!trigger) return;
+    event.preventDefault();
+    const slug = trigger.dataset.pfFilter;
+    history.pushState(null, "", slug === "all" ? "#all" : `#${slug}`);
+    applyFilter(slug);
+    scrollToGallery();
+  });
+
+  const syncWithHash = () => {
+    const slug = window.location.hash.slice(1);
+    // Hashes such as #reviews or #videos point to other sections; keep the current filter for those.
+    if (slug === "all" || groupSlugs.includes(slug)) {
+      applyFilter(slug);
+      window.requestAnimationFrame(scrollToGallery);
+    } else if (!slug) {
+      applyFilter("all");
+    }
+  };
+
+  window.addEventListener("popstate", syncWithHash);
+  window.addEventListener("hashchange", syncWithHash);
+  syncWithHash();
+
+  if (filterBar) {
+    const stuckObserver = new IntersectionObserver(
+      ([entry]) => filterBar.classList.toggle("is-stuck", entry.intersectionRatio < 1),
+      { rootMargin: `-${(header ? header.offsetHeight : 72) + 1}px 0px 0px 0px`, threshold: [1] }
+    );
+    stuckObserver.observe(filterBar);
+  }
+}
+
+// ----- Photo viewer (portfolio and service pages) -----
+
+const photoViewer = document.querySelector("[data-pf-lightbox]");
+
+if (photoViewer) {
+  const viewerImage = photoViewer.querySelector("[data-pf-image]");
+  const viewerCaption = photoViewer.querySelector("[data-pf-caption]");
+  const viewerCount = photoViewer.querySelector("[data-pf-count]");
+  const viewerStage = photoViewer.querySelector("[data-pf-stage]");
+  const viewerClose = photoViewer.querySelector("[data-pf-close]");
+  const viewerPrev = photoViewer.querySelector("[data-pf-prev]");
+  const viewerNext = photoViewer.querySelector("[data-pf-next]");
+  const preloaded = new Set();
+  let viewerItems = [];
+  let viewerIndex = 0;
+  let viewerLabel = "";
+  let viewerReturnFocus = null;
+  let pointerStartX = null;
+  let swipedAt = 0;
+
+  const preload = (index) => {
+    const item = viewerItems[(index + viewerItems.length) % viewerItems.length];
+    if (!item || preloaded.has(item.src)) return;
+    preloaded.add(item.src);
+    const image = new Image();
+    image.src = item.src;
+  };
+
+  const showPhoto = (index) => {
+    if (!viewerItems.length) return;
+    viewerIndex = (index + viewerItems.length) % viewerItems.length;
+    const item = viewerItems[viewerIndex];
+    photoViewer.classList.add("is-loading");
+    viewerImage.onload = () => photoViewer.classList.remove("is-loading");
+    viewerImage.src = item.src;
+    viewerImage.alt = item.caption;
+    viewerCaption.textContent = item.caption;
+    viewerCount.textContent = `${viewerLabel} · ${viewerIndex + 1} / ${viewerItems.length}`;
+    const single = viewerItems.length < 2;
+    viewerPrev.hidden = single;
+    viewerNext.hidden = single;
+    preload(viewerIndex + 1);
+    preload(viewerIndex - 1);
+  };
+
+  const openViewer = (trigger) => {
+    const collection = trigger.closest("[data-pf-collection]");
+    const triggers = collection ? Array.from(collection.querySelectorAll("[data-pf-open]")) : [trigger];
+    viewerItems = triggers.map((button) => ({ src: button.dataset.src, caption: button.dataset.caption || "" }));
+    viewerLabel = collection?.dataset.pfLabel || "Project photos";
+    viewerReturnFocus = trigger;
+    photoViewer.hidden = false;
+    document.body.classList.add("modal-open");
+    window.requestAnimationFrame(() => photoViewer.classList.add("is-open"));
+    showPhoto(triggers.indexOf(trigger));
+    viewerClose.focus({ preventScroll: true });
+  };
+
+  const closeViewer = () => {
+    if (photoViewer.hidden) return;
+    photoViewer.classList.remove("is-open");
+    photoViewer.hidden = true;
+    viewerImage.removeAttribute("src");
+    document.body.classList.remove("modal-open");
+    if (viewerReturnFocus) viewerReturnFocus.focus({ preventScroll: true });
+  };
+
+  document.addEventListener("click", (event) => {
+    const trigger = event.target.closest("[data-pf-open]");
+    if (trigger) openViewer(trigger);
+  });
+
+  viewerClose.addEventListener("click", closeViewer);
+  viewerPrev.addEventListener("click", () => showPhoto(viewerIndex - 1));
+  viewerNext.addEventListener("click", () => showPhoto(viewerIndex + 1));
+  photoViewer.addEventListener("click", (event) => {
+    if (Date.now() - swipedAt < 400) return;
+    if (event.target === photoViewer || event.target === viewerStage) closeViewer();
+  });
+
+  photoViewer.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      event.stopPropagation();
+      closeViewer();
+    } else if (event.key === "ArrowLeft") {
+      showPhoto(viewerIndex - 1);
+    } else if (event.key === "ArrowRight") {
+      showPhoto(viewerIndex + 1);
+    } else if (event.key === "Tab") {
+      const focusable = [viewerClose, viewerPrev, viewerNext].filter((element) => !element.hidden);
+      const position = focusable.indexOf(document.activeElement);
+      event.preventDefault();
+      const next = event.shiftKey ? position - 1 : position + 1;
+      focusable[(next + focusable.length) % focusable.length].focus();
+    }
+  });
+
+  viewerStage.addEventListener("pointerdown", (event) => {
+    pointerStartX = event.clientX;
+  });
+  viewerStage.addEventListener("pointerup", (event) => {
+    if (pointerStartX === null) return;
+    const distance = event.clientX - pointerStartX;
+    pointerStartX = null;
+    if (Math.abs(distance) > 45) {
+      swipedAt = Date.now();
+      showPhoto(viewerIndex + (distance < 0 ? 1 : -1));
+    }
+  });
+  viewerStage.addEventListener("pointercancel", () => {
+    pointerStartX = null;
   });
 }

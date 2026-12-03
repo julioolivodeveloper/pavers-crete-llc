@@ -1,0 +1,2708 @@
+{
+ "categories": [
+  {
+   "slug": "paver-patios",
+   "title": "Paver Patios & Walkways",
+   "items": [
+    {
+     "src": "assets/work/paver-patios/paver-patios-01.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-01.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "P03",
+     "caption": "Paver patio with gas fire pit, pergola, and outdoor kitchen"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-02.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-02.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "P07",
+     "caption": "Pergola patio and fire pit lit at dusk"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-03.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-03.webp",
+     "width": 1440,
+     "height": 809,
+     "thumbWidth": 925,
+     "thumbHeight": 520,
+     "ref": "P90",
+     "caption": "Outdoor fireplace on a paver patio with lounge seating"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-04.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-04.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P32",
+     "caption": "Circular cobblestone courtyard around a fountain"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-05.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-05.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P80",
+     "caption": "Paver patio with seat walls lit at night"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-06.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-06.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P63",
+     "caption": "Curved lakeside steps and brick paver patio"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-07.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-07.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "P05",
+     "caption": "Pergola, seat wall, and paver patio beside the house"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-08.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-08.webp",
+     "width": 1440,
+     "height": 809,
+     "thumbWidth": 925,
+     "thumbHeight": 520,
+     "ref": "P11",
+     "caption": "Large paver patio with a built-in grill station"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-09.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-09.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P54",
+     "caption": "Open paver patio framed by seat walls and lights"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-10.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-10.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "P06",
+     "caption": "Fire pit circle set into a paver patio"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-11.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-11.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P40",
+     "caption": "Round paver patio off a screened porch"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-12.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-12.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "P21",
+     "caption": "Lakeside paver patio with lantern columns"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-13.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-13.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P46",
+     "caption": "Circular fire pit patio with curved steps"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-14.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-14.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P64",
+     "caption": "Sweeping lakeside steps in brick pavers"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-15.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-15.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "P02",
+     "caption": "Backyard patio with fire pit and seat wall"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-16.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-16.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "P10",
+     "caption": "Hexagon paver patio with a lit seat wall"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-17.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-17.webp",
+     "width": 1440,
+     "height": 809,
+     "thumbWidth": 925,
+     "thumbHeight": 520,
+     "ref": "P15",
+     "caption": "Lit paver steps leading to a hot tub patio"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-18.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-18.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P47",
+     "caption": "Light paver walkway with a dark border between homes"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-19.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-19.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "P43",
+     "caption": "Garden path with a fountain between two homes"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-20.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-20.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P60",
+     "caption": "Front entry walkway with a contrasting border"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-21.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-21.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P83",
+     "caption": "Light plank pavers under a pergola"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-22.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-22.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "P87",
+     "caption": "Covered patio with hot tub and outdoor kitchen"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-23.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-23.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P24",
+     "caption": "Fire pit patio with a lantern pillar"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-24.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-24.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P33",
+     "caption": "Outdoor fireplace and patio overlooking the lake"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-25.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-25.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P76",
+     "caption": "Fire pit patio with a low wall and planting bed"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-26.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-26.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P77",
+     "caption": "Curving paver walkway through the backyard"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-27.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-27.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P29",
+     "caption": "Stepping-stone path set in river rock"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-28.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-28.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P65",
+     "caption": "Fountain centerpiece on a paver patio"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-29.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-29.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P66",
+     "caption": "Curved steps up to a brick paver patio"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-30.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-30.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P18",
+     "caption": "Herringbone paver ring around a tree"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-31.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-31.webp",
+     "width": 813,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 921,
+     "ref": "P22",
+     "caption": "Paver patio with a soldier-course border"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-32.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-32.webp",
+     "width": 811,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 923,
+     "ref": "P20",
+     "caption": "Paver patio extension along the house"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-33.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-33.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P26",
+     "caption": "Paver patio with a seat wall and column"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-34.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-34.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P45",
+     "caption": "Raised fire pit patio with curved steps"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-35.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-35.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P55",
+     "caption": "Lakeside paver walkway on a retaining wall"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-36.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-36.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P79",
+     "caption": "Lit patio and walkway at night"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-37.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-37.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "P13",
+     "caption": "Covered patio with lit steps"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-38.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-38.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "P12",
+     "caption": "Grill island on a paver patio"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-39.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-39.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P61",
+     "caption": "Front entry walkway with a border detail"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-40.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-40.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P70",
+     "caption": "Side-yard walkway with river-rock edging"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-41.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-41.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "P88",
+     "caption": "Curved patio along a retaining wall"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-42.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-42.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P81",
+     "caption": "Plank pavers under a white pergola"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-43.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-43.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P36",
+     "caption": "Stepping stones and river rock bed"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-44.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-44.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P73",
+     "caption": "Backyard walkway with a paver border"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-45.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-45.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "P68",
+     "caption": "Porch walkway with landscape edging"
+    }
+   ]
+  },
+  {
+   "slug": "pool-decks",
+   "title": "Pool Decks",
+   "items": [
+    {
+     "src": "assets/work/pool-decks/pool-decks-01.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-01.webp",
+     "width": 1440,
+     "height": 959,
+     "thumbWidth": 780,
+     "thumbHeight": 520,
+     "ref": "D55",
+     "caption": "Pool deck and spa at sunset"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-02.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-02.webp",
+     "width": 1440,
+     "height": 959,
+     "thumbWidth": 780,
+     "thumbHeight": 520,
+     "ref": "D54",
+     "caption": "Waterfront pool deck at sunset"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-03.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-03.webp",
+     "width": 1440,
+     "height": 1078,
+     "thumbWidth": 694,
+     "thumbHeight": 520,
+     "ref": "D61",
+     "caption": "Pool deck with spa and landscaping, seen from above"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-04.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-04.webp",
+     "width": 1131,
+     "height": 1020,
+     "thumbWidth": 577,
+     "thumbHeight": 520,
+     "ref": "D57",
+     "caption": "Pool with paver surround, seen from above"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-05.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-05.webp",
+     "width": 1360,
+     "height": 1020,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "D59",
+     "caption": "Pool deck with patio and outdoor dining area"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-06.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-06.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "D60",
+     "caption": "Kidney pool with raised spa and paver deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-07.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-07.webp",
+     "width": 1360,
+     "height": 1020,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "D58",
+     "caption": "Rectangular pool with paver deck and gazebo"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-08.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-08.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D06",
+     "caption": "Waterfront pool deck, seen from above"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-09.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-09.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D18",
+     "caption": "Pool deck with a contrasting band border"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-10.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-10.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D27",
+     "caption": "Pool deck under a shade sail"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-11.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-11.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D63",
+     "caption": "Paver deck around a spa and pool"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-12.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-12.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D72",
+     "caption": "Herringbone brick inlay beside the pool"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-13.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-13.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D67",
+     "caption": "Pool deck with wide coping at sunset"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-14.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-14.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D08",
+     "caption": "Raised pool with paver steps and deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-15.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-15.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D19",
+     "caption": "Pool deck with a decorative border"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-16.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-16.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D70",
+     "caption": "Pool deck with a curved edge"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-17.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-17.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D65",
+     "caption": "Curved pool coping and paver deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-18.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-18.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D62",
+     "caption": "Pool and spa with a paver surround"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-19.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-19.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D68",
+     "caption": "Kidney pool with a warm-toned paver deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-20.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-20.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D71",
+     "caption": "Pool coping and border detail"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-21.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-21.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D07",
+     "caption": "Waterfront pool and deck at sunrise"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-22.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-22.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D10",
+     "caption": "Pool deck under a coastal home"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-23.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-23.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D11",
+     "caption": "Paver steps down to the pool deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-24.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-24.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D09",
+     "caption": "Pool deck steps and raised pool wall"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-25.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-25.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D14",
+     "caption": "Large-format paver pool deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-26.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-26.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D13",
+     "caption": "Pool deck with dark accent bands"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-27.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-27.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D16",
+     "caption": "Paver deck with an inlaid border"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-28.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-28.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D20",
+     "caption": "Covered patio flowing to the pool deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-29.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-29.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D30",
+     "caption": "Bright pool deck with a black border"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-30.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-30.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D36",
+     "caption": "Light pool deck with accent inserts"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-31.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-31.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D37",
+     "caption": "Pool deck with palms and a lake view"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-32.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-32.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D42",
+     "caption": "Checker-pattern pool deck by the water"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-33.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-33.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D44",
+     "caption": "Lit pool deck steps at dusk"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-34.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-34.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D47",
+     "caption": "Pool deck curving to the porch stairs"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-35.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-35.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D53",
+     "caption": "Curved pool deck by the marsh"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-36.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-36.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D41",
+     "caption": "Pool deck with dark accent pavers"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-37.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-37.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D56",
+     "caption": "Pool deck with stone coping"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-38.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-38.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D73",
+     "caption": "Screened pool with a travertine deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-39.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-39.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D77",
+     "caption": "Screened lanai pool deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-40.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-40.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D79",
+     "caption": "Covered lanai with a stone pool deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-41.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-41.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D81",
+     "caption": "Pool deck with a herringbone border"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-42.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-42.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "D82",
+     "caption": "Wide paver steps at the pool deck"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-43.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-43.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "D66",
+     "caption": "Stepping pads across the lawn"
+    }
+   ]
+  },
+  {
+   "slug": "natural-stone",
+   "title": "Natural Stone",
+   "items": [
+    {
+     "src": "assets/work/natural-stone/natural-stone-01.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-01.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N41",
+     "caption": "Natural stone pool deck at a coastal home"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-02.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-02.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N38",
+     "caption": "Freeform pool and spa with a natural stone deck"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-03.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-03.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N29",
+     "caption": "Natural stone deck around a modern pool"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-04.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-04.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N32",
+     "caption": "Lit stone steps and a curved walkway"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-05.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-05.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N47",
+     "caption": "Travertine deck around a freeform pool"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-06.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-06.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N28",
+     "caption": "White stone pool deck with a raised spa"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-07.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-07.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N43",
+     "caption": "Natural stone entry between columns"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-08.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-08.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N64",
+     "caption": "Lit steps beside a stone planter wall"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-09.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-09.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N30",
+     "caption": "Stone pool deck with palm trees"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-10.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-10.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N33",
+     "caption": "Curving natural stone walkway"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-11.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-11.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N50",
+     "caption": "Travertine pool deck and spa"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-12.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-12.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N40",
+     "caption": "Natural stone pool deck at sunset"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-13.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-13.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N42",
+     "caption": "Stone walkway through the front gate"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-14.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-14.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N68",
+     "caption": "Natural stone pool deck under a blue sky"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-15.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-15.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N46",
+     "caption": "Curved stone path through the garden"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-16.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-16.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N35",
+     "caption": "Stone walkway along the pool"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-40.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-40.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N61",
+     "caption": "Travertine covered patio with sliding doors"
+    },
+    {
+     "src": "assets/work/pool-decks/pool-decks-38.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-38.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N53",
+     "caption": "Travertine deck in a screened pool enclosure"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-19.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-19.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N65",
+     "caption": "Lit stone steps at dusk"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-20.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-20.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N21",
+     "caption": "Travertine pool deck in a screened lanai"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-18.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-18.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N11",
+     "caption": "Light stone walkway with a dark border"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-22.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-22.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N44",
+     "caption": "Stone deck around a tree planter"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-23.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-23.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N10",
+     "caption": "Travertine pool deck under the lanai"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-24.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-24.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N04",
+     "caption": "Polished stone walkway beside the house"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-25.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-25.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N37",
+     "caption": "Freeform pool with a natural stone surround"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-26.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-26.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N66",
+     "caption": "Stone planter and steps"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-27.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-27.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N56",
+     "caption": "Travertine deck beside the pool"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-28.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-28.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N12",
+     "caption": "White stone deck with a black border"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-29.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-29.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N01",
+     "caption": "Natural stone deck along the pool edge"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-30.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-30.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N27",
+     "caption": "Travertine patio with a garden border"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-31.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-31.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N49",
+     "caption": "Stone pool deck with spa"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-32.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-32.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "N45",
+     "caption": "Stone steps and walkway beside the house"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-33.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-33.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "N59",
+     "caption": "Travertine pattern detail"
+    }
+   ]
+  },
+  {
+   "slug": "porcelain-pavers",
+   "title": "Porcelain Pavers",
+   "items": [
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-01.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-01.webp",
+     "width": 1198,
+     "height": 1313,
+     "thumbWidth": 520,
+     "thumbHeight": 570,
+     "ref": "C49",
+     "caption": "Porcelain pool deck with pool house and fireplace"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-02.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-02.webp",
+     "width": 1088,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 688,
+     "ref": "C43",
+     "caption": "Porcelain pool deck with lighting at night"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-03.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-03.webp",
+     "width": 1179,
+     "height": 777,
+     "thumbWidth": 789,
+     "thumbHeight": 520,
+     "ref": "C39",
+     "caption": "Porcelain pavers around a lap pool"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-04.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-04.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C44",
+     "caption": "Bright porcelain deck around a rectangular pool"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-05.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-05.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C33",
+     "caption": "Porcelain deck around pool and spa in a screened enclosure"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-06.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-06.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "C12",
+     "caption": "Screened lanai with a porcelain pool deck"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-07.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-07.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C45",
+     "caption": "Porcelain pool deck in full sun"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-08.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-08.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C28",
+     "caption": "Porcelain lanai with an outdoor fireplace"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-09.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-09.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C50",
+     "caption": "Porcelain deck framed by landscaping"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-10.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-10.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C46",
+     "caption": "Porcelain pool deck with a tanning ledge"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-11.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-11.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C32",
+     "caption": "Porcelain pavers around a raised spa"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-12.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-12.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C09",
+     "caption": "Porcelain pool deck under a screen enclosure"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-13.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-13.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C41",
+     "caption": "Porcelain coping and pool deck"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-14.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-14.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "C17",
+     "caption": "Covered lanai with porcelain pavers"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-15.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-15.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C30",
+     "caption": "Large-format porcelain pavers by the pool"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-16.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-16.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "C48",
+     "caption": "Porcelain deck with a lounge area"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-17.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-17.webp",
+     "width": 1306,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 573,
+     "ref": "C10",
+     "caption": "Porcelain deck meeting the pool edge"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-18.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-18.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C35",
+     "caption": "Porcelain deck along a screened pool"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-19.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-19.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "C01",
+     "caption": "Porcelain patio pad with a border"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-20.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-20.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C26",
+     "caption": "Porcelain floor at the outdoor kitchen"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-21.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-21.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "C47",
+     "caption": "Porcelain pool deck along the fence line"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-22.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-22.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C38",
+     "caption": "Porcelain pool deck and enclosure"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-23.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-23.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "C19",
+     "caption": "Porcelain deck with an angled pool edge"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-24.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-24.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "C02",
+     "caption": "Porcelain patio with an inlaid border"
+    },
+    {
+     "src": "assets/work/porcelain-pavers/porcelain-pavers-25.webp",
+     "thumb": "assets/work/porcelain-pavers/thumbs/porcelain-pavers-25.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "C42",
+     "caption": "Porcelain deck edge detail"
+    }
+   ]
+  },
+  {
+   "slug": "retaining-walls",
+   "title": "Retaining Walls & Steps",
+   "items": [
+    {
+     "src": "assets/work/paver-patios/paver-patios-06.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-06.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R63",
+     "caption": "Curved lakeside steps and retaining wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-02.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-02.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R44",
+     "caption": "Lit steps between retaining walls"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-03.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-03.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R17",
+     "caption": "Tall retaining wall with built-in stairs"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-04.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-04.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R62",
+     "caption": "Curved retaining wall steps at the waterfront"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-05.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-05.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R42",
+     "caption": "Wide paver steps through a retaining wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-06.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-06.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R40",
+     "caption": "Terraced retaining wall below a waterfront home"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-07.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-07.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R29",
+     "caption": "Curved retaining wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-08.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-08.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R55",
+     "caption": "Lakeside retaining wall with a paver walkway"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-09.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-09.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R45",
+     "caption": "Lit steps with a herringbone landing"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-10.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-10.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R69",
+     "caption": "Lit stairway between stone walls"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-11.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-11.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R19",
+     "caption": "Stepped retaining wall with stairs"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-12.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-12.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R65",
+     "caption": "Retaining wall with stone columns"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-13.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-13.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R56",
+     "caption": "Retaining wall and walkway along the water"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-14.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-14.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R64",
+     "caption": "Sweeping steps at the water's edge"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-15.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-15.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R43",
+     "caption": "Lit steps through a terraced wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-16.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-16.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R12",
+     "caption": "Wide steps up to the house"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-17.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-17.webp",
+     "width": 1179,
+     "height": 883,
+     "thumbWidth": 694,
+     "thumbHeight": 520,
+     "ref": "R30",
+     "caption": "Retaining wall with a column and river rock"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-18.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-18.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R52",
+     "caption": "Curved brick steps"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-19.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-19.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R10",
+     "caption": "Curved steps built into a wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-20.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-20.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R58",
+     "caption": "Retaining wall with lit steps by the water"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-21.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-21.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R24",
+     "caption": "Curved wall along the waterfront"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-22.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-22.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R18",
+     "caption": "Retaining wall with stairs and a terrace"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-23.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-23.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R60",
+     "caption": "Retaining wall with a river-rock bed"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-24.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-24.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R07",
+     "caption": "Stone steps along the house"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-25.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-25.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R27",
+     "caption": "Terraced walls and stairs"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-26.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-26.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R57",
+     "caption": "Walkway along a waterfront retaining wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-27.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-27.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R16",
+     "caption": "Retaining wall with steps and a planter"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-28.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-28.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R11",
+     "caption": "Wide steps leading up from the yard"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-29.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-29.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R09",
+     "caption": "Retaining wall at the water's edge"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-30.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-30.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R41",
+     "caption": "Retaining wall with stairs on a slope"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-31.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-31.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R22",
+     "caption": "Wall cap and step detail"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-32.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-32.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R15",
+     "caption": "Steps through a low retaining wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-33.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-33.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R66",
+     "caption": "Stone column at the end of a wall"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-35.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-35.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R59",
+     "caption": "Lakeside walkway on a retaining wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-35.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-35.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "R25",
+     "caption": "Curved retaining walls and steps"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-36.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-36.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R67",
+     "caption": "Retaining wall on a sloped lawn"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-37.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-37.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "R31",
+     "caption": "Retaining wall below a waterfront home"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-38.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-38.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "R05",
+     "caption": "Concrete boat ramp with a paver border and wing wall"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-39.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-39.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R14",
+     "caption": "Steps with herringbone landings"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-40.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-40.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "R03",
+     "caption": "Paver walkway between ramp walls"
+    }
+   ]
+  },
+  {
+   "slug": "fire-pits-outdoor-kitchens",
+   "title": "Fire Pits & Outdoor Kitchens",
+   "items": [
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-01.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-01.webp",
+     "width": 1144,
+     "height": 1187,
+     "thumbWidth": 520,
+     "thumbHeight": 540,
+     "ref": "F17",
+     "caption": "Gas fire pit with Adirondack chairs, seen from above"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-02.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-02.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F15",
+     "caption": "Linear fire table lit at dusk"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-03.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-03.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F31",
+     "caption": "Round gas fire pit with lava rock"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-04.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-04.webp",
+     "width": 1125,
+     "height": 1019,
+     "thumbWidth": 574,
+     "thumbHeight": 520,
+     "ref": "F33",
+     "caption": "Fire pit patio at night"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-05.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-05.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F43",
+     "caption": "Fire pit and lantern columns at dusk"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-06.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-06.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F64",
+     "caption": "Outdoor fireplace with hexagon pavers"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-07.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-07.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F57",
+     "caption": "Rectangular fire table on a stone patio"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-08.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-08.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F58",
+     "caption": "Fire table with a paver inlay"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-09.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-09.webp",
+     "width": 1440,
+     "height": 1074,
+     "thumbWidth": 697,
+     "thumbHeight": 520,
+     "ref": "F28",
+     "caption": "Fire pit patio at sunset"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-10.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-10.webp",
+     "width": 1440,
+     "height": 1179,
+     "thumbWidth": 635,
+     "thumbHeight": 520,
+     "ref": "F02",
+     "caption": "Fire pit with seat wall and herringbone border"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-11.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-11.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F63",
+     "caption": "Fire pit table beside the lake"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-03.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-03.webp",
+     "width": 1440,
+     "height": 809,
+     "thumbWidth": 925,
+     "thumbHeight": 520,
+     "ref": "F59",
+     "caption": "Outdoor fireplace with lounge seating"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-13.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-13.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F30",
+     "caption": "Built-in outdoor kitchen with grill"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-14.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-14.webp",
+     "width": 1179,
+     "height": 806,
+     "thumbWidth": 761,
+     "thumbHeight": 520,
+     "ref": "F62",
+     "caption": "Pergola patio with fire pit and planting beds"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-15.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-15.webp",
+     "width": 1125,
+     "height": 1397,
+     "thumbWidth": 520,
+     "thumbHeight": 646,
+     "ref": "F08",
+     "caption": "Stone fire pit with lava rock"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-16.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-16.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "F45",
+     "caption": "Outdoor fireplace with flanking seat walls"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-17.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-17.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F01",
+     "caption": "Fire table with a seat wall"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-18.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-18.webp",
+     "width": 1125,
+     "height": 1110,
+     "thumbWidth": 527,
+     "thumbHeight": 520,
+     "ref": "F12",
+     "caption": "Fire pit patio with a curved border"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-19.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-19.webp",
+     "width": 1125,
+     "height": 1058,
+     "thumbWidth": 553,
+     "thumbHeight": 520,
+     "ref": "F32",
+     "caption": "Fire pit glowing at night"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-20.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-20.webp",
+     "width": 1440,
+     "height": 1045,
+     "thumbWidth": 717,
+     "thumbHeight": 520,
+     "ref": "F27",
+     "caption": "Fire pit patio with lit seat walls"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-21.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-21.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F56",
+     "caption": "Fire table with a lake view"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-22.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-22.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "F11",
+     "caption": "Fire pit circle with raised planters"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-23.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F42",
+     "caption": "Fire pit and torch columns on a concrete patio"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-24.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-24.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F22",
+     "caption": "Outdoor kitchen in a screened lanai"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-38.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-38.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "F60",
+     "caption": "Grill island on a paver patio"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-26.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-26.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "F21",
+     "caption": "Grill station under a pergola"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-27.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-27.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F47",
+     "caption": "Outdoor fireplace on a paver patio"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-28.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-28.webp",
+     "width": 1440,
+     "height": 930,
+     "thumbWidth": 805,
+     "thumbHeight": 520,
+     "ref": "F29",
+     "caption": "Fire pit patio at sunset"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-29.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-29.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F13",
+     "caption": "Fire pit with a seat wall in a wooded yard"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-30.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-30.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F55",
+     "caption": "Gas fire table by the water"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-31.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-31.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F65",
+     "caption": "Outdoor fireplace by the lake"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-32.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-32.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "F53",
+     "caption": "Rectangular fire pit with a stone cap"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-33.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-33.webp",
+     "width": 1125,
+     "height": 601,
+     "thumbWidth": 973,
+     "thumbHeight": 520,
+     "ref": "F09",
+     "caption": "Fire pit set in a herringbone circle"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-34.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-34.webp",
+     "width": 1125,
+     "height": 836,
+     "thumbWidth": 700,
+     "thumbHeight": 520,
+     "ref": "F06",
+     "caption": "Fire pit circle in the lawn"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-35.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-35.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F24",
+     "caption": "Stainless grill and outdoor cabinets"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-36.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-36.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F71",
+     "caption": "Fire table and bar at dusk"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-37.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-37.webp",
+     "width": 1125,
+     "height": 844,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "F14",
+     "caption": "Fire pit circle with a border"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-38.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-38.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "F67",
+     "caption": "Fire pit with a circular paver inlay"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-39.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-39.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F36",
+     "caption": "Fire pit with a brass burner"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-40.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-40.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "F20",
+     "caption": "Lit fire pit at dusk"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-41.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-41.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F38",
+     "caption": "Wall column and fire pit on a concrete patio"
+    },
+    {
+     "src": "assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-42.webp",
+     "thumb": "assets/work/fire-pits-outdoor-kitchens/thumbs/fire-pits-outdoor-kitchens-42.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "F69",
+     "caption": "Outdoor kitchen under a covered patio"
+    }
+   ]
+  },
+  {
+   "slug": "outdoor-lighting",
+   "title": "Outdoor Lighting",
+   "items": [
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-01.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-01.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "L37",
+     "caption": "Lit curving walkway at night"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-02.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-02.webp",
+     "width": 1179,
+     "height": 883,
+     "thumbWidth": 694,
+     "thumbHeight": 520,
+     "ref": "L11",
+     "caption": "Lit seat walls and steps at dusk"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-03.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-03.webp",
+     "width": 1440,
+     "height": 809,
+     "thumbWidth": 925,
+     "thumbHeight": 520,
+     "ref": "L20",
+     "caption": "Patio lighting seen from above at night"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-04.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-04.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L38",
+     "caption": "Lit stepping pads at night"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-02.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-02.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "L08",
+     "caption": "Pergola and fire pit with lighting"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-36.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-36.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "L40",
+     "caption": "Lit patio and walkway at night"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-07.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-07.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "L44",
+     "caption": "Lit stone steps at a modern home"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-08.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-08.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L21",
+     "caption": "Lit fountain courtyard"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-09.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-09.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L28",
+     "caption": "Fire table with under-cap lighting"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-10.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-10.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "L03",
+     "caption": "Color-changing seat wall lights"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-11.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-11.webp",
+     "width": 1179,
+     "height": 958,
+     "thumbWidth": 640,
+     "thumbHeight": 520,
+     "ref": "L16",
+     "caption": "Lit patio seen from above"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-04.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-04.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L46",
+     "caption": "Lit steps and a curved path"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-13.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-13.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "L30",
+     "caption": "Lit wall caps and steps at night"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-14.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-14.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L14",
+     "caption": "Lit retaining wall and planting bed"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-15.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-15.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "L19",
+     "caption": "Patio with string lights and fire pit"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-16.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-16.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "L02",
+     "caption": "Blue seat wall lighting"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-17.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-17.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L39",
+     "caption": "Lit patio walls at night"
+    },
+    {
+     "src": "assets/work/natural-stone/natural-stone-08.webp",
+     "thumb": "assets/work/natural-stone/thumbs/natural-stone-08.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "L43",
+     "caption": "Lit steps beside a planter wall"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-19.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-19.webp",
+     "width": 982,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 763,
+     "ref": "L41",
+     "caption": "LED strip lighting set into porcelain pavers"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-20.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-20.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L31",
+     "caption": "Lit patio wall and steps at dusk"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-21.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-21.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L15",
+     "caption": "Lit column detail at night"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-22.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-22.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L22",
+     "caption": "Walkway path lights"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-23.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-23.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L13",
+     "caption": "Backyard hardscape lighting at night"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-24.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-24.webp",
+     "width": 1179,
+     "height": 878,
+     "thumbWidth": 698,
+     "thumbHeight": 520,
+     "ref": "L12",
+     "caption": "Lit bar seating at dusk"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-09.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-09.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L36",
+     "caption": "Lit steps with a herringbone landing"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-26.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-26.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "L29",
+     "caption": "Lit terrace walls at night"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-27.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-27.webp",
+     "width": 1440,
+     "height": 1080,
+     "thumbWidth": 693,
+     "thumbHeight": 520,
+     "ref": "L32",
+     "caption": "Lanterns on a seat wall"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-28.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-28.webp",
+     "width": 1440,
+     "height": 810,
+     "thumbWidth": 924,
+     "thumbHeight": 520,
+     "ref": "L04",
+     "caption": "Red and white seat wall lights"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-29.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-29.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L26",
+     "caption": "Lit retaining wall at dusk"
+    },
+    {
+     "src": "assets/work/paver-patios/paver-patios-17.webp",
+     "thumb": "assets/work/paver-patios/thumbs/paver-patios-17.webp",
+     "width": 1440,
+     "height": 809,
+     "thumbWidth": 925,
+     "thumbHeight": 520,
+     "ref": "L24",
+     "caption": "Lit steps to the hot tub"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-31.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-31.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L27",
+     "caption": "Fire table with lighting"
+    },
+    {
+     "src": "assets/work/retaining-walls/retaining-walls-15.webp",
+     "thumb": "assets/work/retaining-walls/thumbs/retaining-walls-15.webp",
+     "width": 1080,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 693,
+     "ref": "L48",
+     "caption": "Lit steps through terraced walls"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-33.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-33.webp",
+     "width": 810,
+     "height": 1440,
+     "thumbWidth": 520,
+     "thumbHeight": 924,
+     "ref": "L17",
+     "caption": "Lit fountain walkway"
+    },
+    {
+     "src": "assets/work/outdoor-lighting/outdoor-lighting-34.webp",
+     "thumb": "assets/work/outdoor-lighting/thumbs/outdoor-lighting-34.webp",
+     "width": 1179,
+     "height": 881,
+     "thumbWidth": 696,
+     "thumbHeight": 520,
+     "ref": "L10",
+     "caption": "Backyard patio with wall lights"
+    }
+   ]
+  }
+ ],
+ "extras": {
+  "R04": {
+   "src": "assets/work/concrete/concrete-01.webp",
+   "thumb": "assets/work/concrete/thumbs/concrete-01.webp",
+   "width": 1440,
+   "height": 810,
+   "thumbWidth": 924,
+   "thumbHeight": 520,
+   "ref": "R04",
+   "caption": "Concrete boat ramp with paver walkway and wing walls"
+  },
+  "R06": {
+   "src": "assets/work/concrete/concrete-02.webp",
+   "thumb": "assets/work/concrete/thumbs/concrete-02.webp",
+   "width": 1440,
+   "height": 810,
+   "thumbWidth": 924,
+   "thumbHeight": 520,
+   "ref": "R06",
+   "caption": "Grooved concrete boat ramp with a paver border"
+  },
+  "F37": {
+   "src": "assets/work/concrete/concrete-03.webp",
+   "thumb": "assets/work/concrete/thumbs/concrete-03.webp",
+   "width": 1440,
+   "height": 1080,
+   "thumbWidth": 693,
+   "thumbHeight": 520,
+   "ref": "F37",
+   "caption": "Fire pit on a concrete patio"
+  }
+ },
+ "og": {
+  "D55": "assets/og/d55.jpg",
+  "P03": "assets/og/p03.jpg",
+  "N41": "assets/og/n41.jpg",
+  "C49": "assets/og/c49.jpg",
+  "R40": "assets/og/r40.jpg",
+  "F28": "assets/og/f28.jpg",
+  "L11": "assets/og/l11.jpg",
+  "R04": "assets/og/r04.jpg"
+ }
+}

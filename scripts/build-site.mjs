@@ -19,7 +19,7 @@ import {
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(projectRoot, "dist");
-const ASSET_VERSION = "31";
+const ASSET_VERSION = "32";
 const PREVIEW_COUNT = 9;
 
 const photoData = JSON.parse(await readFile(path.join(projectRoot, "scripts", "data", "photos.json"), "utf8"));

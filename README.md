@@ -4,8 +4,9 @@ Website for Pavers' Crete LLC: paver patios and walkways, pool decks, natural st
 
 ## Live site
 
-- https://pavers-crete-llc.vercel.app (Vercel, serves `dist/` per `vercel.json`)
-- https://julioolivodeveloper.github.io/pavers-crete-llc/ (GitHub Pages workflow)
+- https://www.paverscretellc.com (Vercel, serves `dist/` per `vercel.json`). `paverscretellc.com` and `http://` forward to it.
+- `pavers-crete-llc.vercel.app` forwards every page to the domain (`vercel.json`).
+- https://julioolivodeveloper.github.io/pavers-crete-llc/ only forwards each page to the same page on the domain (`scripts/build-github-pages.mjs`, run by the Pages workflow).
 
 Both deploy automatically when changes are pushed to `main`.
 
@@ -50,6 +51,15 @@ Each article shows its publication date (`date`). Every article in the file is p
 ```sh
 node scripts/build-site.mjs
 ```
+
+## Search engines and security
+
+- Every page has its title, description, canonical address, English/Spanish alternates, and share image. Titles and descriptions mention Myrtle Beach and Horry County, SC.
+- Structured data: the home page describes the business (`HomeAndConstructionBusiness`) and the site, each service page has `Service`, `FAQPage`, and breadcrumbs, the portfolio is a `CollectionPage`, and blog articles are `BlogPosting`.
+- `sitemap.xml` lists every page in both languages with its images. `robots.txt` points to it. `404.html` is shown for addresses that do not exist.
+- Icons are written into the HTML as SVG when the site is built (from `scripts/vendor/lucide.min.js`), so visitors do not download the icon library.
+- `vercel.json` sends security headers (Content-Security-Policy, HSTS, X-Frame-Options, and others) and long cache times. `styles.css` and `script.js` are linked with a hash of their contents, so a new version is picked up right away. The policy allows the one inline script in the page head by its hash; the build stops if that script changes without updating `vercel.json`.
+- If the site adds a new outside service (analytics, a map, a different video host), add its domain to the Content-Security-Policy in `vercel.json`, or the browser will block it.
 
 ## Updating text or the domain
 

@@ -183,10 +183,6 @@ let currentSlide = 0;
 let lastFocusedElement = null;
 let slideTimer;
 
-if (window.lucide) {
-  window.lucide.createIcons();
-}
-
 const onScroll = () => {
   if (!header) return;
   header.classList.toggle("is-scrolled", window.scrollY > 20);

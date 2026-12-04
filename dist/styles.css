@@ -638,7 +638,7 @@ a {
   position: absolute;
   inset: 0;
   z-index: -2;
-  background: url("assets/project-night-courtyard.jpg") center / cover no-repeat;
+  background: url("assets/project-night-courtyard.webp") center / cover no-repeat;
 }
 
 .contact-band::after {
@@ -6161,4 +6161,200 @@ html:not(.js) .pf-group-more {
   .main-nav {
     gap: 15px;
   }
+}
+
+
+/* ----- Home hero: the H1 names the business and what it does ----- */
+
+.hero-title-kicker {
+  margin-bottom: 14px;
+  display: block;
+  color: var(--gold);
+  font-family: "Manrope", sans-serif;
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+/* ----- Footer with service links ----- */
+
+.site-footer {
+  padding: 64px 0 0;
+}
+
+.site-footer .footer-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 40px;
+  padding-bottom: 48px;
+}
+
+.footer-about {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.footer-area {
+  max-width: 320px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.footer-title {
+  margin: 0 0 14px;
+  color: var(--gold);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.footer-col ul {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  list-style: none;
+}
+
+.footer-col a {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  transition: color 160ms ease;
+}
+
+.footer-col a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-bottom {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 20px 0 26px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.56);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 1080px) {
+  .site-footer .footer-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .site-footer {
+    padding-top: 48px;
+  }
+
+  .site-footer .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-bottom: 96px;
+  }
+
+  .hero-title-kicker {
+    font-size: 0.74rem;
+  }
+
+  .footer-bottom {
+    width: min(100% - 32px, 1160px);
+  }
+}
+
+/* ----- 404 page ----- */
+
+.not-found-page {
+  min-height: 100vh;
+  background: var(--cream);
+}
+
+.not-found {
+  width: min(720px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 64px 0 80px;
+  display: grid;
+  gap: 40px;
+}
+
+.not-found-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.not-found-brand img {
+  border-radius: 6px;
+}
+
+.not-found .not-found-code {
+  margin: 0;
+  color: var(--gold);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.not-found h1,
+.not-found h2 {
+  margin: 8px 0 12px;
+  color: var(--ink);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 2.6rem;
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+.not-found h2 {
+  font-size: 2rem;
+}
+
+.not-found p {
+  margin: 0;
+  color: var(--stone-dark);
+  line-height: 1.7;
+}
+
+.not-found-links {
+  margin: 18px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.not-found-links a {
+  min-height: 42px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(22, 35, 52, 0.25);
+  border-radius: 999px;
+  color: var(--navy);
+  background: #ffffff;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.not-found-links a:hover {
+  color: #ffffff;
+  background: var(--navy);
 }

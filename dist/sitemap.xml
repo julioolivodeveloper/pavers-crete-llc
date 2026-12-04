@@ -1,233 +1,1353 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/" />
+    <loc>https://www.paverscretellc.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-02.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/" />
+    <loc>https://www.paverscretellc.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-02.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/portfolio.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/portfolio.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/portfolio.html" />
+    <loc>https://www.paverscretellc.com/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/portfolio.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/portfolio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/portfolio.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-43.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-44.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-45.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-43.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-34.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/portfolio.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/portfolio.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/portfolio.html" />
+    <loc>https://www.paverscretellc.com/es/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/portfolio.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/portfolio.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/portfolio.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-43.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-44.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-45.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-43.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-34.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/services/paver-patios.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/paver-patios.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/paver-patios.html" />
+    <loc>https://www.paverscretellc.com/services/paver-patios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/paver-patios.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/paver-patios.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/paver-patios.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-43.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-44.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-45.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/services/paver-patios.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/paver-patios.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/paver-patios.html" />
+    <loc>https://www.paverscretellc.com/es/services/paver-patios.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/paver-patios.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/paver-patios.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/paver-patios.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-43.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-44.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-45.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/services/pool-decks.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/pool-decks.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/pool-decks.html" />
+    <loc>https://www.paverscretellc.com/services/pool-decks.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/pool-decks.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/pool-decks.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/pool-decks.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-43.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/services/pool-decks.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/pool-decks.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/pool-decks.html" />
+    <loc>https://www.paverscretellc.com/es/services/pool-decks.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/pool-decks.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/pool-decks.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/pool-decks.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-42.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-43.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/services/natural-stone.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/natural-stone.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/natural-stone.html" />
+    <loc>https://www.paverscretellc.com/services/natural-stone.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/natural-stone.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/natural-stone.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/natural-stone.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-33.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/services/natural-stone.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/natural-stone.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/natural-stone.html" />
+    <loc>https://www.paverscretellc.com/es/services/natural-stone.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/natural-stone.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/natural-stone.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/natural-stone.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-33.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/services/porcelain-pavers.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/porcelain-pavers.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/porcelain-pavers.html" />
+    <loc>https://www.paverscretellc.com/services/porcelain-pavers.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/porcelain-pavers.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/porcelain-pavers.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/porcelain-pavers.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-25.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/services/porcelain-pavers.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/porcelain-pavers.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/porcelain-pavers.html" />
+    <loc>https://www.paverscretellc.com/es/services/porcelain-pavers.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/porcelain-pavers.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/porcelain-pavers.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/porcelain-pavers.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-25.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/services/retaining-walls.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/retaining-walls.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/retaining-walls.html" />
+    <loc>https://www.paverscretellc.com/services/retaining-walls.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/retaining-walls.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/retaining-walls.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/retaining-walls.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-40.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/services/retaining-walls.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/retaining-walls.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/retaining-walls.html" />
+    <loc>https://www.paverscretellc.com/es/services/retaining-walls.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/retaining-walls.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/retaining-walls.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/retaining-walls.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-25.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-40.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/services/fire-pits-outdoor-kitchens.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/fire-pits-outdoor-kitchens.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/fire-pits-outdoor-kitchens.html" />
+    <loc>https://www.paverscretellc.com/services/fire-pits-outdoor-kitchens.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/fire-pits-outdoor-kitchens.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/fire-pits-outdoor-kitchens.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/fire-pits-outdoor-kitchens.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-42.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/services/fire-pits-outdoor-kitchens.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/fire-pits-outdoor-kitchens.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/fire-pits-outdoor-kitchens.html" />
+    <loc>https://www.paverscretellc.com/es/services/fire-pits-outdoor-kitchens.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/fire-pits-outdoor-kitchens.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/fire-pits-outdoor-kitchens.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/fire-pits-outdoor-kitchens.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-18.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-30.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-32.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-34.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-35.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-37.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-39.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-40.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-41.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-42.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/services/outdoor-lighting.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/outdoor-lighting.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/outdoor-lighting.html" />
+    <loc>https://www.paverscretellc.com/services/outdoor-lighting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/outdoor-lighting.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/outdoor-lighting.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/outdoor-lighting.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-34.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/services/outdoor-lighting.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/outdoor-lighting.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/outdoor-lighting.html" />
+    <loc>https://www.paverscretellc.com/es/services/outdoor-lighting.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/outdoor-lighting.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/outdoor-lighting.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/outdoor-lighting.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-36.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-11.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-14.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-16.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-19.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-20.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-21.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-24.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-26.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-28.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-29.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-17.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-33.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-34.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/services/concrete-installation.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/concrete-installation.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/concrete-installation.html" />
+    <loc>https://www.paverscretellc.com/services/concrete-installation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/concrete-installation.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/concrete-installation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/concrete-installation.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/concrete/concrete-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/concrete/concrete-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/concrete/concrete-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-41.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/services/concrete-installation.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/services/concrete-installation.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/services/concrete-installation.html" />
+    <loc>https://www.paverscretellc.com/es/services/concrete-installation.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/services/concrete-installation.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/services/concrete-installation.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/services/concrete-installation.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/concrete/concrete-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/concrete/concrete-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-38.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/concrete/concrete-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-41.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/" />
+    <loc>https://www.paverscretellc.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/" />
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/" />
+    <loc>https://www.paverscretellc.com/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/" />
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/paver-patio-cost-horry-county.html</loc>
+    <loc>https://www.paverscretellc.com/blog/paver-patio-cost-horry-county.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/paver-patio-cost-horry-county.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/paver-patio-cost-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/paver-patio-cost-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/paver-patio-cost-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/paver-patio-cost-horry-county.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-16.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/paver-patio-cost-horry-county.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/paver-patio-cost-horry-county.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/paver-patio-cost-horry-county.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/paver-patio-cost-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/paver-patio-cost-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/paver-patio-cost-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/paver-patio-cost-horry-county.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-07.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-16.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/pavers-vs-concrete-patio-myrtle-beach.html</loc>
+    <loc>https://www.paverscretellc.com/blog/pavers-vs-concrete-patio-myrtle-beach.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-12.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/pavers-vs-concrete-patio-myrtle-beach.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/pavers-vs-concrete-patio-myrtle-beach.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/pavers-vs-concrete-patio-myrtle-beach.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-23.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-12.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/pool-deck-materials-south-carolina.html</loc>
+    <loc>https://www.paverscretellc.com/blog/pool-deck-materials-south-carolina.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/pool-deck-materials-south-carolina.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/pool-deck-materials-south-carolina.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/pool-deck-materials-south-carolina.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/pool-deck-materials-south-carolina.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/pool-deck-materials-south-carolina.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-05.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/pool-deck-materials-south-carolina.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/pool-deck-materials-south-carolina.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/pool-deck-materials-south-carolina.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/pool-deck-materials-south-carolina.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/pool-deck-materials-south-carolina.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/pool-deck-materials-south-carolina.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/pool-deck-materials-south-carolina.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-05.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/paver-installation-base-drainage.html</loc>
+    <loc>https://www.paverscretellc.com/blog/paver-installation-base-drainage.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/paver-installation-base-drainage.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/paver-installation-base-drainage.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/paver-installation-base-drainage.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/paver-installation-base-drainage.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/paver-installation-base-drainage.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-10.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/paver-installation-base-drainage.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/paver-installation-base-drainage.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/paver-installation-base-drainage.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/paver-installation-base-drainage.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/paver-installation-base-drainage.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/paver-installation-base-drainage.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/paver-installation-base-drainage.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-15.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-10.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/porcelain-pavers-coastal-homes.html</loc>
+    <loc>https://www.paverscretellc.com/blog/porcelain-pavers-coastal-homes.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/porcelain-pavers-coastal-homes.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/porcelain-pavers-coastal-homes.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/porcelain-pavers-coastal-homes.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/porcelain-pavers-coastal-homes.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/porcelain-pavers-coastal-homes.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-01.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/porcelain-pavers-coastal-homes.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/porcelain-pavers-coastal-homes.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/porcelain-pavers-coastal-homes.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/porcelain-pavers-coastal-homes.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/porcelain-pavers-coastal-homes.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/porcelain-pavers-coastal-homes.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/porcelain-pavers-coastal-homes.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/porcelain-pavers/porcelain-pavers-01.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/fire-pit-outdoor-kitchen-planning.html</loc>
+    <loc>https://www.paverscretellc.com/blog/fire-pit-outdoor-kitchen-planning.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/fire-pit-outdoor-kitchen-planning.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/fire-pit-outdoor-kitchen-planning.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/fire-pit-outdoor-kitchen-planning.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/fire-pit-outdoor-kitchen-planning.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/fire-pit-outdoor-kitchen-planning.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-11.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/fire-pit-outdoor-kitchen-planning.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/fire-pit-outdoor-kitchen-planning.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/fire-pit-outdoor-kitchen-planning.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/fire-pit-outdoor-kitchen-planning.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/fire-pit-outdoor-kitchen-planning.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/fire-pit-outdoor-kitchen-planning.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/fire-pit-outdoor-kitchen-planning.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-13.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/fire-pits-outdoor-kitchens/fire-pits-outdoor-kitchens-11.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/retaining-walls-drainage-horry-county.html</loc>
+    <loc>https://www.paverscretellc.com/blog/retaining-walls-drainage-horry-county.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/retaining-walls-drainage-horry-county.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/retaining-walls-drainage-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/retaining-walls-drainage-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/retaining-walls-drainage-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/retaining-walls-drainage-horry-county.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-21.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/retaining-walls-drainage-horry-county.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/retaining-walls-drainage-horry-county.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/retaining-walls-drainage-horry-county.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/retaining-walls-drainage-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/retaining-walls-drainage-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/retaining-walls-drainage-horry-county.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/retaining-walls-drainage-horry-county.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/retaining-walls/retaining-walls-21.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/paver-care-coastal-climate.html</loc>
+    <loc>https://www.paverscretellc.com/blog/paver-care-coastal-climate.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/paver-care-coastal-climate.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/paver-care-coastal-climate.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/paver-care-coastal-climate.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/paver-care-coastal-climate.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/paver-care-coastal-climate.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-04.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/paver-care-coastal-climate.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/paver-care-coastal-climate.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/paver-care-coastal-climate.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/paver-care-coastal-climate.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/paver-care-coastal-climate.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/paver-care-coastal-climate.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/paver-care-coastal-climate.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/pool-decks/pool-decks-04.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/outdoor-lighting-patios-steps-pools.html</loc>
+    <loc>https://www.paverscretellc.com/blog/outdoor-lighting-patios-steps-pools.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/outdoor-lighting-patios-steps-pools.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/outdoor-lighting-patios-steps-pools.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/outdoor-lighting-patios-steps-pools.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/outdoor-lighting-patios-steps-pools.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/outdoor-lighting-patios-steps-pools.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/outdoor-lighting-patios-steps-pools.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/outdoor-lighting-patios-steps-pools.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/outdoor-lighting-patios-steps-pools.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/outdoor-lighting-patios-steps-pools.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/outdoor-lighting-patios-steps-pools.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/outdoor-lighting-patios-steps-pools.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/outdoor-lighting-patios-steps-pools.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/outdoor-lighting/outdoor-lighting-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/paver-patios/paver-patios-02.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/blog/travertine-natural-stone-pool-walkway.html</loc>
+    <loc>https://www.paverscretellc.com/blog/travertine-natural-stone-pool-walkway.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/travertine-natural-stone-pool-walkway.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/travertine-natural-stone-pool-walkway.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/travertine-natural-stone-pool-walkway.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/travertine-natural-stone-pool-walkway.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/travertine-natural-stone-pool-walkway.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-10.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://pavers-crete-llc.vercel.app/es/blog/travertine-natural-stone-pool-walkway.html</loc>
+    <loc>https://www.paverscretellc.com/es/blog/travertine-natural-stone-pool-walkway.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://pavers-crete-llc.vercel.app/blog/travertine-natural-stone-pool-walkway.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://pavers-crete-llc.vercel.app/es/blog/travertine-natural-stone-pool-walkway.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paverscretellc.com/blog/travertine-natural-stone-pool-walkway.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.paverscretellc.com/es/blog/travertine-natural-stone-pool-walkway.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paverscretellc.com/blog/travertine-natural-stone-pool-walkway.html" />
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.paverscretellc.com/assets/work/natural-stone/natural-stone-10.webp</image:loc></image:image>
   </url>
 </urlset>

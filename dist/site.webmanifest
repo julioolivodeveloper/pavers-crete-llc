@@ -1,0 +1,21 @@
+{
+  "name": "Pavers' Crete LLC",
+  "short_name": "Pavers' Crete",
+  "description": "Pavers' Crete LLC builds paver patios, pool decks, travertine and porcelain, retaining walls, fire pits, outdoor kitchens, lighting, and concrete in Myrtle Beach and Horry County, SC.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fffdf8",
+  "theme_color": "#162334",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

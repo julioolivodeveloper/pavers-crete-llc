@@ -6,7 +6,9 @@
 // The build stops with an error if any Spanish text is missing.
 // Run `python3 scripts/process-photos.py <originals>` first whenever the photo selection changes.
 
-import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
+import { readFile, writeFile, mkdir, rm, readdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { SITE_URL, business, galleryCategories, homePhotos, services, redirects, googleReviews, facebookReels } from "./site-data.mjs";
@@ -16,7 +18,13 @@ import { blogPosts } from "./blog-posts.mjs";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(projectRoot, "dist");
-const ASSET_VERSION = "38";
+
+// styles.css and script.js are cached for a year (vercel.json), so their URLs carry a hash of their contents.
+const ASSET_VERSION = createHash("sha256")
+  .update(await readFile(path.join(dist, "styles.css")))
+  .update(await readFile(path.join(dist, "script.js")))
+  .digest("hex")
+  .slice(0, 10);
 const PREVIEW_COUNT = 9;
 const LANGS = ["en", "es"];
 
@@ -97,6 +105,37 @@ function photo(ref) {
 
 // ----- helpers -----
 
+// Icons: every <i data-lucide="name"> in the generated HTML becomes the same inline SVG that the
+// Lucide library would create in the browser, so the 440 KB library is not loaded by visitors.
+const lucideSandbox = {};
+lucideSandbox.window = lucideSandbox;
+lucideSandbox.self = lucideSandbox;
+vm.createContext(lucideSandbox);
+vm.runInContext(await readFile(path.join(projectRoot, "scripts", "vendor", "lucide.min.js"), "utf8"), lucideSandbox);
+const lucideIcons = lucideSandbox.lucide.icons;
+const LUCIDE_DEFAULTS = { xmlns: "http://www.w3.org/2000/svg", width: "24", height: "24", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", "stroke-width": "2", "stroke-linecap": "round", "stroke-linejoin": "round" };
+const pascalCase = (name) => name.replace(/(^|[-_])(\w)/g, (_, __, letter) => letter.toUpperCase());
+
+function inlineIcons(html) {
+  return html.replace(/<i\b([^>]*)><\/i>/g, (match, attrText) => {
+    const attrs = Object.fromEntries([...attrText.matchAll(/([\w:-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
+    const name = attrs["data-lucide"];
+    if (!name) return match;
+    const node = lucideIcons[pascalCase(name)];
+    if (!node) throw new Error(`Unknown icon "${name}"`);
+    const labelled = Object.keys(attrs).some((key) => key.startsWith("aria-") || key === "role" || key === "title");
+    const merged = { ...LUCIDE_DEFAULTS, "data-lucide": name, ...(labelled ? {} : { "aria-hidden": "true" }), ...attrs };
+    merged.class = ["lucide", `lucide-${name}`, ...(attrs.class || "").split(" ")].filter(Boolean).join(" ");
+    const children = node.map(([tag, childAttrs]) => `<${tag} ${Object.entries(childAttrs).map(([k, v]) => `${k}="${v}"`).join(" ")}/>`).join("");
+    return `<svg ${Object.entries(merged).map(([k, v]) => `${k}="${v}"`).join(" ")}>${children}</svg>`;
+  });
+}
+
+// Links to a folder's index page point at the folder itself ("../index.html#about" -> "../#about"),
+// matching the canonical addresses.
+const cleanIndexLinks = (html) =>
+  html.replace(/href="((?:\.\.\/)*(?:[a-z0-9-]+\/)*)index\.html(#[^"]*)?"/g, (_, folder, hash = "") => `href="${folder || "./"}${hash}"`);
+
 const esc = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const pad = (value) => String(value).padStart(2, "0");
 const absolute = (sitePath) => `${SITE_URL}/${sitePath}`.replace(/\/index\.html$/, "/");
@@ -124,12 +163,14 @@ function shareImage(ref) {
   return { url: absolute(item.src), type: "image/webp", width: item.width, height: item.height };
 }
 
-function headTags(ctx, { title, description, imageRef, imageAlt, ogType = "website", extra = "" }) {
+function headTags(ctx, { title, description, imageRef, imageAlt, ogType = "website", extra = "", preloadImage = "" }) {
   const image = shareImage(imageRef);
   const url = absolute(ctx.sitePath);
   return `<meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="${esc(description)}" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#162334" />
     <title>${esc(title)}</title>
     <link rel="canonical" href="${url}" />
     <link rel="alternate" hreflang="en" href="${absolute(ctx.pagePath)}" />
@@ -156,7 +197,10 @@ function headTags(ctx, { title, description, imageRef, imageAlt, ogType = "websi
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
-    <link rel="icon" href="${ctx.root}assets/logo.jpg" />
+    <link rel="icon" href="${ctx.root}favicon.ico" sizes="48x48" />
+    <link rel="icon" href="${ctx.root}assets/icons/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="${ctx.root}apple-touch-icon.png" />
+    <link rel="manifest" href="${ctx.root}site.webmanifest" />${preloadImage ? `\n    <link rel="preload" as="image" href="${ctx.root}${preloadImage}" fetchpriority="high" />` : ""}
     <link rel="stylesheet" href="${ctx.root}styles.css?v=${ASSET_VERSION}" />
     <script>document.documentElement.classList.add("js");</script>${extra}`;
 }
@@ -179,7 +223,7 @@ function siteHeader(ctx, { current, currentService = "" }) {
   const otherLang = ctx.lang === "es" ? "en" : "es";
   return `<header class="site-header" data-header>
       <a class="brand" href="${page}#home" aria-label="${esc(t.nav.home(business.name))}">
-        <img class="brand-mark" src="${ctx.root}assets/logo.jpg" alt="" aria-hidden="true" />
+        <img class="brand-mark" src="${ctx.root}assets/logo-128.webp" width="52" height="52" alt="" aria-hidden="true" />
         <span>
           <strong>${esc(business.name)}</strong>
           <small>${esc(c.business.tagline)}</small>
@@ -284,7 +328,7 @@ function beforeAfterSection(ctx, { extraClass = "" } = {}) {
   const ba = t.beforeAfter;
   const pairs = [
     { frame: "landscape", before: porcelainPair.before, after: porcelainPair.after, width: porcelainPair.width, height: porcelainPair.height },
-    { frame: "landscape", before: "assets/before-after-stonework-before.jpg", after: "assets/before-after-stonework-after.jpg" },
+    { frame: "landscape", before: "assets/before-after-stonework-before.webp", after: "assets/before-after-stonework-after.webp" },
   ];
   const articles = pairs
     .map((pair, index) => {
@@ -334,13 +378,46 @@ function contactBand(ctx, variant) {
 }
 
 function pageFooter(ctx) {
+  const { t, c } = ctx;
+  const f = t.footer;
+  const home = `${ctx.base}index.html`;
+  const serviceLinks = c.services.map((service) => `<li><a href="${ctx.base}services/${service.slug}.html">${esc(service.title)}</a></li>`).join("\n              ");
   return `<footer class="site-footer">
       <div class="footer-inner">
-        <a class="brand footer-brand" href="${ctx.base}index.html#home" aria-label="${esc(ctx.t.nav.home(business.name))}">
-          <img class="brand-mark" src="${ctx.root}assets/logo.jpg" alt="" aria-hidden="true" />
-          <span><strong>${esc(business.name)}</strong><small>${esc(ctx.c.business.tagline)}</small></span>
-        </a>
-        <button class="footer-contact contact-trigger" type="button"><i data-lucide="phone"></i>${esc(business.phoneDisplay)}</button>
+        <div class="footer-about">
+          <a class="brand footer-brand" href="${home}#home" aria-label="${esc(t.nav.home(business.name))}">
+            <img class="brand-mark" src="${ctx.root}assets/logo-128.webp" width="52" height="52" alt="" aria-hidden="true" />
+            <span><strong>${esc(business.name)}</strong><small>${esc(c.business.tagline)}</small></span>
+          </a>
+          <p class="footer-area">${esc(f.serviceArea)}</p>
+          <a class="footer-contact" href="tel:${business.phoneE164}"><i data-lucide="phone"></i>${esc(business.phoneDisplay)}</a>
+        </div>
+        <nav class="footer-col" aria-label="${esc(f.servicesTitle)}">
+          <p class="footer-title">${esc(f.servicesTitle)}</p>
+          <ul>
+              ${serviceLinks}
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="${esc(f.exploreTitle)}">
+          <p class="footer-title">${esc(f.exploreTitle)}</p>
+          <ul>
+            <li><a href="${ctx.base}portfolio.html">${esc(f.portfolio)}</a></li>
+            ${publishedPosts.length ? `<li><a href="${ctx.base}blog/index.html">${esc(f.blog)}</a></li>` : ""}
+            <li><a href="${home}#estimate">${esc(f.estimate)}</a></li>
+            <li><a href="${business.googleProfile}" target="_blank" rel="noopener">${esc(f.reviews)}</a></li>
+            <li><a href="${ctx.switchHref}" hreflang="${ctx.lang === "es" ? "en" : "es"}" lang="${ctx.lang === "es" ? "en" : "es"}">${esc(t.switchLabel)}</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <p class="footer-title">${esc(f.contactTitle)}</p>
+          <ul>
+            <li><a href="tel:${business.phoneE164}">${esc(f.callOrText)}: ${esc(business.phoneDisplay)}</a></li>
+            <li><a href="${business.whatsapp}" target="_blank" rel="noopener">${esc(f.whatsapp)}</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>${esc(f.rights(new Date().getFullYear(), business.name))}</p>
       </div>
     </footer>`;
 }
@@ -398,12 +475,11 @@ function overlays(ctx) {
       <button class="pf-lightbox-nav is-next" type="button" aria-label="${esc(t.lightbox.next)}" data-pf-next><i data-lucide="chevron-right"></i></button>
     </div>
 
-    <script src="${ctx.root}assets/lucide.min.js"></script>
     <script src="${ctx.root}script.js?v=${ASSET_VERSION}"></script>`;
 }
 
 function htmlPage(ctx, { head, bodyClass, body }) {
-  return `<!doctype html>
+  return cleanIndexLinks(inlineIcons(`<!doctype html>
 <html lang="${ctx.t.htmlLang}">
   <head>
     ${head}
@@ -412,7 +488,7 @@ function htmlPage(ctx, { head, bodyClass, body }) {
     ${body}
   </body>
 </html>
-`;
+`));
 }
 
 
@@ -561,7 +637,18 @@ function blogHighlights(ctx, posts, { id, kicker, title, copy, extraClass = "" }
 }
 
 const jsonLd = (data) => `\n    <script type="application/ld+json">${JSON.stringify(data).replaceAll("<", "\\u003c")}</script>`;
-const publisher = { "@type": "Organization", name: business.name, url: `${SITE_URL}/`, telephone: business.phoneE164, logo: { "@type": "ImageObject", url: absolute("assets/logo.jpg") } };
+const BUSINESS_ID = `${SITE_URL}/#business`;
+const areaServed = [
+  { "@type": "AdministrativeArea", name: "Horry County, South Carolina" },
+  { "@type": "City", name: "Myrtle Beach, South Carolina" },
+];
+// Short reference to the business, used by every page; the full description is on the home page.
+const publisher = { "@type": "HomeAndConstructionBusiness", "@id": BUSINESS_ID, name: business.name, url: `${SITE_URL}/`, telephone: business.phoneE164, logo: { "@type": "ImageObject", url: absolute("assets/logo.jpg") } };
+const homeUrl = (lang) => absolute(lang === "es" ? "es/index.html" : "index.html");
+const breadcrumbs = (items) => ({
+  "@type": "BreadcrumbList",
+  itemListElement: items.map(([name, item], index) => ({ "@type": "ListItem", position: index + 1, name, item })),
+});
 
 function renderBlogIndex(lang) {
   const ctx = pageContext(lang, "blog/index.html");
@@ -614,7 +701,7 @@ function renderBlogIndex(lang) {
   });
 
   return htmlPage(ctx, {
-    head: headTags(ctx, { title: b.metaTitle(business.name), description: b.description, imageRef: "P03", imageAlt: b.heroAlt, extra: ld }),
+    head: headTags(ctx, { title: b.metaTitle(business.name), description: b.description, imageRef: "P03", imageAlt: b.heroAlt, extra: ld, preloadImage: heroPhoto.src }),
     bodyClass: "blog-page",
     body,
   });
@@ -730,7 +817,15 @@ function renderBlogPost(lang, post) {
     <meta property="article:section" content="${esc(service.title)}" />${ld}`;
 
   return htmlPage(ctx, {
-    head: headTags(ctx, { title: `${text.title} | ${business.name}`, description: text.description, imageRef: shareRef, imageAlt: ctx.c.caption(photo(shareRef)), ogType: "article", extra }),
+    head: headTags(ctx, {
+      title: text.title.length > 62 ? text.title : `${text.title} | ${business.name}`,
+      description: text.description,
+      imageRef: shareRef,
+      imageAlt: ctx.c.caption(photo(shareRef)),
+      ogType: "article",
+      extra,
+      preloadImage: cover.src,
+    }),
     bodyClass: "blog-page blog-post-page",
     body,
   });
@@ -891,7 +986,34 @@ function renderServicePage(lang, slug) {
     ${overlays(ctx)}`;
 
   return htmlPage(ctx, {
-    head: headTags(ctx, { title: s.titleSuffix(service.title, business.name), description: service.description, imageRef: service.heroImage, imageAlt: service.heroAlt }),
+    head: headTags(ctx, {
+      title: s.titleSuffix(service.title, business.name),
+      description: service.metaDescription,
+      imageRef: service.heroImage,
+      imageAlt: service.heroAlt,
+      preloadImage: hero.src,
+      extra: jsonLd({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Service",
+            "@id": `${absolute(ctx.sitePath)}#service`,
+            name: service.title,
+            serviceType: service.title,
+            description: service.metaDescription,
+            url: absolute(ctx.sitePath),
+            image: absolute(hero.src),
+            areaServed,
+            provider: publisher,
+          },
+          breadcrumbs([[s.home, homeUrl(lang)], [service.title, absolute(ctx.sitePath)]]),
+          {
+            "@type": "FAQPage",
+            mainEntity: service.faqs.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })),
+          },
+        ],
+      }),
+    }),
     bodyClass: "service-detail-page",
     body,
   });
@@ -999,7 +1121,28 @@ function renderPortfolio(lang) {
     ${overlays(ctx)}`;
 
   return htmlPage(ctx, {
-    head: headTags(ctx, { title: p.metaTitle(business.name), description: p.description(uniquePhotoCount, business.name), imageRef: "P03", imageAlt: p.heroAlt }),
+    head: headTags(ctx, {
+      title: p.metaTitle(business.name),
+      description: p.description(uniquePhotoCount, business.name),
+      imageRef: "P03",
+      imageAlt: p.heroAlt,
+      preloadImage: heroPhoto.src,
+      extra: jsonLd({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            name: p.title,
+            description: p.description(uniquePhotoCount, business.name),
+            url: absolute(ctx.sitePath),
+            inLanguage: t.blog.dateLocale,
+            primaryImageOfPage: absolute(heroPhoto.src),
+            about: publisher,
+          },
+          breadcrumbs([[t.blog.home, homeUrl(lang)], [p.title, absolute(ctx.sitePath)]]),
+        ],
+      }),
+    }),
     bodyClass: "portfolio-page",
     body,
   });
@@ -1039,7 +1182,7 @@ function renderHome(lang) {
           </a>`;
     })
     .join("\n          ");
-  const ctaThumbs = ["D61", "N38", "L37"].map((ref) => `<img src="${root}${photo(ref).thumb}" alt="" loading="lazy" decoding="async" />`).join("");
+  const ctaThumbs = ["D61", "N38", "L37"].map((ref) => `<img src="${root}${photo(ref).thumb}" width="${photo(ref).thumbWidth}" height="${photo(ref).thumbHeight}" alt="" loading="lazy" decoding="async" />`).join("");
   const categoriesWord = t.numberWords[c.categories.length] ?? String(c.categories.length);
 
   const serviceCards = c.services
@@ -1074,7 +1217,7 @@ function renderHome(lang) {
 
         <div class="hero-overlay"></div>
         <div class="hero-content">
-          <h1 class="hero-title reveal">${esc(business.name)}</h1>
+          <h1 class="hero-title reveal"><span class="hero-title-kicker">${esc(h.hero.titleKicker)}</span>${esc(business.name)}</h1>
           <p class="hero-typewriter reveal">
             <span data-typewriter data-phrases="${esc(h.hero.phrases.join("|"))}" aria-hidden="true">${esc(h.hero.phrases[0])}</span>
             <span class="typewriter-cursor" aria-hidden="true"></span>
@@ -1098,13 +1241,13 @@ function renderHome(lang) {
         <div class="about-layout">
           <div class="about-visual" role="group" aria-label="${esc(h.about.visualAria(business.name))}">
             <figure class="about-photo about-photo-main reveal">
-              <img src="${img("P05")}" alt="${esc(h.about.mainAlt)}" loading="lazy" />
+              <img src="${img("P05")}" width="${photo("P05").width}" height="${photo("P05").height}" alt="${esc(h.about.mainAlt)}" loading="lazy" decoding="async" />
             </figure>
             <figure class="about-photo about-photo-detail reveal">
-              <img src="${img("L37")}" alt="${esc(h.about.detailAlt)}" loading="lazy" />
+              <img src="${img("L37")}" width="${photo("L37").width}" height="${photo("L37").height}" alt="${esc(h.about.detailAlt)}" loading="lazy" decoding="async" />
             </figure>
             <div class="about-stamp reveal">
-              <img src="${root}assets/logo.jpg" alt="" aria-hidden="true" />
+              <img src="${root}assets/logo-128.webp" width="64" height="64" alt="" aria-hidden="true" />
               <span>
                 <strong>${esc(business.name)}</strong>
                 <small>${esc(h.about.stamp)}</small>
@@ -1288,7 +1431,7 @@ function renderHome(lang) {
 
       <section class="feature-split">
         <div class="feature-image reveal">
-          <img src="${img("L38")}" alt="${esc(h.feature.alt)}" loading="lazy" />
+          <img src="${img("L38")}" width="${photo("L38").width}" height="${photo("L38").height}" alt="${esc(h.feature.alt)}" loading="lazy" decoding="async" />
         </div>
         <div class="feature-copy section-shell">
           <p class="section-kicker reveal">${esc(h.feature.kicker)}</p>
@@ -1326,9 +1469,65 @@ function renderHome(lang) {
     ${overlays(ctx)}`;
 
   return htmlPage(ctx, {
-    head: headTags(ctx, { title: h.metaTitle(business.name), description: h.description(business.name), imageRef: homePhotos.shareImage, imageAlt: h.shareAlt(business.name) }),
+    head: headTags(ctx, {
+      title: h.metaTitle(business.name),
+      description: h.description(business.name),
+      imageRef: homePhotos.shareImage,
+      imageAlt: h.shareAlt(business.name),
+      preloadImage: photo(homePhotos.heroSlides[0].ref).src,
+      extra: jsonLd({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": `${SITE_URL}/#website`,
+            name: business.name,
+            url: `${SITE_URL}/`,
+            inLanguage: ["en-US", "es-US"],
+            publisher: { "@id": BUSINESS_ID },
+          },
+          {
+            ...publisher,
+            description: h.description(business.name),
+            image: Object.values(photoData.og).map((src) => absolute(src)),
+            priceRange: "$$",
+            areaServed,
+            address: { "@type": "PostalAddress", addressRegion: "SC", addressCountry: "US" },
+            sameAs: [business.googleProfile],
+            hasOfferCatalog: {
+              "@type": "OfferCatalog",
+              name: h.services.title,
+              itemListElement: c.services.map((service) => ({
+                "@type": "Offer",
+                itemOffered: { "@type": "Service", name: service.title, url: absolute(`${lang === "es" ? "es/" : ""}services/${service.slug}.html`) },
+              })),
+            },
+          },
+        ],
+      }),
+    }),
     body,
   });
+}
+
+// Images listed per page help them appear in image search.
+function sitemapImages(page) {
+  const refs = new Set();
+  const add = (ref) => refs.add(photo(ref).src);
+  if (page === "index.html") homePhotos.heroSlides.forEach((slide) => add(slide.ref));
+  if (page === "portfolio.html") photoData.categories.forEach((category) => category.items.forEach((item) => refs.add(item.src)));
+  const service = services.find((entry) => page === `services/${entry.slug}.html`);
+  if (service) {
+    add(service.heroImage);
+    add(service.detailImage);
+    (service.category ? photosByCategory.get(service.category) : service.gallery.map(photo)).forEach((item) => refs.add(item.src));
+  }
+  const post = publishedPosts.find((entry) => page === `blog/${entry.slug}.html`);
+  if (post) {
+    add(post.image);
+    [...post.en.body.matchAll(/\{\{photo (\w+)\}\}/g)].forEach((match) => add(match[1]));
+  }
+  return [...refs].slice(0, 1000).map((src) => `\n    <image:image><image:loc>${absolute(src)}</image:loc></image:image>`).join("");
 }
 
 function sitemap() {
@@ -1346,15 +1545,84 @@ function sitemap() {
     <loc>${own}</loc>${lastmod.has(page) ? `\n    <lastmod>${lastmod.get(page)}</lastmod>` : ""}
     <xhtml:link rel="alternate" hreflang="en" href="${absolute(page)}" />
     <xhtml:link rel="alternate" hreflang="es" href="${absolute(`es/${page}`)}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="${absolute(page)}" />${sitemapImages(page)}
   </url>`;
     }))
     .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${entries}
 </urlset>
 `;
 }
+
+// Vercel shows this page for any address that does not exist. Links are absolute from the site root
+// because the page can be served at any depth.
+function renderNotFound() {
+  const en = ui.en.notFound;
+  const es = ui.es.notFound;
+  const links = (lang) => {
+    const t = ui[lang];
+    const prefix = lang === "es" ? "/es/" : "/";
+    return `<ul class="not-found-links">
+          <li><a href="${prefix}">${esc(t.notFound.home)}</a></li>
+          <li><a href="${prefix}#services">${esc(t.nav.services)}</a></li>
+          <li><a href="${prefix}portfolio.html">${esc(t.nav.portfolio)}</a></li>
+          <li><a href="${prefix}blog/">${esc(t.nav.blog)}</a></li>
+          <li><a href="tel:${business.phoneE164}">${esc(business.phoneDisplay)}</a></li>
+        </ul>`;
+  };
+  return `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>${esc(en.title)} | ${esc(business.name)}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="stylesheet" href="/styles.css?v=${ASSET_VERSION}" />
+  </head>
+  <body class="not-found-page">
+    <main class="not-found">
+      <a class="not-found-brand" href="/"><img src="/assets/logo-128.webp" width="64" height="64" alt="" /><span>${esc(business.name)}</span></a>
+      <section>
+        <p class="not-found-code">404</p>
+        <h1>${esc(en.title)}</h1>
+        <p>${esc(en.copy)}</p>
+        ${links("en")}
+      </section>
+      <section lang="es">
+        <h2>${esc(es.title)}</h2>
+        <p>${esc(es.copy)}</p>
+        ${links("es")}
+      </section>
+    </main>
+  </body>
+</html>
+`;
+}
+
+const webManifest = () =>
+  `${JSON.stringify(
+    {
+      name: business.name,
+      short_name: "Pavers' Crete",
+      description: ui.en.home.description(business.name),
+      start_url: "/",
+      display: "browser",
+      background_color: "#fffdf8",
+      theme_color: "#162334",
+      icons: [
+        { src: "/assets/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+        { src: "/assets/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+      ],
+    },
+    null,
+    2
+  )}\n`;
 
 // ----- write everything -----
 
@@ -1385,6 +1653,15 @@ for (const redirect of redirects) {
   await writeFile(path.join(dist, "services", `${redirect.slug}.html`), renderRedirect(redirect));
 }
 await writeFile(path.join(dist, "sitemap.xml"), sitemap());
+await writeFile(path.join(dist, "404.html"), renderNotFound());
+await writeFile(path.join(dist, "site.webmanifest"), webManifest());
+
+// The Content-Security-Policy in vercel.json allows the one inline script in <head> by its hash.
+const inlineScriptHash = createHash("sha256").update('document.documentElement.classList.add("js");').digest("base64");
+const vercelConfig = await readFile(path.join(projectRoot, "vercel.json"), "utf8");
+if (!vercelConfig.includes(`'sha256-${inlineScriptHash}'`)) {
+  throw new Error(`vercel.json must allow the inline script with 'sha256-${inlineScriptHash}' in its Content-Security-Policy`);
+}
 await writeFile(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 
 console.log(`Built ${pageCount} pages (English and Spanish), ${redirects.length} redirects, sitemap. Portfolio: ${uniquePhotoCount} photos.`);

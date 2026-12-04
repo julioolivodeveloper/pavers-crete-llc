@@ -1,12 +1,8 @@
 // Blog articles, in English and Spanish. Edit here, then run `node scripts/build-site.mjs`.
 //
-// A post goes live on its `date` (South Carolina time). Posts dated in the future are not
-// built until that day; the "Publish scheduled blog posts" GitHub workflow rebuilds the site
-// every morning, so each one appears on its own date without anyone touching the repo.
-//
 // Fields:
 //   slug     file name, the same in both languages (blog/<slug>.html and es/blog/<slug>.html)
-//   date     publication date, YYYY-MM-DD
+//   date     publication date shown on the article, YYYY-MM-DD
 //   service  slug of the related service page (scripts/site-data.mjs)
 //   image    portfolio photo reference used as the cover (scripts/photos.json)
 //   en / es  title, description (meta description and card summary), body
@@ -20,7 +16,7 @@
 //   [text](estimate)             link to the estimator on the home page
 //   [text](service:pool-decks)   link to a service page
 //   [text](portfolio:pool-decks) link to a portfolio category
-//   [text](blog:some-slug)       link to another post (it must not be dated later than this one)
+//   [text](blog:some-slug)       link to another post
 
 export const blogPosts = [
   {
@@ -32,7 +28,7 @@ export const blogPosts = [
       title: "How Much Does a Paver Patio Cost in Horry County? A Planning Guide for 2027",
       description: "Planning a paver patio in Myrtle Beach, Conway, or elsewhere in Horry County? See a per-square-foot planning range and the site details that move the price.",
       body: `
-If you are pricing a paver patio in Horry County, the first number most people want is a price per square foot. It is a useful starting point, but the final cost of a patio depends on much more than its size. This guide walks through a realistic planning range and the details that push a project up or down, so you can set a budget before the first site visit.
+If you are pricing a paver patio in Horry County for 2027, the first number most people want is a price per square foot. It is a useful starting point, but the final cost of a patio depends on much more than its size. This guide walks through a realistic planning range and the details that push a project up or down, so you can set a budget before the first site visit.
 
 ## A planning range to start from
 
@@ -92,7 +88,7 @@ Want to see finished work first? Browse the [paver patio and walkway photos](por
       title: "¿Cuánto cuesta un patio de adoquines en el condado de Horry? Guía para planear su presupuesto en 2027",
       description: "¿Planea un patio de adoquines en Myrtle Beach, Conway u otra parte del condado de Horry? Vea un rango por pie cuadrado y los detalles del terreno que cambian el precio.",
       body: `
-Cuando alguien cotiza un patio de adoquines en el condado de Horry, lo primero que quiere saber es el precio por pie cuadrado. Es un buen punto de partida, pero el costo final de un patio depende de mucho más que su tamaño. Esta guía explica un rango realista para planear y los detalles que suben o bajan el precio, para que pueda fijar un presupuesto antes de la primera visita.
+Cuando alguien cotiza un patio de adoquines en el condado de Horry para 2027, lo primero que quiere saber es el precio por pie cuadrado. Es un buen punto de partida, pero el costo final de un patio depende de mucho más que su tamaño. Esta guía explica un rango realista para planear y los detalles que suben o bajan el precio, para que pueda fijar un presupuesto antes de la primera visita.
 
 ## Un rango para empezar a planear
 
@@ -156,10 +152,10 @@ La mayor parte del trabajo de un patio de adoquines está debajo de la superfici
     service: "concrete-installation",
     image: "F42",
     en: {
-      title: "Pavers or Concrete for a Patio Near Myrtle Beach? How to Choose",
+      title: "Pavers or Concrete for a Patio Near Myrtle Beach? How to Choose in 2027",
       description: "Comparing pavers and poured concrete for a patio in Horry County: upfront cost, cracks and repairs, heat, drainage, and how each one looks over time.",
       body: `
-Pavers and poured concrete are the two most common choices for a backyard patio along the Grand Strand. Pavers' Crete LLC installs both, so this is not a pitch for one over the other. Each makes sense in different situations, and the right answer depends on your budget, how you use the space, and what your yard is like.
+If a new patio is on your list for 2027, pavers and poured concrete are the two most common choices along the Grand Strand. Pavers' Crete LLC installs both, so this is not a pitch for one over the other. Each makes sense in different situations, and the right answer depends on your budget, how you use the space, and what your yard is like.
 
 ## Upfront cost
 
@@ -201,10 +197,10 @@ Many properties use both, with concrete in one area and pavers in another. If yo
 `,
     },
     es: {
-      title: "¿Adoquines o concreto para un patio cerca de Myrtle Beach? Cómo elegir",
+      title: "¿Adoquines o concreto para un patio cerca de Myrtle Beach? Cómo elegir en 2027",
       description: "Comparamos adoquines y concreto colado para un patio en el condado de Horry: costo inicial, grietas y reparaciones, calor, drenaje y cómo se ve cada uno con el tiempo.",
       body: `
-Los adoquines y el concreto colado son las dos opciones más comunes para un patio trasero en el Grand Strand. Pavers' Crete LLC instala ambos, así que esto no es para convencerle de uno sobre el otro. Cada uno conviene en situaciones distintas, y la respuesta correcta depende de su presupuesto, de cómo usa el espacio y de cómo es su terreno.
+Si un patio nuevo está en sus planes para 2027, los adoquines y el concreto colado son las dos opciones más comunes en el Grand Strand. Pavers' Crete LLC instala ambos, así que esto no es para convencerle de uno sobre el otro. Cada uno conviene en situaciones distintas, y la respuesta correcta depende de su presupuesto, de cómo usa el espacio y de cómo es su terreno.
 
 ## Costo inicial
 
@@ -253,10 +249,10 @@ Muchas propiedades usan los dos, con concreto en un área y adoquines en otra. S
     service: "pool-decks",
     image: "D61",
     en: {
-      title: "Best Pool Deck Materials for South Carolina Summers",
+      title: "Best Pool Deck Materials for South Carolina Summers: 2027 Guide",
       description: "Pavers, travertine, porcelain, or concrete? How each pool deck material handles heat, wet feet, salt water, and upkeep for pools in Horry County.",
       body: `
-A pool deck in Horry County works hard. It sits in strong sun from late spring into fall, it stays wet, and it takes splashing from chlorine or salt-water pools. The material you choose affects how comfortable the deck is barefoot, how slippery it gets, and how much care it needs. Here is how the four most common options compare.
+A pool deck in Horry County works hard. It sits in strong sun from late spring into fall, it stays wet, and it takes splashing from chlorine or salt-water pools. The material you choose affects how comfortable the deck is barefoot, how slippery it gets, and how much care it needs. If you are building or redoing a pool deck in 2027, here is how the four most common options compare.
 
 ## Concrete pavers
 
@@ -300,10 +296,10 @@ Browse the [pool deck photos](portfolio:pool-decks) to compare materials on real
 `,
     },
     es: {
-      title: "Los mejores materiales para el área de la piscina en los veranos de Carolina del Sur",
+      title: "Los mejores materiales para el área de la piscina en los veranos de Carolina del Sur: guía 2027",
       description: "¿Adoquines, travertino, porcelanato o concreto? Cómo responde cada material del área de la piscina al calor, los pies mojados, el agua salada y el mantenimiento en el condado de Horry.",
       body: `
-El área de una piscina en el condado de Horry trabaja duro. Recibe sol fuerte desde finales de la primavera hasta el otoño, se mantiene mojada y aguanta salpicaduras de piscinas con cloro o con agua salada. El material que elija cambia qué tan cómodo es caminar descalzo, qué tan resbaloso se pone y cuánto cuidado necesita. Así se comparan las cuatro opciones más comunes.
+El área de una piscina en el condado de Horry trabaja duro. Recibe sol fuerte desde finales de la primavera hasta el otoño, se mantiene mojada y aguanta salpicaduras de piscinas con cloro o con agua salada. El material que elija cambia qué tan cómodo es caminar descalzo, qué tan resbaloso se pone y cuánto cuidado necesita. Si va a construir o renovar el área de su piscina en 2027, así se comparan las cuatro opciones más comunes.
 
 ## Adoquines de concreto
 
@@ -350,14 +346,14 @@ Vea las [fotos de áreas de piscina](portfolio:pool-decks) para comparar materia
 
   {
     slug: "paver-installation-base-drainage",
-    date: "2026-12-10",
+    date: "2026-12-03",
     service: "paver-patios",
     image: "P02",
     en: {
-      title: "What Happens Before the Pavers Go Down: Base, Drainage, and Sandy Soil",
+      title: "Paver Installation in 2027: Base, Drainage, and Sandy Soil Explained",
       description: "The steps under a paver patio that decide how long it lasts: utility marking, excavation, slope, compacted base, and edge restraint, explained for Horry County yards.",
       body: `
-When a paver patio fails, the problem is almost always underneath it. Sunken spots, rocking pavers, and puddles that never drain usually trace back to the base, not the pavers. Here is what happens below the surface, so you know what to ask about before your project starts.
+When a paver patio fails, the problem is almost always underneath it. Sunken spots, rocking pavers, and puddles that never drain usually trace back to the base, not the pavers. Here is what happens below the surface, so you know what to ask about before your 2027 project starts.
 
 ## 1. Marking utilities and the layout
 
@@ -406,10 +402,10 @@ See finished work in the [paver patio and walkway gallery](portfolio:paver-patio
 `,
     },
     es: {
-      title: "Lo que pasa antes de colocar los adoquines: base, drenaje y suelo arenoso",
+      title: "Instalación de adoquines en 2027: base, drenaje y suelo arenoso",
       description: "Los pasos debajo de un patio de adoquines que deciden cuánto dura: marcar servicios, excavar, dar pendiente, compactar la base y contener las orillas, explicados para terrenos del condado de Horry.",
       body: `
-Cuando un patio de adoquines falla, el problema casi siempre está debajo. Las zonas hundidas, los adoquines flojos y los charcos que nunca se secan casi siempre vienen de la base, no de los adoquines. Esto es lo que pasa bajo la superficie, para que sepa qué preguntar antes de empezar su proyecto.
+Cuando un patio de adoquines falla, el problema casi siempre está debajo. Las zonas hundidas, los adoquines flojos y los charcos que nunca se secan casi siempre vienen de la base, no de los adoquines. Esto es lo que pasa bajo la superficie, para que sepa qué preguntar antes de empezar su proyecto en 2027.
 
 ## 1. Marcar los servicios y el trazo
 
@@ -461,14 +457,14 @@ Vea trabajos terminados en la [galería de patios y caminos de adoquín](portfol
 
   {
     slug: "porcelain-pavers-coastal-homes",
-    date: "2026-12-17",
+    date: "2026-12-03",
     service: "porcelain-pavers",
     image: "C39",
     en: {
-      title: "Porcelain Pavers for Coastal Homes: Pros, Limits, and Best Uses",
+      title: "Porcelain Pavers for Coastal Homes in 2027: Pros, Limits, and Best Uses",
       description: "Thinking about porcelain pavers for a pool deck or lanai near Myrtle Beach? What porcelain does well, where it needs extra care, and what to ask before you choose it.",
       body: `
-Porcelain pavers have become a popular choice for pool decks, lanais, and patios along the coast. They give a clean, modern look that is hard to get with other materials. They also have a few limits worth understanding before you choose them.
+Porcelain pavers have become a popular choice for pool decks, lanais, and patios along the coast. They give a clean, modern look that is hard to get with other materials. If you are choosing materials for a 2027 project, it also helps to understand their limits before you decide.
 
 ## What porcelain pavers are
 
@@ -513,10 +509,10 @@ Want to see porcelain on real projects? Browse the [porcelain paver gallery](por
 `,
     },
     es: {
-      title: "Adoquines de porcelanato para casas en la costa: ventajas, límites y mejores usos",
+      title: "Adoquines de porcelanato para casas en la costa en 2027: ventajas, límites y mejores usos",
       description: "¿Piensa en porcelanato para el área de la piscina o una terraza techada cerca de Myrtle Beach? Lo que el porcelanato hace bien, dónde necesita más cuidado y qué preguntar antes de elegirlo.",
       body: `
-Los adoquines de porcelanato se han vuelto una opción popular para áreas de piscina, terrazas techadas y patios en la costa. Dan un aspecto limpio y moderno que es difícil lograr con otros materiales. También tienen algunos límites que conviene entender antes de elegirlos.
+Los adoquines de porcelanato se han vuelto una opción popular para áreas de piscina, terrazas techadas y patios en la costa. Dan un aspecto limpio y moderno que es difícil lograr con otros materiales. Si está eligiendo materiales para un proyecto en 2027, también conviene entender sus límites antes de decidir.
 
 ## Qué son los adoquines de porcelanato
 
@@ -564,14 +560,14 @@ Como cualquier material, el porcelanato oscuro se calienta con el sol directo, y
 
   {
     slug: "fire-pit-outdoor-kitchen-planning",
-    date: "2026-12-24",
+    date: "2026-12-03",
     service: "fire-pits-outdoor-kitchens",
     image: "F30",
     en: {
-      title: "Planning a Fire Pit or Outdoor Kitchen for Year-Round Use on the Grand Strand",
+      title: "Fire Pits and Outdoor Kitchens for Year-Round Use on the Grand Strand: 2027 Planning Guide",
       description: "Mild winters make fire pits and outdoor kitchens useful most of the year in Horry County. How to plan the placement, fuel, seating, and space before you build.",
       body: `
-Winters along the Grand Strand are mild enough that a fire pit gets real use from fall through early spring, and an outdoor kitchen can be used most of the year. Here is how to plan one so it works for the way you live.
+Winters along the Grand Strand are mild enough that a fire pit gets real use from fall through early spring, and an outdoor kitchen can be used most of the year. If you want one ready for 2027, here is how to plan it so it works for the way you live.
 
 ## Start with how you want to use it
 
@@ -612,10 +608,10 @@ Browse [fire pits and outdoor kitchens](portfolio:fire-pits-outdoor-kitchens) fo
 `,
     },
     es: {
-      title: "Cómo planear un fogatero o una cocina exterior para usarlos todo el año en el Grand Strand",
+      title: "Fogateros y cocinas exteriores para usar todo el año en el Grand Strand: guía 2027",
       description: "Los inviernos templados permiten usar fogateros y cocinas exteriores casi todo el año en el condado de Horry. Cómo planear la ubicación, el combustible, los asientos y el espacio antes de construir.",
       body: `
-Los inviernos en el Grand Strand son lo bastante templados para que un fogatero se use de verdad desde el otoño hasta el inicio de la primavera, y una cocina exterior se puede usar casi todo el año. Así puede planear uno para que funcione con su forma de vivir.
+Los inviernos en el Grand Strand son lo bastante templados para que un fogatero se use de verdad desde el otoño hasta el inicio de la primavera, y una cocina exterior se puede usar casi todo el año. Si quiere tener uno listo en 2027, así puede planearlo para que funcione con su forma de vivir.
 
 ## Empiece por cómo lo quiere usar
 
@@ -659,14 +655,14 @@ Vea [fogateros y cocinas exteriores](portfolio:fire-pits-outdoor-kitchens) para 
 
   {
     slug: "retaining-walls-drainage-horry-county",
-    date: "2026-12-31",
+    date: "2026-12-03",
     service: "retaining-walls",
     image: "R17",
     en: {
-      title: "Retaining Walls and Drainage in Horry County: What to Know Before You Build",
+      title: "Retaining Walls and Drainage in Horry County: What to Know Before You Build in 2027",
       description: "Heavy rain, sandy soil, and lakefront lots shape retaining wall projects in Horry County. How drainage, height, cost, and planning affect a wall that lasts.",
       body: `
-A retaining wall holds back soil where the ground changes height. Along the Grand Strand, walls are often built to level a backyard, frame a patio, add steps down a slope, or edge a lake or pond. The part of the job that decides whether a wall stands for decades is mostly hidden: how it handles water.
+A retaining wall holds back soil where the ground changes height. Along the Grand Strand, walls are often built to level a backyard, frame a patio, add steps down a slope, or edge a lake or pond. If a wall is part of your plans for 2027, keep in mind that the part of the job that decides whether it stands for decades is mostly hidden: how it handles water.
 
 ## Water is the main force on a wall
 
@@ -713,10 +709,10 @@ Browse [retaining walls and steps](portfolio:retaining-walls) in the portfolio, 
 `,
     },
     es: {
-      title: "Muros de contención y drenaje en el condado de Horry: lo que debe saber antes de construir",
+      title: "Muros de contención y drenaje en el condado de Horry: lo que debe saber antes de construir en 2027",
       description: "La lluvia fuerte, el suelo arenoso y los terrenos junto a lagos definen los muros de contención en el condado de Horry. Cómo influyen el drenaje, la altura, el costo y la planeación en un muro que dure.",
       body: `
-Un muro de contención sostiene la tierra donde el terreno cambia de altura. En el Grand Strand, los muros se construyen muchas veces para nivelar un patio trasero, enmarcar un patio, agregar escalones en una pendiente u orillar un lago o estanque. La parte del trabajo que decide si un muro dura décadas casi no se ve: cómo maneja el agua.
+Un muro de contención sostiene la tierra donde el terreno cambia de altura. En el Grand Strand, los muros se construyen muchas veces para nivelar un patio trasero, enmarcar un patio, agregar escalones en una pendiente u orillar un lago o estanque. Si un muro está en sus planes para 2027, tenga en cuenta que la parte del trabajo que decide si dura décadas casi no se ve: cómo maneja el agua.
 
 ## El agua es la fuerza principal sobre un muro
 
@@ -766,14 +762,14 @@ Vea [muros de contención y escalones](portfolio:retaining-walls) en el portafol
 
   {
     slug: "paver-care-coastal-climate",
-    date: "2027-01-07",
+    date: "2026-12-03",
     service: "paver-patios",
     image: "P07",
     en: {
-      title: "Caring for Pavers in a Humid Coastal Climate: Cleaning, Joint Sand, and Sealing",
+      title: "Caring for Pavers in a Humid Coastal Climate: A 2027 Guide to Cleaning, Joint Sand, and Sealing",
       description: "Pollen, mildew, storms, and summer heat all leave a mark on pavers in Horry County. A simple routine for cleaning, joint sand, sealing, stains, and storm checks.",
       body: `
-Pavers are low maintenance, not no maintenance. In Horry County, spring pollen, humid summers, shady corners, and heavy storms each leave their mark. A little attention each season keeps a patio or pool deck looking good and catches small problems early.
+Pavers are low maintenance, not no maintenance. In Horry County, spring pollen, humid summers, shady corners, and heavy storms each leave their mark. A little attention each season of 2027 keeps a patio or pool deck looking good and catches small problems early.
 
 ## Every few weeks
 
@@ -820,10 +816,10 @@ One advantage of pavers is that a settled area can be lifted, the base corrected
 `,
     },
     es: {
-      title: "Cómo cuidar los adoquines en un clima costero húmedo: limpieza, arena de juntas y sellado",
+      title: "Cómo cuidar los adoquines en un clima costero húmedo: guía 2027 de limpieza, arena de juntas y sellado",
       description: "El polen, el moho, las tormentas y el calor del verano dejan huella en los adoquines del condado de Horry. Una rutina sencilla de limpieza, arena de juntas, sellado, manchas y revisión después de tormentas.",
       body: `
-Los adoquines necesitan poco mantenimiento, pero no ninguno. En el condado de Horry, el polen de la primavera, los veranos húmedos, los rincones con sombra y las tormentas fuertes dejan su huella. Un poco de atención en cada temporada mantiene bonito un patio o el área de la piscina y ayuda a detectar a tiempo los problemas pequeños.
+Los adoquines necesitan poco mantenimiento, pero no ninguno. En el condado de Horry, el polen de la primavera, los veranos húmedos, los rincones con sombra y las tormentas fuertes dejan su huella. Un poco de atención en cada temporada de 2027 mantiene bonito un patio o el área de la piscina y ayuda a detectar a tiempo los problemas pequeños.
 
 ## Cada pocas semanas
 
@@ -873,14 +869,14 @@ Una ventaja de los adoquines es que un área hundida se puede levantar, corregir
 
   {
     slug: "outdoor-lighting-patios-steps-pools",
-    date: "2027-01-14",
+    date: "2026-12-03",
     service: "outdoor-lighting",
     image: "L20",
     en: {
-      title: "Outdoor Lighting for Patios, Steps, and Pool Decks: A Practical Guide",
+      title: "Outdoor Lighting for Patios, Steps, and Pool Decks: A 2027 Guide",
       description: "Plan outdoor lighting that makes steps safer and patios usable after dark, with tips on placement, warm light, controls, salt air, and sea turtle rules near the beach.",
       body: `
-In a Grand Strand summer, much of the time spent on a patio or pool deck is in the evening, after the heat breaks. Good lighting makes that time safer and more comfortable, and it shows off the hardscape. The best results come from planning the lighting along with the patio, walls, and steps, not afterward.
+In a Grand Strand summer, much of the time spent on a patio or pool deck is in the evening, after the heat breaks. Good lighting makes that time safer and more comfortable, and it shows off the hardscape. If you are planning a new patio or pool deck for 2027, the best results come from planning the lighting along with the patio, walls, and steps, not afterward.
 
 ## Light what keeps people safe first
 
@@ -923,10 +919,10 @@ See examples in the [outdoor lighting gallery](portfolio:outdoor-lighting), or l
 `,
     },
     es: {
-      title: "Iluminación exterior para patios, escalones y áreas de piscina: guía práctica",
+      title: "Iluminación exterior para patios, escalones y áreas de piscina: guía 2027",
       description: "Planee una iluminación exterior que haga más seguros los escalones y permita usar el patio de noche, con consejos de ubicación, luz cálida, controles, aire salino y reglas por las tortugas marinas cerca de la playa.",
       body: `
-En un verano del Grand Strand, buena parte del tiempo en el patio o junto a la piscina se pasa por la tarde y la noche, cuando baja el calor. Una buena iluminación hace ese tiempo más seguro y más cómodo, y luce el trabajo de piedra y adoquín. Los mejores resultados se logran cuando la iluminación se planea junto con el patio, los muros y los escalones, no después.
+En un verano del Grand Strand, buena parte del tiempo en el patio o junto a la piscina se pasa por la tarde y la noche, cuando baja el calor. Una buena iluminación hace ese tiempo más seguro y más cómodo, y luce el trabajo de piedra y adoquín. Si planea un patio o un área de piscina nueva para 2027, los mejores resultados se logran cuando la iluminación se planea junto con el patio, los muros y los escalones, no después.
 
 ## Primero ilumine lo que mantiene segura a la gente
 
@@ -972,14 +968,14 @@ Vea ejemplos en la [galería de iluminación exterior](portfolio:outdoor-lightin
 
   {
     slug: "travertine-natural-stone-pool-walkway",
-    date: "2027-01-21",
+    date: "2026-12-03",
     service: "natural-stone",
     image: "N41",
     en: {
-      title: "Travertine and Natural Stone for Pool Decks and Walkways: What Homeowners Ask",
+      title: "Travertine and Natural Stone in 2027: What Homeowners Ask About Pool Decks and Walkways",
       description: "Is travertine a good choice for a pool deck in South Carolina? Answers about heat, finishes, sealing, salt water, patterns, and natural stone walkways.",
       body: `
-Travertine and other natural stones are a favorite around pools and entries at coastal homes. Every piece is a little different, and the light colors suit the setting. Here are answers to the questions homeowners ask most often before choosing natural stone.
+Travertine and other natural stones are a favorite around pools and entries at coastal homes. Every piece is a little different, and the light colors suit the setting. Here are answers to the questions homeowners ask most often before choosing natural stone for a 2027 project.
 
 ## Does travertine stay cool around a pool?
 
@@ -1021,10 +1017,10 @@ Browse the [natural stone gallery](portfolio:natural-stone) for travertine and s
 `,
     },
     es: {
-      title: "Travertino y piedra natural para piscinas y caminos: lo que más preguntan los propietarios",
+      title: "Travertino y piedra natural en 2027: lo que más preguntan los propietarios sobre piscinas y caminos",
       description: "¿El travertino es buena opción para el área de la piscina en Carolina del Sur? Respuestas sobre calor, acabados, sellado, agua salada, diseños y caminos de piedra natural.",
       body: `
-El travertino y otras piedras naturales son de los favoritos alrededor de las piscinas y en las entradas de las casas de la costa. Cada pieza es un poco distinta, y los colores claros van bien con el entorno. Estas son las respuestas a lo que más preguntan los propietarios antes de elegir piedra natural.
+El travertino y otras piedras naturales son de los favoritos alrededor de las piscinas y en las entradas de las casas de la costa. Cada pieza es un poco distinta, y los colores claros van bien con el entorno. Estas son las respuestas a lo que más preguntan los propietarios antes de elegir piedra natural para un proyecto en 2027.
 
 ## ¿El travertino se mantiene fresco junto a la piscina?
 

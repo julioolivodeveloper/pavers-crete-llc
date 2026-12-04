@@ -4,7 +4,6 @@
 //   scripts/data/photos.json + scripts/captions-es.json (photos and captions)
 //   scripts/blog-posts.mjs                             (blog articles in both languages)
 // The build stops with an error if any Spanish text is missing.
-// Blog posts dated after today (South Carolina time) are left out until their date.
 // Run `python3 scripts/process-photos.py <originals>` first whenever the photo selection changes.
 
 import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
@@ -419,10 +418,6 @@ function htmlPage(ctx, { head, bodyClass, body }) {
 
 // ----- blog -----
 
-// A post is published on its date in South Carolina. BLOG_TODAY=YYYY-MM-DD previews another day.
-const TODAY = process.env.BLOG_TODAY || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
-if (!/^\d{4}-\d{2}-\d{2}$/.test(TODAY)) throw new Error(`BLOG_TODAY must look like 2026-12-03, got "${TODAY}"`);
-
 const postsBySlug = new Map();
 for (const post of blogPosts) {
   const where = `blog post "${post.slug}" in scripts/blog-posts.mjs`;
@@ -446,9 +441,7 @@ function checkLinkTarget(target, post) {
   if (kind === "service" && services.some((service) => service.slug === value)) return;
   if (kind === "portfolio" && photosByCategory.has(value)) return;
   if (kind === "blog") {
-    const linked = postsBySlug.get(value);
-    if (!linked) throw new Error(`Blog post "${post.slug}" links to unknown post "${value}"`);
-    if (linked.date > post.date) throw new Error(`Blog post "${post.slug}" links to "${value}", which is published later (${linked.date})`);
+    if (!postsBySlug.has(value)) throw new Error(`Blog post "${post.slug}" links to unknown post "${value}"`);
     return;
   }
   throw new Error(`Blog post "${post.slug}" has an unknown link target "${target}"`);
@@ -472,9 +465,8 @@ for (const post of blogPosts) {
   en.links.forEach((target) => checkLinkTarget(target, post));
 }
 
-const byNewest = (a, b) => b.date.localeCompare(a.date);
-const publishedPosts = blogPosts.filter((post) => post.date <= TODAY).sort(byNewest);
-const scheduledPosts = blogPosts.filter((post) => post.date > TODAY).sort((a, b) => a.date.localeCompare(b.date));
+// Newest first; posts with the same date keep their order from scripts/blog-posts.mjs.
+const publishedPosts = [...blogPosts].sort((a, b) => b.date.localeCompare(a.date));
 
 function formatDate(lang, date) {
   return new Intl.DateTimeFormat(ui[lang].blog.dateLocale, { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
@@ -1370,7 +1362,7 @@ for (const lang of LANGS) {
   }
   pageCount += 2 + services.length;
 
-  // The blog folder is rebuilt from scratch so a post moved to a later date disappears until then.
+  // The blog folder is rebuilt from scratch so renamed or removed posts do not linger.
   const blogDir = path.join(languageRoot, "blog");
   await rm(blogDir, { recursive: true, force: true });
   if (publishedPosts.length) {
@@ -1389,5 +1381,4 @@ await writeFile(path.join(dist, "sitemap.xml"), sitemap());
 await writeFile(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 
 console.log(`Built ${pageCount} pages (English and Spanish), ${redirects.length} redirects, sitemap. Portfolio: ${uniquePhotoCount} photos.`);
-const nextPost = scheduledPosts[0];
-console.log(`Blog (today is ${TODAY}): ${publishedPosts.length} published, ${scheduledPosts.length} scheduled${nextPost ? `, next on ${nextPost.date}: ${nextPost.slug}` : ""}.`);
+console.log(`Blog: ${publishedPosts.length} articles in each language.`);

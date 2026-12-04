@@ -44,13 +44,11 @@ The client's original photos are not stored in the repository. They live in one 
 
 Articles live in `scripts/blog-posts.mjs`, one entry per article with its English and Spanish text. The format of the article body is described at the top of that file. The build creates `blog/index.html`, one page per article in each language, a section with the latest articles on the home page, and related articles on each service page. Every article is listed in `sitemap.xml` with its date and carries article data for search engines.
 
-Each article has a publication date. The build leaves out articles dated after today (South Carolina time), so an article dated in the future appears the first time the site is rebuilt on or after that date:
+Each article shows its publication date (`date`). Every article in the file is published when the site is built:
 
 ```sh
-node scripts/build-site.mjs   # prints how many articles are published and when the next one is due
+node scripts/build-site.mjs
 ```
-
-Commit and push the rebuilt `dist/` to publish it. To preview the blog as it will look on a later date without publishing anything, run `BLOG_TODAY=2027-01-21 node scripts/build-site.mjs`, then run the build again without it before committing.
 
 ## Updating text or the domain
 

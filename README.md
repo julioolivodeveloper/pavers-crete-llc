@@ -18,6 +18,7 @@ Both deploy automatically when changes are pushed to `main`.
   - `scripts/site-data-es.mjs`: the Spanish version of that content.
   - `scripts/i18n.mjs`: interface and home page text in both languages.
   - `scripts/captions-es.json`: Spanish photo captions (English captions are in `scripts/photos.json`).
+  - `scripts/blog-posts.mjs`: blog articles in English and Spanish.
   - `dist/script.js`: chat answers and estimator messages in both languages (top of the file).
 - The build stops with an error if any Spanish text is missing, so nothing ships half translated.
 - `dist/assets/work/` holds the portfolio photos and the porcelain before/after pair (WebP). They are generated; do not edit them by hand.
@@ -38,6 +39,18 @@ The client's original photos are not stored in the repository. They live in one 
    ```sh
    node scripts/build-site.mjs
    ```
+
+## Blog
+
+Articles live in `scripts/blog-posts.mjs`, one entry per article with its English and Spanish text. The format of the article body is described at the top of that file. The build creates `blog/index.html`, one page per article in each language, a section with the latest articles on the home page, and related articles on each service page. Every article is listed in `sitemap.xml` with its date and carries article data for search engines.
+
+Each article has a publication date. The build leaves out articles dated after today (South Carolina time), so an article dated in the future appears the first time the site is rebuilt on or after that date:
+
+```sh
+node scripts/build-site.mjs   # prints how many articles are published and when the next one is due
+```
+
+Commit and push the rebuilt `dist/` to publish it. To preview the blog as it will look on a later date without publishing anything, run `BLOG_TODAY=2027-01-21 node scripts/build-site.mjs`, then run the build again without it before committing.
 
 ## Updating text or the domain
 

@@ -2,19 +2,22 @@
 //   scripts/site-data.mjs + scripts/site-data-es.mjs  (services, categories, reviews)
 //   scripts/i18n.mjs                                  (interface text)
 //   scripts/data/photos.json + scripts/captions-es.json (photos and captions)
+//   scripts/blog-posts.mjs                             (blog articles in both languages)
 // The build stops with an error if any Spanish text is missing.
+// Blog posts dated after today (South Carolina time) are left out until their date.
 // Run `python3 scripts/process-photos.py <originals>` first whenever the photo selection changes.
 
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { SITE_URL, business, galleryCategories, homePhotos, services, redirects, googleReviews, facebookReels } from "./site-data.mjs";
 import { businessEs, galleryCategoriesEs, homePhotosEs, servicesEs, googleReviewsEs } from "./site-data-es.mjs";
 import { ui } from "./i18n.mjs";
+import { blogPosts } from "./blog-posts.mjs";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(projectRoot, "dist");
-const ASSET_VERSION = "36";
+const ASSET_VERSION = "37";
 const PREVIEW_COUNT = 9;
 const LANGS = ["en", "es"];
 
@@ -122,7 +125,7 @@ function shareImage(ref) {
   return { url: absolute(item.src), type: "image/webp", width: item.width, height: item.height };
 }
 
-function headTags(ctx, { title, description, imageRef, imageAlt }) {
+function headTags(ctx, { title, description, imageRef, imageAlt, ogType = "website", extra = "" }) {
   const image = shareImage(imageRef);
   const url = absolute(ctx.sitePath);
   return `<meta charset="UTF-8" />
@@ -133,7 +136,7 @@ function headTags(ctx, { title, description, imageRef, imageAlt }) {
     <link rel="alternate" hreflang="en" href="${absolute(ctx.pagePath)}" />
     <link rel="alternate" hreflang="es" href="${absolute(`es/${ctx.pagePath}`)}" />
     <link rel="alternate" hreflang="x-default" href="${absolute(ctx.pagePath)}" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="${ogType}" />
     <meta property="og:site_name" content="${esc(business.name)}" />
     <meta property="og:locale" content="${ctx.t.ogLocale}" />
     <meta property="og:locale:alternate" content="${ctx.lang === "es" ? ui.en.ogLocale : ui.es.ogLocale}" />
@@ -156,7 +159,7 @@ function headTags(ctx, { title, description, imageRef, imageAlt }) {
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
     <link rel="icon" href="${ctx.root}assets/logo.jpg" />
     <link rel="stylesheet" href="${ctx.root}styles.css?v=${ASSET_VERSION}" />
-    <script>document.documentElement.classList.add("js");</script>`;
+    <script>document.documentElement.classList.add("js");</script>${extra}`;
 }
 
 function serviceMenu(ctx, currentSlug = "") {
@@ -169,7 +172,11 @@ function serviceMenu(ctx, currentSlug = "") {
 function siteHeader(ctx, { current, currentService = "" }) {
   const { t, c } = ctx;
   const page = current === "home" ? "" : `${ctx.base}index.html`;
-  const reviewsHref = current === "home" ? "#reviews" : "#reviews";
+  // Blog pages have no reviews section, so their link goes to the home page reviews.
+  const reviewsHref = current === "blog" ? `${ctx.base}index.html#reviews` : "#reviews";
+  const blogLink = publishedPosts.length
+    ? `\n        <a href="${ctx.base}blog/index.html"${current === "blog" ? ' aria-current="page"' : ""}><i class="nav-icon" data-lucide="newspaper" aria-hidden="true"></i><span>${esc(t.nav.blog)}</span></a>`
+    : "";
   const otherLang = ctx.lang === "es" ? "en" : "es";
   return `<header class="site-header" data-header>
       <a class="brand" href="${page}#home" aria-label="${esc(t.nav.home(business.name))}">
@@ -196,7 +203,7 @@ function siteHeader(ctx, { current, currentService = "" }) {
 ${serviceMenu(ctx, currentService)}
         </div>
         <a href="${page}#process"><i class="nav-icon" data-lucide="list-checks" aria-hidden="true"></i><span>${esc(t.nav.process)}</span></a>
-        <a href="${ctx.base}portfolio.html"${current === "portfolio" ? ' aria-current="page"' : ""}><i class="nav-icon" data-lucide="images" aria-hidden="true"></i><span>${esc(t.nav.portfolio)}</span></a>
+        <a href="${ctx.base}portfolio.html"${current === "portfolio" ? ' aria-current="page"' : ""}><i class="nav-icon" data-lucide="images" aria-hidden="true"></i><span>${esc(t.nav.portfolio)}</span></a>${blogLink}
         <a href="${reviewsHref}"><i class="nav-icon" data-lucide="star" aria-hidden="true"></i><span>${esc(t.nav.reviews)}</span></a>
         <button class="nav-cta contact-trigger" type="button"><i class="nav-icon" data-lucide="message-circle" aria-hidden="true"></i><span>${esc(t.nav.contact)}</span></button>
       </nav>
@@ -409,6 +416,334 @@ function htmlPage(ctx, { head, bodyClass, body }) {
 `;
 }
 
+
+// ----- blog -----
+
+// A post is published on its date in South Carolina. BLOG_TODAY=YYYY-MM-DD previews another day.
+const TODAY = process.env.BLOG_TODAY || new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+if (!/^\d{4}-\d{2}-\d{2}$/.test(TODAY)) throw new Error(`BLOG_TODAY must look like 2026-12-03, got "${TODAY}"`);
+
+const postsBySlug = new Map();
+for (const post of blogPosts) {
+  const where = `blog post "${post.slug}" in scripts/blog-posts.mjs`;
+  if (!/^[a-z0-9-]+$/.test(post.slug ?? "")) throw new Error(`Blog slugs use lowercase letters, numbers, and dashes: ${where}`);
+  if (postsBySlug.has(post.slug)) throw new Error(`Duplicate ${where}`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(post.date ?? "")) throw new Error(`Date must look like 2026-12-03: ${where}`);
+  if (!services.some((service) => service.slug === post.service)) throw new Error(`Unknown service "${post.service}": ${where}`);
+  photo(post.image);
+  for (const lang of LANGS) {
+    for (const key of ["title", "description", "body"]) {
+      if (typeof post[lang]?.[key] !== "string" || !post[lang][key].trim()) throw new Error(`Missing ${lang === "es" ? "Spanish" : "English"} ${key}: ${where}`);
+    }
+  }
+  postsBySlug.set(post.slug, post);
+}
+
+// Each link in a post body: [label](estimate | service:slug | portfolio:category | blog:slug)
+function checkLinkTarget(target, post) {
+  if (target === "estimate") return;
+  const [kind, value] = target.split(":");
+  if (kind === "service" && services.some((service) => service.slug === value)) return;
+  if (kind === "portfolio" && photosByCategory.has(value)) return;
+  if (kind === "blog") {
+    const linked = postsBySlug.get(value);
+    if (!linked) throw new Error(`Blog post "${post.slug}" links to unknown post "${value}"`);
+    if (linked.date > post.date) throw new Error(`Blog post "${post.slug}" links to "${value}", which is published later (${linked.date})`);
+    return;
+  }
+  throw new Error(`Blog post "${post.slug}" has an unknown link target "${target}"`);
+}
+
+for (const post of blogPosts) {
+  const shape = (lang) => {
+    const body = post[lang].body;
+    return {
+      headings: (body.match(/^## /gm) || []).length,
+      photos: [...body.matchAll(/\{\{photo (\w+)\}\}/g)].map((match) => match[1]),
+      links: [...body.matchAll(/\]\(([^)]+)\)/g)].map((match) => match[1]),
+    };
+  };
+  const en = shape("en");
+  const es = shape("es");
+  if (JSON.stringify(en) !== JSON.stringify(es)) {
+    throw new Error(`The Spanish version of blog post "${post.slug}" has different headings, photos, or links than the English one`);
+  }
+  en.photos.forEach(photo);
+  en.links.forEach((target) => checkLinkTarget(target, post));
+}
+
+const byNewest = (a, b) => b.date.localeCompare(a.date);
+const publishedPosts = blogPosts.filter((post) => post.date <= TODAY).sort(byNewest);
+const scheduledPosts = blogPosts.filter((post) => post.date > TODAY).sort((a, b) => a.date.localeCompare(b.date));
+
+function formatDate(lang, date) {
+  return new Intl.DateTimeFormat(ui[lang].blog.dateLocale, { dateStyle: "long", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
+}
+
+const wordCount = (body) => body.replace(/\{\{photo \w+\}\}/g, " ").replace(/\]\([^)]+\)/g, " ").split(/\s+/).filter((word) => /\p{L}/u.test(word)).length;
+const readMinutes = (body) => Math.max(2, Math.round(wordCount(body) / 200));
+const headingId = (text) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
+function postLinkHref(ctx, target) {
+  if (target === "estimate") return `${ctx.base}index.html#estimate`;
+  const [kind, value] = target.split(":");
+  if (kind === "service") return `${ctx.base}services/${value}.html`;
+  if (kind === "portfolio") return `${ctx.base}portfolio.html#${value}`;
+  return `${ctx.base}blog/${value}.html`;
+}
+
+function postInline(ctx, text) {
+  return esc(text)
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, target) => `<a href="${postLinkHref(ctx, target)}">${label}</a>`);
+}
+
+// Turns a post body (see scripts/blog-posts.mjs for the format) into HTML.
+function renderPostBody(ctx, body) {
+  const headings = [];
+  const blocks = body.trim().split(/\n\s*\n/).map((block) => block.trim().split("\n").map((line) => line.trim()));
+  const html = blocks
+    .map((lines) => {
+      const first = lines[0];
+      if (first.startsWith("## ")) {
+        const text = first.slice(3);
+        let id = headingId(text);
+        while (headings.some((heading) => heading.id === id)) id += "-2";
+        headings.push({ id, text });
+        return `<h2 id="${id}">${postInline(ctx, text)}</h2>`;
+      }
+      const photoMatch = first.match(/^\{\{photo (\w+)\}\}$/);
+      if (photoMatch) {
+        const item = photo(photoMatch[1]);
+        const caption = esc(ctx.c.caption(item));
+        return `<figure class="post-figure${item.height > item.width ? " is-portrait" : ""}"><img src="${ctx.root}${item.src}" width="${item.width}" height="${item.height}" alt="${caption}" loading="lazy" decoding="async" /><figcaption>${caption}</figcaption></figure>`;
+      }
+      if (lines.every((line) => line.startsWith("- "))) return `<ul>${lines.map((line) => `<li>${postInline(ctx, line.slice(2))}</li>`).join("")}</ul>`;
+      if (lines.every((line) => /^\d+\. /.test(line))) return `<ol>${lines.map((line) => `<li>${postInline(ctx, line.replace(/^\d+\. /, ""))}</li>`).join("")}</ol>`;
+      return `<p>${postInline(ctx, lines.join(" "))}</p>`;
+    })
+    .join("\n          ");
+  return { html, headings };
+}
+
+function blogCard(ctx, post, { featured = false } = {}) {
+  const text = post[ctx.lang];
+  const item = photo(post.image);
+  const service = ctx.c.services.find((entry) => entry.slug === post.service);
+  const image = featured
+    ? `<img src="${ctx.root}${item.src}" width="${item.width}" height="${item.height}" alt="" loading="lazy" decoding="async" />`
+    : `<img src="${ctx.root}${item.thumb}" width="${item.thumbWidth}" height="${item.thumbHeight}" alt="" loading="lazy" decoding="async" />`;
+  return `<article class="blog-card${featured ? " is-featured" : ""} reveal">
+            <div class="blog-card-media">${image}</div>
+            <div class="blog-card-body">
+              <p class="blog-card-meta"><span>${esc(service.title)}</span><time datetime="${post.date}">${esc(formatDate(ctx.lang, post.date))}</time></p>
+              <h3><a href="${ctx.base}blog/${post.slug}.html">${esc(text.title)}</a></h3>
+              <p class="blog-card-summary">${esc(text.description)}</p>
+              <span class="blog-card-link" aria-hidden="true">${esc(ctx.t.blog.read)} <i data-lucide="arrow-right"></i></span>
+            </div>
+          </article>`;
+}
+
+// A row of recent posts with a link to the blog, used on the home page and the service pages.
+function blogHighlights(ctx, posts, { id, kicker, title, copy, extraClass = "" }) {
+  if (!posts.length) return "";
+  return `<section class="blog-highlights${extraClass}" id="${id}" aria-labelledby="${id}-title">
+        <div class="section-shell">
+          <div class="blog-highlights-head">
+            <div>
+              <p class="section-kicker reveal">${esc(kicker)}</p>
+              <h2 class="section-title reveal" id="${id}-title">${esc(title)}</h2>
+            </div>
+            <div class="blog-highlights-aside">
+              <p class="section-copy reveal">${esc(copy)}</p>
+              <a class="pf-more-btn reveal" href="${ctx.base}blog/index.html">${esc(ctx.t.blog.homeAll)} <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          ${posts.length === 1
+            ? blogCard(ctx, posts[0], { featured: true })
+            : `<div class="blog-grid${posts.length === 2 ? " has-two" : ""}">
+          ${posts.map((post) => blogCard(ctx, post)).join("\n          ")}
+          </div>`}
+        </div>
+      </section>`;
+}
+
+const jsonLd = (data) => `\n    <script type="application/ld+json">${JSON.stringify(data).replaceAll("<", "\\u003c")}</script>`;
+const publisher = { "@type": "Organization", name: business.name, url: `${SITE_URL}/`, telephone: business.phoneE164, logo: { "@type": "ImageObject", url: absolute("assets/logo.jpg") } };
+
+function renderBlogIndex(lang) {
+  const ctx = pageContext(lang, "blog/index.html");
+  const { t } = ctx;
+  const b = t.blog;
+  const [latest, ...rest] = publishedPosts;
+  const heroPhoto = photo("P07");
+  const homeHref = `${ctx.base}index.html`;
+
+  const body = `${siteHeader(ctx, { current: "blog" })}
+
+    <main>
+      <section class="service-page-hero blog-hero" style="--service-page-image: url('${ctx.root}${heroPhoto.src}')" aria-labelledby="blog-title">
+        <div class="service-page-hero-inner section-shell">
+          <p class="service-page-kicker reveal">${esc(b.kicker(business.name))}</p>
+          <h1 class="service-page-title reveal" id="blog-title">${esc(b.title)}</h1>
+          <p class="service-page-lead reveal">${esc(b.lead)}</p>
+          <nav class="service-breadcrumb" aria-label="${esc(b.breadcrumb)}">
+            <a href="${homeHref}">${esc(b.home)}</a><span aria-hidden="true">/</span>
+            <span aria-current="page">${esc(b.blog)}</span>
+          </nav>
+        </div>
+      </section>
+
+      <section class="blog-list section-shell" aria-labelledby="blog-latest-title">
+        <h2 class="blog-list-title" id="blog-latest-title">${esc(b.latest)}</h2>
+        ${blogCard(ctx, latest, { featured: true })}
+        ${rest.length ? `<div class="blog-list-head"><h2 class="blog-list-title">${esc(b.allTitle)}</h2></div>
+        <div class="blog-grid${rest.length === 2 ? " has-two" : ""}">
+          ${rest.map((post) => blogCard(ctx, post)).join("\n          ")}
+        </div>` : ""}
+      </section>
+
+      ${contactBand(ctx, "blog")}
+    </main>
+
+    ${pageFooter(ctx)}
+
+    ${overlays(ctx)}`;
+
+  const ld = jsonLd({
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    name: b.kicker(business.name),
+    description: b.description,
+    url: absolute(ctx.sitePath),
+    inLanguage: b.dateLocale,
+    publisher,
+    blogPost: publishedPosts.map((post) => ({ "@type": "BlogPosting", headline: post[lang].title, url: absolute(`${lang === "es" ? "es/" : ""}blog/${post.slug}.html`), datePublished: post.date })),
+  });
+
+  return htmlPage(ctx, {
+    head: headTags(ctx, { title: b.metaTitle(business.name), description: b.description, imageRef: "P03", imageAlt: b.heroAlt, extra: ld }),
+    bodyClass: "blog-page",
+    body,
+  });
+}
+
+function renderBlogPost(lang, post) {
+  const ctx = pageContext(lang, `blog/${post.slug}.html`);
+  const { t, c } = ctx;
+  const b = t.blog;
+  const text = post[lang];
+  const service = c.services.find((entry) => entry.slug === post.service);
+  const cover = photo(post.image);
+  const { html, headings } = renderPostBody(ctx, text.body);
+  const date = formatDate(lang, post.date);
+  const category = c.categories.find((entry) => entry.service === post.service);
+  const photosHref = category ? `${ctx.base}portfolio.html#${category.slug}` : `${ctx.base}services/${service.slug}.html#project-photos`;
+  const others = publishedPosts.filter((entry) => entry !== post);
+  const related = [...others.filter((entry) => entry.service === post.service), ...others.filter((entry) => entry.service !== post.service)].slice(0, 3);
+  const homeHref = `${ctx.base}index.html`;
+  const toc = headings.length
+    ? `<nav class="post-toc" aria-labelledby="post-toc-title">
+            <p class="post-toc-title" id="post-toc-title"><i data-lucide="list" aria-hidden="true"></i>${esc(b.contents)}</p>
+            <ol>
+              ${headings.map((heading) => `<li><a href="#${heading.id}">${postInline(ctx, heading.text)}</a></li>`).join("\n              ")}
+            </ol>
+          </nav>`
+    : "";
+
+  const body = `${siteHeader(ctx, { current: "blog" })}
+
+    <main>
+      <article class="post">
+        <header class="service-page-hero post-hero" style="--service-page-image: url('${ctx.root}${cover.src}')">
+          <div class="service-page-hero-inner section-shell">
+            <p class="service-page-kicker reveal"><a href="${ctx.base}services/${service.slug}.html">${esc(service.title)}</a></p>
+            <h1 class="service-page-title post-title reveal">${esc(text.title)}</h1>
+            <p class="service-page-lead reveal">${esc(text.description)}</p>
+            <p class="post-meta reveal">
+              <span><i data-lucide="calendar" aria-hidden="true"></i><time datetime="${post.date}">${esc(date)}</time></span>
+              <span><i data-lucide="clock" aria-hidden="true"></i>${esc(b.minutes(readMinutes(text.body)))}</span>
+              <span><i data-lucide="user-round" aria-hidden="true"></i>${esc(b.by(business.name))}</span>
+            </p>
+            <nav class="service-breadcrumb" aria-label="${esc(b.breadcrumb)}">
+              <a href="${homeHref}">${esc(b.home)}</a><span aria-hidden="true">/</span>
+              <a href="index.html">${esc(b.blog)}</a><span aria-hidden="true">/</span>
+              <span aria-current="page">${esc(text.title)}</span>
+            </nav>
+          </div>
+        </header>
+
+        <div class="post-layout section-shell">
+          <div class="post-body">
+          ${html}
+          </div>
+          <aside class="post-aside">
+          ${toc}
+          <div class="post-cta">
+            <p class="post-cta-kicker">${esc(b.asideKicker)}</p>
+            <h2>${esc(b.asideTitle)}</h2>
+            <p>${esc(b.asideCopy(business.phoneDisplay))}</p>
+            <button class="primary-btn contact-trigger" type="button"><i data-lucide="message-circle"></i>${esc(b.asideContact)}</button>
+            <ul class="post-cta-links">
+              <li><a href="${ctx.base}services/${service.slug}.html">${esc(b.asideService(service.title))}<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></li>
+              <li><a href="${photosHref}">${esc(b.asidePhotos)}<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></li>
+              <li><a href="${homeHref}#estimate">${esc(b.asideEstimate)}<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></li>
+            </ul>
+          </div>
+          </aside>
+        </div>
+      </article>
+
+      ${blogHighlights(ctx, related, { id: "related-posts", kicker: b.relatedKicker, title: b.relatedTitle, copy: b.homeCopy, extraClass: " post-related" })}
+
+      ${contactBand(ctx, "blog")}
+    </main>
+
+    ${pageFooter(ctx)}
+
+    ${overlays(ctx)}`;
+
+  const url = absolute(ctx.sitePath);
+  const shareRef = photoData.og[post.image] ? post.image : service.heroImage;
+  const ld = jsonLd({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        headline: text.title,
+        description: text.description,
+        image: [absolute(cover.src)],
+        datePublished: post.date,
+        dateModified: post.date,
+        inLanguage: b.dateLocale,
+        url,
+        mainEntityOfPage: url,
+        articleSection: service.title,
+        wordCount: wordCount(text.body),
+        author: publisher,
+        publisher,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: b.home, item: absolute(lang === "es" ? "es/index.html" : "index.html") },
+          { "@type": "ListItem", position: 2, name: b.blog, item: absolute(`${lang === "es" ? "es/" : ""}blog/index.html`) },
+          { "@type": "ListItem", position: 3, name: text.title, item: url },
+        ],
+      },
+    ],
+  });
+  const extra = `
+    <meta property="article:published_time" content="${post.date}" />
+    <meta property="article:section" content="${esc(service.title)}" />${ld}`;
+
+  return htmlPage(ctx, {
+    head: headTags(ctx, { title: `${text.title} | ${business.name}`, description: text.description, imageRef: shareRef, imageAlt: ctx.c.caption(photo(shareRef)), ogType: "article", extra }),
+    bodyClass: "blog-page blog-post-page",
+    body,
+  });
+}
+
 // ----- pages -----
 
 function renderServicePage(lang, slug) {
@@ -530,6 +865,8 @@ function renderServicePage(lang, slug) {
           <a class="service-related-link" href="../index.html#services"><span>${esc(s.viewAll)}</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
         </div>
       </section>
+
+      ${blogHighlights(ctx, publishedPosts.filter((post) => post.service === slug).slice(0, 3), { id: "service-posts", kicker: t.blog.serviceKicker, title: t.blog.serviceTitle, copy: t.blog.serviceCopy, extraClass: " service-posts" })}
 
       <section class="service-faq-section" aria-labelledby="service-faq-title">
         <div class="section-shell service-faq-layout">
@@ -980,6 +1317,8 @@ function renderHome(lang) {
 
       ${reviewsSection(ctx, { variant: "home", titleId: "home-reviews-title" })}
 
+      ${blogHighlights(ctx, publishedPosts.slice(0, 3), { id: "blog", kicker: t.blog.homeKicker, title: t.blog.homeTitle, copy: t.blog.homeCopy, extraClass: " home-blog" })}
+
       ${contactBand(ctx, "home")}
     </main>
 
@@ -994,12 +1333,18 @@ function renderHome(lang) {
 }
 
 function sitemap() {
-  const pages = ["index.html", "portfolio.html", ...services.map((service) => `services/${service.slug}.html`)];
+  const lastmod = new Map(publishedPosts.map((post) => [`blog/${post.slug}.html`, post.date]));
+  const pages = [
+    "index.html",
+    "portfolio.html",
+    ...services.map((service) => `services/${service.slug}.html`),
+    ...(publishedPosts.length ? ["blog/index.html", ...publishedPosts.map((post) => `blog/${post.slug}.html`)] : []),
+  ];
   const entries = pages
     .flatMap((page) => LANGS.map((lang) => {
       const own = absolute((lang === "es" ? "es/" : "") + page);
       return `  <url>
-    <loc>${own}</loc>
+    <loc>${own}</loc>${lastmod.has(page) ? `\n    <lastmod>${lastmod.get(page)}</lastmod>` : ""}
     <xhtml:link rel="alternate" hreflang="en" href="${absolute(page)}" />
     <xhtml:link rel="alternate" hreflang="es" href="${absolute(`es/${page}`)}" />
   </url>`;
@@ -1024,6 +1369,18 @@ for (const lang of LANGS) {
     await writeFile(path.join(languageRoot, "services", `${service.slug}.html`), renderServicePage(lang, service.slug));
   }
   pageCount += 2 + services.length;
+
+  // The blog folder is rebuilt from scratch so a post moved to a later date disappears until then.
+  const blogDir = path.join(languageRoot, "blog");
+  await rm(blogDir, { recursive: true, force: true });
+  if (publishedPosts.length) {
+    await mkdir(blogDir, { recursive: true });
+    await writeFile(path.join(blogDir, "index.html"), renderBlogIndex(lang));
+    for (const post of publishedPosts) {
+      await writeFile(path.join(blogDir, `${post.slug}.html`), renderBlogPost(lang, post));
+    }
+    pageCount += 1 + publishedPosts.length;
+  }
 }
 for (const redirect of redirects) {
   await writeFile(path.join(dist, "services", `${redirect.slug}.html`), renderRedirect(redirect));
@@ -1032,3 +1389,5 @@ await writeFile(path.join(dist, "sitemap.xml"), sitemap());
 await writeFile(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 
 console.log(`Built ${pageCount} pages (English and Spanish), ${redirects.length} redirects, sitemap. Portfolio: ${uniquePhotoCount} photos.`);
+const nextPost = scheduledPosts[0];
+console.log(`Blog (today is ${TODAY}): ${publishedPosts.length} published, ${scheduledPosts.length} scheduled${nextPost ? `, next on ${nextPost.date}: ${nextPost.slug}` : ""}.`);

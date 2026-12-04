@@ -32,19 +32,19 @@ If you are pricing a paver patio in Horry County for 2027, the first number most
 
 ## A planning range to start from
 
-The [estimator on our home page](estimate) uses a broad planning range of about **$20 to $40 per square foot** for paver patios, based on published ranges for Horry County. It is a market reference for early budgeting, not a Pavers' Crete LLC price or a quote.
+The [estimator on our home page](estimate) uses a planning range of about **$15 to $30 per square foot** for paver patios, based on 2026 installed prices published for the Myrtle Beach area and the South Carolina coast. It is a market reference for early budgeting, not a Pavers' Crete LLC price or a quote.
 
 Here is how that range works out for a few common sizes:
 
-- A 12 × 12 ft sitting area (144 sq ft): roughly $2,900 to $5,800
-- A 20 × 15 ft patio for dining and a grill (300 sq ft): roughly $6,000 to $12,000
-- A 30 × 20 ft entertaining patio (600 sq ft): roughly $12,000 to $24,000
+- A 12 × 12 ft sitting area (144 sq ft): roughly $2,200 to $4,300
+- A 20 × 15 ft patio for dining and a grill (300 sq ft): roughly $4,500 to $9,000
+- A 30 × 20 ft entertaining patio (600 sq ft): roughly $9,000 to $18,000
 
 The spread is wide on purpose. Two patios with the same footprint can land at opposite ends of it.
 
 ## What moves the price
 
-**What is there now.** Removing an old concrete slab, a wood deck, or a failed paver area adds demolition and hauling. Grass and topsoil also have to come out before the base goes in.
+**What is there now.** Removing an old concrete slab, a wood deck, or a failed paver area adds demolition and hauling, typically about $2 to $6 per square foot for a concrete slab. Grass and topsoil also have to come out before the base goes in.
 
 **Access.** A crew that can reach the backyard with equipment works faster than one that has to move base material by wheelbarrow through a narrow side gate or around a pool enclosure.
 
@@ -52,9 +52,9 @@ The spread is wide on purpose. Two patios with the same footprint can land at op
 
 **Shape and pattern.** Straight edges and a simple pattern need fewer cuts. Curves, circles, herringbone, borders, and inlays take more cutting and more time, and they produce more waste.
 
-**The paver itself.** Standard concrete pavers sit at one end of the range. Larger formats, premium finishes, [porcelain](service:porcelain-pavers), and [natural stone](service:natural-stone) usually cost more to buy and to install.
+**The paver itself.** Standard concrete pavers sit at one end of the range. Larger formats, premium finishes, [porcelain](service:porcelain-pavers), and [natural stone](service:natural-stone) usually cost more to buy and to install: the estimator uses about $22 to $35 per square foot for porcelain and $18 to $30 for travertine.
 
-**Add-ons.** Seat walls, columns, steps, a [fire pit or grill island](service:fire-pits-outdoor-kitchens), and [built-in lighting](service:outdoor-lighting) are priced on top of the paved area.
+**Add-ons.** Seat walls, columns, steps, a [fire pit or grill island](service:fire-pits-outdoor-kitchens), and [built-in lighting](service:outdoor-lighting) are priced on top of the paved area. A wood-burning fire pit typically adds $1,500 to $4,000, and low-voltage lights about $150 to $300 each.
 
 {{photo P10}}
 
@@ -92,19 +92,19 @@ Cuando alguien cotiza un patio de adoquines en el condado de Horry para 2027, lo
 
 ## Un rango para empezar a planear
 
-La [calculadora de nuestra página principal](estimate) usa un rango general de aproximadamente **$20 a $40 por pie cuadrado** para patios de adoquín, basado en rangos publicados para el condado de Horry. Es una referencia del mercado para un presupuesto inicial, no un precio de Pavers' Crete LLC ni una cotización.
+La [calculadora de nuestra página principal](estimate) usa un rango de aproximadamente **$15 a $30 por pie cuadrado** para patios de adoquín, basado en precios instalados de 2026 publicados para el área de Myrtle Beach y la costa de Carolina del Sur. Es una referencia del mercado para un presupuesto inicial, no un precio de Pavers' Crete LLC ni una cotización.
 
 Así se ve ese rango en algunos tamaños comunes:
 
-- Un área para sentarse de 12 × 12 pies (144 pies cuadrados): entre $2,900 y $5,800 aproximadamente
-- Un patio de 20 × 15 pies para comedor y asador (300 pies cuadrados): entre $6,000 y $12,000 aproximadamente
-- Un patio de 30 × 20 pies para recibir visitas (600 pies cuadrados): entre $12,000 y $24,000 aproximadamente
+- Un área para sentarse de 12 × 12 pies (144 pies cuadrados): entre $2,200 y $4,300 aproximadamente
+- Un patio de 20 × 15 pies para comedor y asador (300 pies cuadrados): entre $4,500 y $9,000 aproximadamente
+- Un patio de 30 × 20 pies para recibir visitas (600 pies cuadrados): entre $9,000 y $18,000 aproximadamente
 
 El rango es amplio a propósito. Dos patios del mismo tamaño pueden quedar en extremos opuestos.
 
 ## Lo que cambia el precio
 
-**Lo que hay ahora.** Quitar una losa de concreto vieja, una terraza de madera o un área de adoquines en mal estado suma demolición y acarreo. El pasto y la tierra vegetal también se retiran antes de poner la base.
+**Lo que hay ahora.** Quitar una losa de concreto vieja, una terraza de madera o un área de adoquines en mal estado suma demolición y acarreo, normalmente entre $2 y $6 por pie cuadrado en una losa de concreto. El pasto y la tierra vegetal también se retiran antes de poner la base.
 
 **El acceso.** Un equipo que puede llegar al patio trasero con maquinaria trabaja más rápido que uno que tiene que mover el material de la base en carretilla por un portón angosto o alrededor de una piscina con malla.
 
@@ -112,9 +112,9 @@ El rango es amplio a propósito. Dos patios del mismo tamaño pueden quedar en e
 
 **La forma y el diseño.** Las orillas rectas y un diseño sencillo necesitan menos cortes. Las curvas, los círculos, el diseño en espiga, los bordes y las incrustaciones requieren más cortes y más tiempo, y dejan más desperdicio.
 
-**El adoquín.** Los adoquines de concreto estándar quedan en un extremo del rango. Los formatos grandes, los acabados especiales, el [porcelanato](service:porcelain-pavers) y la [piedra natural](service:natural-stone) suelen costar más, tanto el material como la instalación.
+**El adoquín.** Los adoquines de concreto estándar quedan en un extremo del rango. Los formatos grandes, los acabados especiales, el [porcelanato](service:porcelain-pavers) y la [piedra natural](service:natural-stone) suelen costar más, tanto el material como la instalación: la calculadora usa aproximadamente $22 a $35 por pie cuadrado para el porcelanato y $18 a $30 para el travertino.
 
-**Los extras.** Los muros para sentarse, las columnas, los escalones, un [fogatero o una isla para asador](service:fire-pits-outdoor-kitchens) y la [iluminación integrada](service:outdoor-lighting) se cotizan aparte del área pavimentada.
+**Los extras.** Los muros para sentarse, las columnas, los escalones, un [fogatero o una isla para asador](service:fire-pits-outdoor-kitchens) y la [iluminación integrada](service:outdoor-lighting) se cotizan aparte del área pavimentada. Un fogatero de leña suele sumar entre $1,500 y $4,000, y cada luz de bajo voltaje entre $150 y $300.
 
 {{photo P10}}
 
@@ -159,9 +159,9 @@ If a new patio is on your list for 2027, pavers and poured concrete are the two 
 
 ## Upfront cost
 
-Concrete usually costs less to install. The [estimator on our home page](estimate) uses broad planning ranges of about **$6 to $12 per square foot** for a standard concrete patio and **$20 to $40 per square foot** for pavers, based on published Horry County ranges. For a 300 sq ft patio, that is roughly $1,800 to $3,600 for concrete versus $6,000 to $12,000 for pavers. These are market references for early budgeting, not quotes.
+Concrete usually costs less to install. The [estimator on our home page](estimate) uses broad planning ranges of about **$6 to $12 per square foot** for a broom-finish concrete patio and **$15 to $30 per square foot** for pavers, based on 2026 installed prices for the Myrtle Beach area. For a 300 sq ft patio, that is roughly $1,800 to $3,600 for concrete versus $4,500 to $9,000 for pavers. These are market references for early budgeting, not quotes.
 
-Stamped or colored concrete, thicker slabs, and extra steps narrow the gap. Simple pavers in a basic pattern sit at the lower end of the paver range.
+Stamped concrete, at about $12 to $18 per square foot, narrows the gap. Simple pavers in a basic pattern sit at the lower end of the paver range.
 
 ## Cracks and repairs
 
@@ -204,9 +204,9 @@ Si un patio nuevo está en sus planes para 2027, los adoquines y el concreto col
 
 ## Costo inicial
 
-El concreto normalmente cuesta menos de instalar. La [calculadora de nuestra página principal](estimate) usa rangos generales de aproximadamente **$6 a $12 por pie cuadrado** para un patio de concreto estándar y **$20 a $40 por pie cuadrado** para adoquines, basados en rangos publicados para el condado de Horry. En un patio de 300 pies cuadrados, eso es entre $1,800 y $3,600 en concreto frente a entre $6,000 y $12,000 en adoquines, aproximadamente. Son referencias del mercado para un presupuesto inicial, no cotizaciones.
+El concreto normalmente cuesta menos de instalar. La [calculadora de nuestra página principal](estimate) usa rangos generales de aproximadamente **$6 a $12 por pie cuadrado** para un patio de concreto con acabado de escoba y **$15 a $30 por pie cuadrado** para adoquines, basados en precios instalados de 2026 para el área de Myrtle Beach. En un patio de 300 pies cuadrados, eso es entre $1,800 y $3,600 en concreto frente a entre $4,500 y $9,000 en adoquines, aproximadamente. Son referencias del mercado para un presupuesto inicial, no cotizaciones.
 
-El concreto estampado o de color, las losas más gruesas y los escalones extra acortan la diferencia. Los adoquines sencillos con un diseño básico quedan en la parte baja del rango.
+El concreto estampado, de unos $12 a $18 por pie cuadrado, acorta la diferencia. Los adoquines sencillos con un diseño básico quedan en la parte baja del rango.
 
 ## Grietas y reparaciones
 
@@ -258,23 +258,25 @@ A pool deck in Horry County works hard. It sits in strong sun from late spring i
 
 Concrete pavers are the most common choice for pool decks and the most flexible on budget. They come in many colors, sizes, and textures, and they can be laid in patterns with borders that frame the pool. Because each paver is separate, a section can be lifted and reset if the ground settles or a pool line needs repair.
 
+Typical installed price: about $15 to $30 per square foot, with coping priced separately.
+
 Things to consider: choose a lighter color if the deck gets full sun, and ask about a textured finish for grip when wet.
 
 ## Travertine and natural stone
 
-[Travertine](service:natural-stone) is a natural stone with a soft, light look that suits coastal homes, and it has a reputation for staying comfortable underfoot. Tumbled travertine has a textured surface and rounded edges that help with grip.
+[Travertine](service:natural-stone) is a natural stone with a soft, light look that suits coastal homes, and it has a reputation for staying comfortable underfoot. Tumbled travertine has a textured surface and rounded edges that help with grip. Typical installed price on the South Carolina coast: about $18 to $30 per square foot.
 
 Things to consider: natural stone varies from piece to piece, which is part of its appeal. It is porous, so ask what sealing and cleaning it will need, especially around a salt-water pool.
 
 ## Porcelain pavers
 
-[Porcelain pavers](service:porcelain-pavers) give a clean, consistent finish, often in large formats that look like stone or wood. Porcelain absorbs very little water, so it resists stains and is easy to clean.
+[Porcelain pavers](service:porcelain-pavers) give a clean, consistent finish, often in large formats that look like stone or wood. Porcelain absorbs very little water, so it resists stains and is easy to clean. Typical installed price: about $22 to $35 per square foot.
 
 Things to consider: choose a porcelain made for outdoor use with a textured, slip-resistant finish. Large formats need a carefully prepared base and precise cuts around the pool edge, skimmers, and drains.
 
 ## Concrete
 
-A [concrete pool deck](service:concrete-installation) usually has the lowest upfront cost. The [estimator on our home page](estimate) uses a broad planning range of about $6 to $18 per square foot for concrete pool decks, compared with about $20 to $40 for paver decks in Horry County. Broom and stamped finishes are common.
+A [concrete pool deck](service:concrete-installation) usually has the lowest upfront cost. The [estimator on our home page](estimate) uses a planning range of about $8 to $14 per square foot for a broom-finish concrete pool deck, compared with about $15 to $30 for a paver deck. Broom and stamped finishes are common.
 
 Things to consider: concrete will develop some cracks over time, and repairs are hard to hide.
 
@@ -285,7 +287,7 @@ Things to consider: concrete will develop some cracks over time, and repairs are
 - **How hot does the area get?** A deck in full afternoon sun benefits most from a light color.
 - **Who uses the pool?** With young children or older adults, grip when wet should come first.
 - **Is it a salt-water pool?** Ask how the material, and any sealer, will hold up to salt.
-- **What will the coping be?** The edge around the water can match the deck or contrast with it, and it shapes how the deck meets the pool.
+- **What will the coping be?** The edge around the water can match the deck or contrast with it, and it shapes how the deck meets the pool. Coping is priced by the linear foot, often around $40 to $75 on the South Carolina coast.
 - **Is the deck covered or screened?** A screened enclosure keeps the deck shaded and cleaner, which can change which finish makes sense.
 
 ## Plan the edges with the material
@@ -305,23 +307,25 @@ El área de una piscina en el condado de Horry trabaja duro. Recibe sol fuerte d
 
 Los adoquines de concreto son la opción más común para el área de la piscina y la más flexible en presupuesto. Vienen en muchos colores, tamaños y texturas, y se pueden colocar en diseños con bordes que enmarcan la piscina. Como cada adoquín es una pieza aparte, una sección se puede levantar y volver a colocar si el suelo se asienta o hay que reparar una tubería de la piscina.
 
+Precio instalado típico: aproximadamente $15 a $30 por pie cuadrado, con el remate de la piscina aparte.
+
 A tener en cuenta: elija un color claro si el área recibe sol directo, y pregunte por un acabado con textura para que no resbale mojado.
 
 ## Travertino y piedra natural
 
-El [travertino](service:natural-stone) es una piedra natural de aspecto suave y claro que va bien con las casas de la costa, y tiene fama de mantenerse cómodo al pisarlo. El travertino envejecido (tumbled) tiene una superficie con textura y orillas redondeadas que ayudan a no resbalar.
+El [travertino](service:natural-stone) es una piedra natural de aspecto suave y claro que va bien con las casas de la costa, y tiene fama de mantenerse cómodo al pisarlo. El travertino envejecido (tumbled) tiene una superficie con textura y orillas redondeadas que ayudan a no resbalar. Precio instalado típico en la costa de Carolina del Sur: aproximadamente $18 a $30 por pie cuadrado.
 
 A tener en cuenta: la piedra natural cambia de una pieza a otra, y eso es parte de su encanto. Es porosa, así que pregunte qué sellado y limpieza necesitará, sobre todo junto a una piscina de agua salada.
 
 ## Adoquines de porcelanato
 
-Los [adoquines de porcelanato](service:porcelain-pavers) dan un acabado limpio y uniforme, muchas veces en formatos grandes que imitan piedra o madera. El porcelanato absorbe muy poca agua, así que resiste las manchas y es fácil de limpiar.
+Los [adoquines de porcelanato](service:porcelain-pavers) dan un acabado limpio y uniforme, muchas veces en formatos grandes que imitan piedra o madera. El porcelanato absorbe muy poca agua, así que resiste las manchas y es fácil de limpiar. Precio instalado típico: aproximadamente $22 a $35 por pie cuadrado.
 
 A tener en cuenta: elija un porcelanato hecho para exteriores, con acabado antiderrapante. Los formatos grandes necesitan una base bien preparada y cortes precisos alrededor de la orilla de la piscina, los desnatadores y los drenajes.
 
 ## Concreto
 
-Un [área de piscina de concreto](service:concrete-installation) normalmente tiene el costo inicial más bajo. La [calculadora de nuestra página principal](estimate) usa un rango general de aproximadamente $6 a $18 por pie cuadrado para áreas de piscina de concreto, frente a unos $20 a $40 para las de adoquín en el condado de Horry. Los acabados de escoba y estampado son comunes.
+Un [área de piscina de concreto](service:concrete-installation) normalmente tiene el costo inicial más bajo. La [calculadora de nuestra página principal](estimate) usa un rango de aproximadamente $8 a $14 por pie cuadrado para un área de piscina de concreto con acabado de escoba, frente a unos $15 a $30 para una de adoquín. Los acabados de escoba y estampado son comunes.
 
 A tener en cuenta: con el tiempo el concreto se agrieta, y las reparaciones son difíciles de esconder.
 
@@ -332,7 +336,7 @@ A tener en cuenta: con el tiempo el concreto se agrieta, y las reparaciones son 
 - **¿Qué tanto se calienta el área?** Un piso con sol directo por la tarde es el que más gana con un color claro.
 - **¿Quién usa la piscina?** Si hay niños pequeños o personas mayores, lo primero es que no resbale mojado.
 - **¿Es una piscina de agua salada?** Pregunte cómo resistirán la sal el material y el sellador, si lleva.
-- **¿Cómo será el remate de la orilla?** El borde alrededor del agua puede combinar con el piso o contrastar, y define cómo se une el piso con la piscina.
+- **¿Cómo será el remate de la orilla?** El borde alrededor del agua puede combinar con el piso o contrastar, y define cómo se une el piso con la piscina. El remate se cobra por pie lineal, muchas veces entre $40 y $75 en la costa de Carolina del Sur.
 - **¿El área está techada o con malla?** Una malla mantiene el piso con sombra y más limpio, y eso puede cambiar qué acabado conviene.
 
 ## Planee las orillas junto con el material
@@ -482,7 +486,7 @@ Outdoor porcelain pavers are dense ceramic slabs fired at high temperatures. Pav
 - **Slip resistance.** Choose a product made for outdoor wet areas, with a textured finish. A smooth indoor finish does not belong around a pool.
 - **Installation.** Porcelain is rigid and thinner than concrete pavers, so the base and setting method have to be right. Depending on the site, it may be set on a compacted base with a bedding layer or over a concrete slab. Ask which method fits your project and why.
 - **Cuts and edges.** Large formats make every cut visible. The layout around the pool coping, skimmers, drains, and steps should be planned before the first piece is set.
-- **Cost.** Porcelain usually costs more than standard concrete pavers, both for the material and for the more careful installation.
+- **Cost.** Porcelain usually costs more than standard concrete pavers, both for the material and for the more careful installation: about $22 to $35 per square foot installed, compared with $15 to $30 for concrete pavers.
 
 ## Porcelain and heat
 
@@ -530,7 +534,7 @@ Los adoquines de porcelanato para exteriores son placas de cerámica densa cocid
 - **Que no resbale.** Elija un producto hecho para exteriores y zonas mojadas, con acabado texturizado. Un acabado liso de interiores no debe ir junto a una piscina.
 - **La instalación.** El porcelanato es rígido y más delgado que los adoquines de concreto, así que la base y el método de colocación tienen que ser los correctos. Según el terreno, puede colocarse sobre una base compactada con capa de asiento o sobre una losa de concreto. Pregunte qué método le conviene a su proyecto y por qué.
 - **Cortes y orillas.** En los formatos grandes se nota cada corte. El trazo alrededor del remate de la piscina, los desnatadores, los drenajes y los escalones se planea antes de colocar la primera pieza.
-- **El costo.** El porcelanato normalmente cuesta más que los adoquines de concreto estándar, tanto por el material como por una instalación más cuidadosa.
+- **El costo.** El porcelanato normalmente cuesta más que los adoquines de concreto estándar, tanto por el material como por una instalación más cuidadosa: aproximadamente $22 a $35 por pie cuadrado instalado, frente a $15 a $30 de los adoquines de concreto.
 
 ## El porcelanato y el calor
 
@@ -596,6 +600,18 @@ A fire pit circle needs space for chairs plus a path behind them, so people can 
 
 {{photo F63}}
 
+## What it costs
+
+Typical 2026 installed ranges, the same ones the [estimator on our home page](estimate) uses:
+
+- **Wood-burning fire pit** in block or pavers: about $1,500 to $4,000
+- **Gas fire pit or fire table:** about $3,500 to $8,000, plus running the gas line
+- **Outdoor fireplace** in block or stone: about $6,000 to $20,000
+- **Built-in grill island:** about $3,000 to $10,000
+- **Outdoor kitchen** with a grill, sink, and refrigerator: about $10,000 to $20,000
+
+Appliances, gas, water, and electrical work move a project within those ranges or above them.
+
 ## Materials that match the patio
 
 Fire pits, seat walls, and kitchen islands can be built from the same wall block or stone as nearby walls, with caps that match or contrast. Matching materials makes the feature look built in rather than added later. Lights in seat walls and steps let the space work after dark; see our [outdoor lighting](service:outdoor-lighting) service.
@@ -639,6 +655,18 @@ Las líneas de gas y las conexiones eléctricas las deben instalar profesionales
 Un círculo con fogatero necesita espacio para las sillas y un paso detrás de ellas, para que la gente pueda entrar y salir sin pasar por encima de las piernas de nadie. En una cocina, deje barra a los dos lados del asador para preparar y servir, y mantenga el camino hacia la casa libre del área donde se cocina.
 
 {{photo F63}}
+
+## Cuánto cuesta
+
+Rangos instalados típicos de 2026, los mismos que usa la [calculadora de nuestra página principal](estimate):
+
+- **Fogatero de leña** de bloque o adoquín: aproximadamente $1,500 a $4,000
+- **Fogatero o mesa de fuego de gas:** aproximadamente $3,500 a $8,000, más la instalación de la línea de gas
+- **Chimenea exterior** de bloque o piedra: aproximadamente $6,000 a $20,000
+- **Isla con asador integrado:** aproximadamente $3,000 a $10,000
+- **Cocina exterior** con asador, tarja y refrigerador: aproximadamente $10,000 a $20,000
+
+Los aparatos, el gas, el agua y la electricidad mueven el precio dentro de esos rangos o por encima de ellos.
 
 ## Materiales que combinen con el patio
 
@@ -684,7 +712,7 @@ Short garden walls are fairly simple. Taller walls, terraced walls, and walls th
 
 ## What a wall costs to plan for
 
-The [estimator on our home page](estimate) uses a broad planning range of about **$20 to $60 per square foot of exposed wall face**, based on South Carolina references. A wall 40 ft long with an average exposed height of 2 ft (80 sq ft of face) works out to roughly $1,600 to $4,800. Drainage needs, steps, caps, columns, access, and any engineering move a wall within that range or beyond it. It is a market reference for early budgeting, not a quote.
+The [estimator on our home page](estimate) uses a planning range of about **$25 to $45 per square foot of exposed wall face**, based on 2026 installed prices for segmental block walls with drainage stone. A wall 40 ft long with an average exposed height of 2 ft (80 sq ft of face) works out to roughly $2,000 to $3,600. Drainage needs, steps, caps, columns, access, and any engineering move a wall within that range or beyond it. It is a market reference for early budgeting, not a quote.
 
 ## Walls along lakes and ponds
 
@@ -694,7 +722,7 @@ Many neighborhoods here are built around lakes and stormwater ponds. A wall at t
 
 ## Plan the steps and edges with the wall
 
-Steps, landings, caps, columns, and lights are easier to build into a wall than to add later. Think about where people will walk between levels, and where a seat wall or column could make the space more useful. See [retaining walls and steps](service:retaining-walls) for the kinds of walls the team builds.
+Steps, landings, caps, columns, and lights are easier to build into a wall than to add later. Think about where people will walk between levels, and where a seat wall or column could make the space more useful. Paver or block steps typically run about $400 to $900 per step installed. See [retaining walls and steps](service:retaining-walls) for the kinds of walls the team builds.
 
 ## Signs an existing wall needs attention
 
@@ -734,7 +762,7 @@ Los muros bajos de jardín son bastante sencillos. Los muros altos, los muros en
 
 ## Cuánto presupuestar para un muro
 
-La [calculadora de nuestra página principal](estimate) usa un rango general de aproximadamente **$20 a $60 por pie cuadrado de cara visible del muro**, basado en referencias de Carolina del Sur. Un muro de 40 pies de largo con una altura visible promedio de 2 pies (80 pies cuadrados de cara) da entre $1,600 y $4,800 aproximadamente. Las necesidades de drenaje, los escalones, los remates, las columnas, el acceso y la ingeniería, si hace falta, mueven el precio dentro de ese rango o fuera de él. Es una referencia del mercado para un presupuesto inicial, no una cotización.
+La [calculadora de nuestra página principal](estimate) usa un rango de aproximadamente **$25 a $45 por pie cuadrado de cara visible del muro**, basado en precios instalados de 2026 para muros de bloque segmentado con piedra de drenaje. Un muro de 40 pies de largo con una altura visible promedio de 2 pies (80 pies cuadrados de cara) da entre $2,000 y $3,600 aproximadamente. Las necesidades de drenaje, los escalones, los remates, las columnas, el acceso y la ingeniería, si hace falta, mueven el precio dentro de ese rango o fuera de él. Es una referencia del mercado para un presupuesto inicial, no una cotización.
 
 ## Muros junto a lagos y estanques
 
@@ -744,7 +772,7 @@ Muchos vecindarios de aquí están construidos alrededor de lagos y estanques de
 
 ## Planee los escalones y las orillas junto con el muro
 
-Los escalones, los descansos, los remates, las columnas y las luces son más fáciles de integrar al construir el muro que de agregar después. Piense por dónde caminará la gente entre niveles y dónde un muro para sentarse o una columna harían más útil el espacio. Vea [muros de contención y escalones](service:retaining-walls) para conocer los muros que construye el equipo.
+Los escalones, los descansos, los remates, las columnas y las luces son más fáciles de integrar al construir el muro que de agregar después. Piense por dónde caminará la gente entre niveles y dónde un muro para sentarse o una columna harían más útil el espacio. Los escalones de adoquín o bloque suelen costar entre $400 y $900 por escalón instalado. Vea [muros de contención y escalones](service:retaining-walls) para conocer los muros que construye el equipo.
 
 ## Señales de que un muro existente necesita atención
 
@@ -901,7 +929,7 @@ Lights in wall caps, step risers, columns, and pavers are easiest to install whi
 
 ## Power, controls, and coastal conditions
 
-Most landscape and hardscape lighting runs on low voltage through a transformer that plugs into an outdoor outlet. Timers, photocells that turn the lights on at dusk, and app or smart-home controls are all options. Any new outlet or circuit should be installed by a licensed electrician.
+Most landscape and hardscape lighting runs on low voltage through a transformer that plugs into an outdoor outlet. Timers, photocells that turn the lights on at dusk, and app or smart-home controls are all options. Any new outlet or circuit should be installed by a licensed electrician. Installed low-voltage lights typically run about $150 to $300 each, including a share of the transformer and wiring.
 
 Near the coast, salt air is hard on metal. Ask about fixtures rated for wet locations and made from materials that resist corrosion, such as brass, copper, or high-quality composites.
 
@@ -947,7 +975,7 @@ Las luces en los remates de los muros, en los escalones, en las columnas y en lo
 
 ## Electricidad, controles y el clima de la costa
 
-La mayor parte de la iluminación de jardín y de patio funciona con bajo voltaje, mediante un transformador que se conecta a un enchufe exterior. Los temporizadores, las fotoceldas que encienden las luces al atardecer y los controles por aplicación o de casa inteligente son opciones. Cualquier enchufe o circuito nuevo lo debe instalar un electricista con licencia.
+La mayor parte de la iluminación de jardín y de patio funciona con bajo voltaje, mediante un transformador que se conecta a un enchufe exterior. Los temporizadores, las fotoceldas que encienden las luces al atardecer y los controles por aplicación o de casa inteligente son opciones. Cualquier enchufe o circuito nuevo lo debe instalar un electricista con licencia. Cada luz de bajo voltaje instalada suele costar entre $150 y $300, incluida una parte del transformador y el cableado.
 
 Cerca de la costa, el aire salino daña el metal. Pregunte por lámparas aptas para lugares mojados y hechas de materiales que resisten la corrosión, como latón, cobre o materiales compuestos de buena calidad.
 
@@ -1011,7 +1039,7 @@ Natural stone works well for front walks, garden paths, and steps, and it can ti
 
 ## Travertine or porcelain?
 
-From a distance the two can look alike. Travertine offers natural variation and a softer, traditional look. Porcelain offers a consistent look, very low water absorption, and little need for sealing. Read our guide to [porcelain pavers for coastal homes](blog:porcelain-pavers-coastal-homes) to compare.
+From a distance the two can look alike. Travertine offers natural variation and a softer, traditional look. Porcelain offers a consistent look, very low water absorption, and little need for sealing. Installed, travertine runs about $18 to $30 per square foot on the South Carolina coast, and porcelain about $22 to $35. Read our guide to [porcelain pavers for coastal homes](blog:porcelain-pavers-coastal-homes) to compare.
 
 Browse the [natural stone gallery](portfolio:natural-stone) for travertine and stone projects, see the [natural stone](service:natural-stone) service, and call or text the team with your city or ZIP code.
 `,
@@ -1056,7 +1084,7 @@ La piedra natural funciona bien en caminos de entrada, senderos de jardín y esc
 
 ## ¿Travertino o porcelanato?
 
-De lejos pueden parecerse. El travertino ofrece variación natural y un aspecto más suave y tradicional. El porcelanato ofrece un aspecto uniforme, absorbe muy poca agua y casi no necesita sellado. Lea nuestra guía de [adoquines de porcelanato para casas en la costa](blog:porcelain-pavers-coastal-homes) para compararlos.
+De lejos pueden parecerse. El travertino ofrece variación natural y un aspecto más suave y tradicional. El porcelanato ofrece un aspecto uniforme, absorbe muy poca agua y casi no necesita sellado. Instalado, el travertino cuesta aproximadamente $18 a $30 por pie cuadrado en la costa de Carolina del Sur, y el porcelanato $22 a $35. Lea nuestra guía de [adoquines de porcelanato para casas en la costa](blog:porcelain-pavers-coastal-homes) para compararlos.
 
 Vea la [galería de piedra natural](portfolio:natural-stone) con proyectos de travertino y piedra, conozca el servicio de [piedra natural](service:natural-stone), y llame o envíe un mensaje al equipo con su ciudad o código postal.
 `,

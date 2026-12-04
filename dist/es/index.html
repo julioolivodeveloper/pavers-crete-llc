@@ -31,7 +31,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
     <link rel="icon" href="../assets/logo.jpg" />
-    <link rel="stylesheet" href="../styles.css?v=37" />
+    <link rel="stylesheet" href="../styles.css?v=38" />
     <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
@@ -292,7 +292,7 @@
           <div class="estimator-heading">
             <p class="section-kicker reveal">Calculadora de proyecto</p>
             <h2 class="section-title reveal" id="estimate-title">Obtenga un rango inicial útil.</h2>
-            <p class="section-copy reveal">Elija el tipo de trabajo y escriba medidas aproximadas. El rango sirve para un presupuesto inicial en el condado de Horry, Carolina del Sur; el equipo necesitará revisar la propiedad antes de darle un precio.</p>
+            <p class="section-copy reveal">Elija el tipo de trabajo y escriba medidas aproximadas. El rango usa precios instalados de 2026 para el condado de Horry y la costa de Carolina del Sur, y sirve solo para un presupuesto inicial; el equipo revisa la propiedad antes de darle un precio.</p>
           </div>
 
           <div class="estimator-layout">
@@ -301,16 +301,13 @@
                 <label class="estimate-control estimate-control-wide">
                   ¿Qué está planeando?
                   <select name="service" data-estimate-service>
-                    <option value="paver-patio">Patio de adoquín</option>
-                    <option value="paver-pool-deck">Área de piscina de adoquín</option>
-                    <option value="concrete-pool-deck">Área de piscina de concreto</option>
-                    <option value="paver-walkway">Camino o descanso de adoquín</option>
-                    <option value="concrete-flatwork">Patio o losa de concreto</option>
-                    <option value="retaining-wall">Muro de contención</option>
-                    <option value="stone-porcelain">Piedra natural o porcelanato</option>
-                    <option value="fire-kitchen">Fogatero, chimenea o cocina exterior</option>
-                    <option value="lighting">Iluminación exterior</option>
-                    <option value="steps-details">Escalones o detalles de acabado</option>
+                    <optgroup label="Adoquines"><option value="paver-patio">Patio de adoquín</option><option value="paver-walkway">Camino o descanso de adoquín</option><option value="paver-pool-deck">Área de piscina de adoquín</option></optgroup>
+                    <optgroup label="Piedra natural y porcelanato"><option value="travertine">Travertino o piedra natural</option><option value="porcelain">Adoquines de porcelanato</option></optgroup>
+                    <optgroup label="Concreto"><option value="concrete-flatwork">Patio o losa de concreto (acabado de escoba)</option><option value="concrete-stamped">Patio de concreto estampado</option><option value="concrete-pool-deck">Área de piscina de concreto</option></optgroup>
+                    <optgroup label="Muros y escalones"><option value="retaining-wall">Muro de contención</option><option value="steps">Escalones</option></optgroup>
+                    <optgroup label="Fogateros y cocinas"><option value="fire-pit">Fogatero de leña</option><option value="gas-fire">Fogatero o mesa de fuego de gas</option><option value="fireplace">Chimenea exterior</option><option value="grill-island">Isla para asador</option><option value="outdoor-kitchen">Cocina exterior</option></optgroup>
+                    <optgroup label="Iluminación"><option value="lighting">Iluminación exterior</option></optgroup>
+                    <optgroup label="Otro"><option value="other">Otro trabajo</option></optgroup>
                   </select>
                 </label>
 
@@ -339,19 +336,24 @@
                   <p class="estimate-field-note">Los muros más altos o que requieren diseño de ingeniería necesitan una revisión aparte.</p>
                 </fieldset>
 
+                <fieldset class="estimate-fields" data-estimate-fields="count" hidden disabled>
+                  <legend>¿Cuántos?</legend>
+                  <label class="estimate-control estimate-control-wide">
+                    <span data-estimate-count-label>Cantidad</span>
+                    <input name="count" type="number" min="1" max="200" step="1" inputmode="numeric" placeholder="ej. 6" required />
+                  </label>
+                </fieldset>
+
+                <p class="estimate-field-note estimate-control-wide" data-estimate-fields="fixed" hidden>El rango es para un elemento típico. Las líneas de gas, la electricidad, la plomería y los aparatos de gama alta pueden subirlo.</p>
+
                 <fieldset class="estimate-fields estimate-fields-custom" data-estimate-fields="custom" hidden disabled>
                   <legend>Algunos detalles ayudan al equipo a responder</legend>
                   <label class="estimate-control estimate-control-wide">
                     ¿Qué le gustaría construir o terminar?
-                    <textarea name="details" rows="3" placeholder="Por ejemplo: un fogatero en el patio actual, o luces en el muro de asiento y los escalones" data-estimate-details></textarea>
+                    <textarea name="details" rows="3" placeholder="Por ejemplo: un muro para sentarse con columnas, o reparar un área de adoquines existente" data-estimate-details></textarea>
                   </label>
-                  <p class="estimate-field-note">Este tipo de trabajo varía demasiado según el trazo, los materiales y el acceso como para dar un rango confiable por pie cuadrado.</p>
+                  <p class="estimate-field-note">Un trabajo que no está en la lista necesita una revisión más detallada antes de dar un rango confiable.</p>
                 </fieldset>
-
-                <label class="estimate-control estimate-control-wide">
-                  Ciudad o código postal <span class="estimate-optional">Opcional</span>
-                  <input name="location" type="text" maxlength="80" placeholder="Longs, Myrtle Beach, 29568..." data-estimate-location />
-                </label>
 
                 <fieldset class="estimate-checks estimate-control-wide">
                   <legend>¿Algo más que deba saber el equipo?</legend>
@@ -369,7 +371,7 @@
               <div class="estimate-empty" data-estimate-empty>
                 <i data-lucide="ruler" aria-hidden="true"></i>
                 <h3>Su estimado aparecerá aquí.</h3>
-                <p>Escriba medidas aproximadas para ver un rango preliminar.</p>
+                <p>Elija el trabajo y escriba medidas aproximadas para ver un rango preliminar.</p>
               </div>
               <div class="estimate-ready" data-estimate-ready hidden>
                 <p class="estimate-result-kicker" data-estimate-kicker>Rango preliminar</p>
@@ -387,7 +389,7 @@
             </aside>
           </div>
 
-          <p class="estimate-disclaimer reveal">Estos son rangos generales del mercado para planear, no precios de Pavers' Crete LLC ni una cotización formal. Usan rangos publicados para el condado de Horry cuando existen, y referencias de Carolina del Sur o nacionales cuando hay pocos datos locales. La demolición, el acarreo, los permisos, el drenaje, el acceso, los escalones, los remates y las condiciones poco comunes del suelo pueden cambiar el total. Los proyectos pequeños pueden tener un cargo mínimo. Su ciudad o código postal se envía al equipo; el cálculo no ajusta las tarifas para otros mercados. El equipo confirma el precio después de revisar el sitio.</p>
+          <p class="estimate-disclaimer reveal">Estos son rangos del mercado para planear en 2026, no precios de Pavers' Crete LLC ni una cotización formal. Usan precios instalados publicados para el área de Myrtle Beach y la costa de Carolina del Sur cuando existen, y referencias nacionales de 2026 en los demás casos. Quitar una losa existente suma entre $2 y $6 por pie cuadrado aproximadamente. Los permisos, el drenaje, el acceso difícil, los remates de piscina, el trabajo de gas y electricidad, los aparatos y las condiciones poco comunes del suelo pueden cambiar el total, y los proyectos pequeños pueden tener un cargo mínimo. El equipo confirma el precio después de revisar el sitio.</p>
         </div>
       </section>
 
@@ -646,6 +648,6 @@
     </div>
 
     <script src="../assets/lucide.min.js"></script>
-    <script src="../script.js?v=37"></script>
+    <script src="../script.js?v=38"></script>
   </body>
 </html>

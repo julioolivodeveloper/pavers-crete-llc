@@ -31,7 +31,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
     <link rel="icon" href="assets/logo.jpg" />
-    <link rel="stylesheet" href="styles.css?v=37" />
+    <link rel="stylesheet" href="styles.css?v=38" />
     <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
@@ -292,7 +292,7 @@
           <div class="estimator-heading">
             <p class="section-kicker reveal">Project Estimator</p>
             <h2 class="section-title reveal" id="estimate-title">Get a useful starting range.</h2>
-            <p class="section-copy reveal">Choose the kind of work and enter rough dimensions. The range is for early budgeting around Horry County, South Carolina; the crew will need to review the property before giving you a project price.</p>
+            <p class="section-copy reveal">Choose the kind of work and enter rough measurements. The range uses 2026 installed prices for Horry County and the South Carolina coast, for early budgeting only; the team reviews the property before giving you a project price.</p>
           </div>
 
           <div class="estimator-layout">
@@ -301,16 +301,13 @@
                 <label class="estimate-control estimate-control-wide">
                   What are you planning?
                   <select name="service" data-estimate-service>
-                    <option value="paver-patio">Paver patio</option>
-                    <option value="paver-pool-deck">Paver pool deck</option>
-                    <option value="concrete-pool-deck">Concrete pool deck</option>
-                    <option value="paver-walkway">Paver walkway or landing</option>
-                    <option value="concrete-flatwork">Concrete patio or slab</option>
-                    <option value="retaining-wall">Retaining wall</option>
-                    <option value="stone-porcelain">Natural stone or porcelain</option>
-                    <option value="fire-kitchen">Fire pit, fireplace, or outdoor kitchen</option>
-                    <option value="lighting">Outdoor lighting</option>
-                    <option value="steps-details">Steps or finishing details</option>
+                    <optgroup label="Pavers"><option value="paver-patio">Paver patio</option><option value="paver-walkway">Paver walkway or landing</option><option value="paver-pool-deck">Paver pool deck</option></optgroup>
+                    <optgroup label="Natural stone and porcelain"><option value="travertine">Travertine or natural stone</option><option value="porcelain">Porcelain pavers</option></optgroup>
+                    <optgroup label="Concrete"><option value="concrete-flatwork">Concrete patio or slab (broom finish)</option><option value="concrete-stamped">Stamped concrete patio</option><option value="concrete-pool-deck">Concrete pool deck</option></optgroup>
+                    <optgroup label="Walls and steps"><option value="retaining-wall">Retaining wall</option><option value="steps">Steps</option></optgroup>
+                    <optgroup label="Fire features and kitchens"><option value="fire-pit">Wood-burning fire pit</option><option value="gas-fire">Gas fire pit or fire table</option><option value="fireplace">Outdoor fireplace</option><option value="grill-island">Grill island</option><option value="outdoor-kitchen">Outdoor kitchen</option></optgroup>
+                    <optgroup label="Lighting"><option value="lighting">Outdoor lighting</option></optgroup>
+                    <optgroup label="Other"><option value="other">Something else</option></optgroup>
                   </select>
                 </label>
 
@@ -339,19 +336,24 @@
                   <p class="estimate-field-note">Taller or engineered walls need a separate review.</p>
                 </fieldset>
 
+                <fieldset class="estimate-fields" data-estimate-fields="count" hidden disabled>
+                  <legend>How many?</legend>
+                  <label class="estimate-control estimate-control-wide">
+                    <span data-estimate-count-label>Quantity</span>
+                    <input name="count" type="number" min="1" max="200" step="1" inputmode="numeric" placeholder="e.g. 6" required />
+                  </label>
+                </fieldset>
+
+                <p class="estimate-field-note estimate-control-wide" data-estimate-fields="fixed" hidden>The range is for one typical feature. Gas lines, electrical work, plumbing, and premium appliances can add to it.</p>
+
                 <fieldset class="estimate-fields estimate-fields-custom" data-estimate-fields="custom" hidden disabled>
                   <legend>A few details help the team respond</legend>
                   <label class="estimate-control estimate-control-wide">
                     What would you like built or finished?
-                    <textarea name="details" rows="3" placeholder="For example: a fire pit on the existing patio, or lights in the seat wall and steps" data-estimate-details></textarea>
+                    <textarea name="details" rows="3" placeholder="For example: a seat wall with columns, or repairs to an existing paver area" data-estimate-details></textarea>
                   </label>
-                  <p class="estimate-field-note">This kind of work varies too much by layout, materials, and access for a reliable per-square-foot range.</p>
+                  <p class="estimate-field-note">Work that is not on the list needs a closer look before anyone can give a reliable range.</p>
                 </fieldset>
-
-                <label class="estimate-control estimate-control-wide">
-                  City or ZIP code <span class="estimate-optional">Optional</span>
-                  <input name="location" type="text" maxlength="80" placeholder="Longs, Myrtle Beach, 29568..." data-estimate-location />
-                </label>
 
                 <fieldset class="estimate-checks estimate-control-wide">
                   <legend>Anything else the crew should know?</legend>
@@ -369,7 +371,7 @@
               <div class="estimate-empty" data-estimate-empty>
                 <i data-lucide="ruler" aria-hidden="true"></i>
                 <h3>Your estimate will show here.</h3>
-                <p>Enter approximate measurements to see a preliminary planning range.</p>
+                <p>Choose the work and enter approximate measurements to see a preliminary planning range.</p>
               </div>
               <div class="estimate-ready" data-estimate-ready hidden>
                 <p class="estimate-result-kicker" data-estimate-kicker>Preliminary planning range</p>
@@ -387,7 +389,7 @@
             </aside>
           </div>
 
-          <p class="estimate-disclaimer reveal">These are broad market planning ranges, not Pavers' Crete LLC prices or a formal quote. They use published Horry County ranges where available and South Carolina or national references where local data is limited. Demolition, hauling, permits, drainage, access, steps, coping, and unusual ground conditions can change the total. Small projects may have minimum charges. Your city or ZIP is sent to the crew; the calculation does not adjust rates for other markets. The crew confirms price after reviewing the site.</p>
+          <p class="estimate-disclaimer reveal">These are market planning ranges for 2026, not Pavers' Crete LLC prices or a formal quote. They use installed prices published for the Myrtle Beach area and the South Carolina coast where available, and 2026 national references otherwise. Removing an existing slab adds about $2 to $6 per square foot. Permits, drainage, difficult access, pool coping, gas and electrical work, appliances, and unusual ground conditions can change the total, and small projects may have minimum charges. The team confirms the price after reviewing the site.</p>
         </div>
       </section>
 
@@ -646,6 +648,6 @@
     </div>
 
     <script src="assets/lucide.min.js"></script>
-    <script src="script.js?v=37"></script>
+    <script src="script.js?v=38"></script>
   </body>
 </html>

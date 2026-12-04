@@ -16,7 +16,7 @@ import { blogPosts } from "./blog-posts.mjs";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(projectRoot, "dist");
-const ASSET_VERSION = "37";
+const ASSET_VERSION = "38";
 const PREVIEW_COUNT = 9;
 const LANGS = ["en", "es"];
 
@@ -1055,7 +1055,9 @@ function renderHome(lang) {
     .join("\n          ");
 
   const e = h.estimator;
-  const options = e.options.map(([value, label]) => `<option value="${value}">${esc(label)}</option>`).join("\n                    ");
+  const options = e.optionGroups
+    .map(([group, items]) => `<optgroup label="${esc(group)}">${items.map(([value, label]) => `<option value="${value}">${esc(label)}</option>`).join("")}</optgroup>`)
+    .join("\n                    ");
   const steps = h.process.steps
     .map(([title, text], index) => `<article class="timeline-item reveal">
             <span>${pad(index + 1)}</span>
@@ -1227,6 +1229,16 @@ function renderHome(lang) {
                   <p class="estimate-field-note">${esc(e.wallNote)}</p>
                 </fieldset>
 
+                <fieldset class="estimate-fields" data-estimate-fields="count" hidden disabled>
+                  <legend>${esc(e.countLegend)}</legend>
+                  <label class="estimate-control estimate-control-wide">
+                    <span data-estimate-count-label>${esc(e.countDefault)}</span>
+                    <input name="count" type="number" min="1" max="200" step="1" inputmode="numeric" placeholder="${esc(e.example(6))}" required />
+                  </label>
+                </fieldset>
+
+                <p class="estimate-field-note estimate-control-wide" data-estimate-fields="fixed" hidden>${esc(e.fixedNote)}</p>
+
                 <fieldset class="estimate-fields estimate-fields-custom" data-estimate-fields="custom" hidden disabled>
                   <legend>${esc(e.customLegend)}</legend>
                   <label class="estimate-control estimate-control-wide">
@@ -1235,11 +1247,6 @@ function renderHome(lang) {
                   </label>
                   <p class="estimate-field-note">${esc(e.customNote)}</p>
                 </fieldset>
-
-                <label class="estimate-control estimate-control-wide">
-                  ${esc(e.location)} <span class="estimate-optional">${esc(e.optional)}</span>
-                  <input name="location" type="text" maxlength="80" placeholder="${esc(e.locationPlaceholder)}" data-estimate-location />
-                </label>
 
                 <fieldset class="estimate-checks estimate-control-wide">
                   <legend>${esc(e.checksLegend)}</legend>

@@ -22,28 +22,36 @@ const i18n = {
     },
     siteInOtherLanguage: "View this site in English",
     estimate: {
+      // Labels and the source of each range. The numbers are in `estimateRates` below.
       rates: {
-        "paver-patio": { label: "Paver patio", unit: "sq ft", market: "Published Horry County paver-hardscape range" },
-        "paver-pool-deck": { label: "Paver pool deck", unit: "sq ft", market: "Published Horry County paver-hardscape range" },
-        "paver-walkway": { label: "Paver walkway or landing", unit: "sq ft", market: "Published Horry County paver-hardscape range" },
-        "concrete-flatwork": { label: "Concrete patio or slab", unit: "sq ft", market: "Published Horry County standard patio range" },
-        "concrete-pool-deck": { label: "Concrete pool deck", unit: "sq ft", market: "Published concrete pool-deck planning range" },
-        "retaining-wall": { label: "Retaining wall", unit: "sq ft of exposed wall face", market: "Published South Carolina retaining-wall planning range" },
+        "paver-patio": { label: "Paver patio", unit: "sq ft", market: "2026 installed range for concrete pavers in the Myrtle Beach area and on the South Carolina coast" },
+        "paver-walkway": { label: "Paver walkway or landing", unit: "sq ft", market: "2026 installed range for concrete pavers in the Myrtle Beach area and on the South Carolina coast" },
+        "paver-pool-deck": { label: "Paver pool deck", unit: "sq ft", market: "2026 installed range for concrete paver pool decks; pool coping is priced separately" },
+        travertine: { label: "Travertine or natural stone", unit: "sq ft", market: "2026 installed range for travertine on the South Carolina coast" },
+        porcelain: { label: "Porcelain pavers", unit: "sq ft", market: "2026 installed range for outdoor porcelain pavers" },
+        "concrete-flatwork": { label: "Concrete patio or slab (broom finish)", unit: "sq ft", market: "2026 installed range for broom-finish concrete in the Myrtle Beach area" },
+        "concrete-stamped": { label: "Stamped concrete patio", unit: "sq ft", market: "2026 installed range for stamped concrete in the Myrtle Beach area" },
+        "concrete-pool-deck": { label: "Concrete pool deck", unit: "sq ft", market: "2026 installed range for broom-finish concrete pool decks" },
+        "retaining-wall": { label: "Retaining wall", unit: "sq ft of exposed wall face", market: "2026 installed range for segmental block walls with drainage stone" },
+        steps: { label: "Steps", unit: "step", countLabel: "Number of steps", market: "2026 installed range for paver or block steps about 4 to 5 ft wide" },
+        lighting: { label: "Outdoor lighting", unit: "light", countLabel: "Number of lights", market: "2026 installed range for low-voltage lights, including a share of the transformer and wiring" },
+        "fire-pit": { label: "Wood-burning fire pit", market: "2026 installed range for a block or paver fire pit" },
+        "gas-fire": { label: "Gas fire pit or fire table", market: "2026 installed range for a gas fire pit or fire table; running the gas line is priced separately" },
+        fireplace: { label: "Outdoor fireplace", market: "2026 installed range for a block or stone outdoor fireplace" },
+        "grill-island": { label: "Grill island", market: "2026 installed range for a built-in grill island" },
+        "outdoor-kitchen": { label: "Outdoor kitchen", market: "2026 installed range for an outdoor kitchen with a grill, sink, and refrigerator" },
       },
-      custom: {
-        "stone-porcelain": "Natural stone or porcelain",
-        "fire-kitchen": "Fire pit, fireplace, or outdoor kitchen",
-        lighting: "Outdoor lighting",
-        "steps-details": "Steps or finishing details",
-      },
+      other: "Something else",
       wallDimensions: (length, height) => `${length} ft long × ${height} ft average height`,
       surfaceDimensions: (length, width, area) => `${length} ft × ${width} ft (${area} sq ft)`,
-      defaultLocation: "Horry County, SC planning range",
+      countDimensions: (label, count) => `${label}: ${count}`,
       greeting: "Hi, I used the project estimator on your website.",
       project: "Project",
-      location: "Location",
       heading: "Estimated project range",
       summary: (dimensions, low, high, unit) => `${dimensions} · ${low}–${high} per ${unit}.`,
+      fixedSummary: (low, high) => `One typical feature · ${low}–${high}.`,
+      removalSummary: (low, high) => ` Includes removing the existing surface at ${low}–${high} per sq ft.`,
+      removalIncluded: "Includes removing the existing surface",
       note: (market) => `${market}. This is a preliminary budget range, not a company quote. Site review may change it.`,
       size: "Approximate size",
       range: (low, high) => `Preliminary market range: ${low}–${high} (not a final quote)`,
@@ -51,7 +59,7 @@ const i18n = {
       customSummary: "This kind of work depends on the layout, materials, and access at the property.",
       customNote: "There is no reliable flat rate for this kind of work. Send a short description and the team can talk through the next step.",
       details: "Project details",
-      detailsDefault: (label) => `I'd like help estimating: ${label.toLowerCase()}.`,
+      detailsDefault: "I'd like help with a project that is not on the list.",
       removal: "Existing surface removal may be needed",
       siteWork: "Limited access, grading, or drainage may be involved",
       notIncluded: (list) => ` Not included: ${list}.`,
@@ -80,27 +88,34 @@ const i18n = {
     siteInOtherLanguage: "Ver este sitio en español",
     estimate: {
       rates: {
-        "paver-patio": { label: "Patio de adoquín", unit: "pie cuadrado", market: "Rango publicado para adoquín en el condado de Horry" },
-        "paver-pool-deck": { label: "Área de piscina de adoquín", unit: "pie cuadrado", market: "Rango publicado para adoquín en el condado de Horry" },
-        "paver-walkway": { label: "Camino o descanso de adoquín", unit: "pie cuadrado", market: "Rango publicado para adoquín en el condado de Horry" },
-        "concrete-flatwork": { label: "Patio o losa de concreto", unit: "pie cuadrado", market: "Rango publicado para patios estándar en el condado de Horry" },
-        "concrete-pool-deck": { label: "Área de piscina de concreto", unit: "pie cuadrado", market: "Rango publicado para áreas de piscina de concreto" },
-        "retaining-wall": { label: "Muro de contención", unit: "pie cuadrado de cara visible del muro", market: "Rango publicado para muros de contención en Carolina del Sur" },
+        "paver-patio": { label: "Patio de adoquín", unit: "pie cuadrado", market: "Rango instalado de 2026 para adoquines de concreto en el área de Myrtle Beach y la costa de Carolina del Sur" },
+        "paver-walkway": { label: "Camino o descanso de adoquín", unit: "pie cuadrado", market: "Rango instalado de 2026 para adoquines de concreto en el área de Myrtle Beach y la costa de Carolina del Sur" },
+        "paver-pool-deck": { label: "Área de piscina de adoquín", unit: "pie cuadrado", market: "Rango instalado de 2026 para áreas de piscina de adoquín de concreto; el remate de la piscina se cotiza aparte" },
+        travertine: { label: "Travertino o piedra natural", unit: "pie cuadrado", market: "Rango instalado de 2026 para travertino en la costa de Carolina del Sur" },
+        porcelain: { label: "Adoquines de porcelanato", unit: "pie cuadrado", market: "Rango instalado de 2026 para adoquines de porcelanato de exterior" },
+        "concrete-flatwork": { label: "Patio o losa de concreto (acabado de escoba)", unit: "pie cuadrado", market: "Rango instalado de 2026 para concreto con acabado de escoba en el área de Myrtle Beach" },
+        "concrete-stamped": { label: "Patio de concreto estampado", unit: "pie cuadrado", market: "Rango instalado de 2026 para concreto estampado en el área de Myrtle Beach" },
+        "concrete-pool-deck": { label: "Área de piscina de concreto", unit: "pie cuadrado", market: "Rango instalado de 2026 para áreas de piscina de concreto con acabado de escoba" },
+        "retaining-wall": { label: "Muro de contención", unit: "pie cuadrado de cara visible del muro", market: "Rango instalado de 2026 para muros de bloque segmentado con piedra de drenaje" },
+        steps: { label: "Escalones", unit: "escalón", countLabel: "Número de escalones", market: "Rango instalado de 2026 para escalones de adoquín o bloque de unos 4 a 5 pies de ancho" },
+        lighting: { label: "Iluminación exterior", unit: "luz", countLabel: "Número de luces", market: "Rango instalado de 2026 para luces de bajo voltaje, incluida una parte del transformador y el cableado" },
+        "fire-pit": { label: "Fogatero de leña", market: "Rango instalado de 2026 para un fogatero de bloque o adoquín" },
+        "gas-fire": { label: "Fogatero o mesa de fuego de gas", market: "Rango instalado de 2026 para un fogatero o mesa de fuego de gas; la línea de gas se cotiza aparte" },
+        fireplace: { label: "Chimenea exterior", market: "Rango instalado de 2026 para una chimenea exterior de bloque o piedra" },
+        "grill-island": { label: "Isla para asador", market: "Rango instalado de 2026 para una isla con asador integrado" },
+        "outdoor-kitchen": { label: "Cocina exterior", market: "Rango instalado de 2026 para una cocina exterior con asador, tarja y refrigerador" },
       },
-      custom: {
-        "stone-porcelain": "Piedra natural o porcelanato",
-        "fire-kitchen": "Fogatero, chimenea o cocina exterior",
-        lighting: "Iluminación exterior",
-        "steps-details": "Escalones o detalles de acabado",
-      },
+      other: "Otro trabajo",
       wallDimensions: (length, height) => `${length} pies de largo × ${height} pies de altura promedio`,
       surfaceDimensions: (length, width, area) => `${length} × ${width} pies (${area} pies cuadrados)`,
-      defaultLocation: "Rango de referencia del condado de Horry, SC",
+      countDimensions: (label, count) => `${label}: ${count}`,
       greeting: "Hola, usé la calculadora de proyectos de su sitio web.",
       project: "Proyecto",
-      location: "Ubicación",
       heading: "Rango estimado del proyecto",
       summary: (dimensions, low, high, unit) => `${dimensions} · ${low}–${high} por ${unit}.`,
+      fixedSummary: (low, high) => `Un elemento típico · ${low}–${high}.`,
+      removalSummary: (low, high) => ` Incluye quitar la superficie existente a ${low}–${high} por pie cuadrado.`,
+      removalIncluded: "Incluye quitar la superficie existente",
       note: (market) => `${market}. Es un rango preliminar para presupuestar, no una cotización de la empresa. La revisión del sitio puede cambiarlo.`,
       size: "Tamaño aproximado",
       range: (low, high) => `Rango preliminar del mercado: ${low}–${high} (no es una cotización final)`,
@@ -108,7 +123,7 @@ const i18n = {
       customSummary: "Este tipo de trabajo depende del trazo, los materiales y el acceso en la propiedad.",
       customNote: "No hay una tarifa fija confiable para este tipo de trabajo. Envíe una breve descripción y el equipo le dirá cuál es el siguiente paso.",
       details: "Detalles del proyecto",
-      detailsDefault: (label) => `Me gustaría ayuda para estimar: ${label.toLowerCase()}.`,
+      detailsDefault: "Me gustaría ayuda con un proyecto que no está en la lista.",
       removal: "Puede ser necesario quitar la superficie existente",
       siteWork: "Puede haber acceso limitado, nivelación o drenaje",
       notIncluded: (list) => ` No incluye: ${list.charAt(0).toLowerCase()}${list.slice(1).replace(/; P/g, "; p")}.`,
@@ -161,6 +176,7 @@ const estimateHigh = document.querySelector("[data-estimate-high]");
 const estimateSummary = document.querySelector("[data-estimate-summary]");
 const estimateNote = document.querySelector("[data-estimate-note]");
 const estimateHeading = document.querySelector("[data-estimate-heading]");
+const estimateCountLabel = document.querySelector("[data-estimate-count-label]");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 let currentSlide = 0;
@@ -693,27 +709,47 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-// Published planning rates (USD). Labels and notes come from `text.estimate`.
+// Installed-cost planning ranges in USD for 2026 (labels and sources are in `text.estimate.rates`).
+// kind: "area" = length × width, "wall" = length × average height of the exposed face,
+// "count" = number of steps or lights, "fixed" = one typical feature.
 const estimateRates = {
-  "paver-patio": { low: 20, high: 40 },
-  "paver-pool-deck": { low: 20, high: 40 },
-  "paver-walkway": { low: 20, high: 40 },
-  "concrete-flatwork": { low: 6, high: 12 },
-  "concrete-pool-deck": { low: 6, high: 18 },
-  "retaining-wall": { low: 20, high: 60 },
+  "paver-patio": { kind: "area", low: 15, high: 30 },
+  "paver-walkway": { kind: "area", low: 15, high: 30 },
+  "paver-pool-deck": { kind: "area", low: 15, high: 30 },
+  travertine: { kind: "area", low: 18, high: 30 },
+  porcelain: { kind: "area", low: 22, high: 35 },
+  "concrete-flatwork": { kind: "area", low: 6, high: 12 },
+  "concrete-stamped": { kind: "area", low: 12, high: 18 },
+  "concrete-pool-deck": { kind: "area", low: 8, high: 14 },
+  "retaining-wall": { kind: "wall", low: 25, high: 45 },
+  steps: { kind: "count", low: 400, high: 900 },
+  lighting: { kind: "count", low: 150, high: 300 },
+  "fire-pit": { kind: "fixed", low: 1500, high: 4000 },
+  "gas-fire": { kind: "fixed", low: 3500, high: 8000 },
+  fireplace: { kind: "fixed", low: 6000, high: 20000 },
+  "grill-island": { kind: "fixed", low: 3000, high: 10000 },
+  "outdoor-kitchen": { kind: "fixed", low: 10000, high: 20000 },
 };
+
+// Removing and hauling away an existing slab or surface, per square foot. Added to "area" work only.
+const removalRate = { low: 2, high: 6 };
+
+const estimateKind = (service) => estimateRates[service]?.kind || "custom";
+const estimateFieldGroup = { area: "surface", wall: "wall", count: "count", fixed: "fixed", custom: "custom" };
 
 function updateEstimateFields() {
   if (!estimateService) return;
   const service = estimateService.value;
-  const fieldType = service === "retaining-wall" ? "wall" : text.estimate.custom[service] ? "custom" : "surface";
+  const activeGroup = estimateFieldGroup[estimateKind(service)];
 
   estimateFieldGroups.forEach((group) => {
-    const isActive = group.dataset.estimateFields === fieldType;
+    const isActive = group.dataset.estimateFields === activeGroup;
     group.hidden = !isActive;
-    group.disabled = !isActive;
+    if (group instanceof HTMLFieldSetElement) group.disabled = !isActive;
   });
 
+  const countLabel = text.estimate.rates[service]?.countLabel;
+  if (estimateCountLabel && countLabel) estimateCountLabel.textContent = countLabel;
   if (estimateReady) estimateReady.hidden = true;
   if (estimateEmpty) estimateEmpty.hidden = false;
 }
@@ -733,56 +769,70 @@ if (estimatorForm && estimateService) {
     event.preventDefault();
 
     const service = estimateService.value;
-    const rate = estimateRates[service] ? { ...estimateRates[service], ...copy.rates[service] } : null;
-    const location = estimatorForm.elements.location.value.trim();
-    const removalNeeded = estimatorForm.elements.removal.checked;
-    const siteWork = estimatorForm.elements.siteWork.checked;
-    const details = estimatorForm.elements.details.value.trim();
-    let quantity = 0;
+    const kind = estimateKind(service);
+    const rate = kind === "custom" ? null : { ...estimateRates[service], ...copy.rates[service] };
+    const fields = estimatorForm.elements;
+    const removalNeeded = fields.removal.checked;
+    const siteWork = fields.siteWork.checked;
+    const details = fields.details.value.trim();
+    let quantity = 1;
     let dimensions = "";
 
-    if (service === "retaining-wall") {
-      const length = Number(estimatorForm.elements.wallLength.value);
-      const height = Number(estimatorForm.elements.wallHeight.value);
+    if (kind === "wall") {
+      const length = Number(fields.wallLength.value);
+      const height = Number(fields.wallHeight.value);
       quantity = length * height;
       dimensions = copy.wallDimensions(length, height);
-    } else if (rate) {
-      const length = Number(estimatorForm.elements.surfaceLength.value);
-      const width = Number(estimatorForm.elements.width.value);
+    } else if (kind === "area") {
+      const length = Number(fields.surfaceLength.value);
+      const width = Number(fields.width.value);
       quantity = length * width;
       dimensions = copy.surfaceDimensions(length, width, Math.round(quantity));
+    } else if (kind === "count") {
+      quantity = Math.max(1, Math.round(Number(fields.count.value)));
+      dimensions = copy.countDimensions(rate.countLabel, quantity);
     }
 
     estimateEmpty.hidden = true;
     estimateReady.hidden = false;
 
-    const messageLines = [
-      copy.greeting,
-      `${copy.project}: ${rate ? rate.label : copy.custom[service]}`,
-      `${copy.location}: ${location || copy.defaultLocation}`,
-    ];
+    const messageLines = [copy.greeting, `${copy.project}: ${rate ? rate.label : copy.other}`];
+    const conditions = [];
 
     if (rate) {
-      const low = currency.format(quantity * rate.low);
-      const high = currency.format(quantity * rate.high);
+      let low = quantity * rate.low;
+      let high = quantity * rate.high;
+      let summary = kind === "fixed"
+        ? copy.fixedSummary(currency.format(rate.low), currency.format(rate.high))
+        : copy.summary(dimensions, currency.format(rate.low), currency.format(rate.high), rate.unit);
+      const removalAdded = removalNeeded && kind === "area";
+      if (removalAdded) {
+        low += quantity * removalRate.low;
+        high += quantity * removalRate.high;
+        summary += copy.removalSummary(currency.format(removalRate.low), currency.format(removalRate.high));
+      } else if (removalNeeded) {
+        conditions.push(copy.removal);
+      }
+
       estimateTotals.hidden = false;
       estimateHeading.textContent = copy.heading;
-      estimateLow.textContent = low;
-      estimateHigh.textContent = high;
-      estimateSummary.textContent = copy.summary(dimensions, currency.format(rate.low), currency.format(rate.high), rate.unit);
+      estimateLow.textContent = currency.format(low);
+      estimateHigh.textContent = currency.format(high);
+      estimateSummary.textContent = summary;
       estimateNote.textContent = copy.note(rate.market);
-      messageLines.push(`${copy.size}: ${dimensions}`);
-      messageLines.push(copy.range(low, high));
+      if (kind === "count") messageLines.push(dimensions);
+      else if (dimensions) messageLines.push(`${copy.size}: ${dimensions}`);
+      if (removalAdded) messageLines.push(copy.removalIncluded);
+      messageLines.push(copy.range(currency.format(low), currency.format(high)));
     } else {
       estimateTotals.hidden = true;
       estimateHeading.textContent = copy.customHeading;
       estimateSummary.textContent = details || copy.customSummary;
       estimateNote.textContent = copy.customNote;
-      messageLines.push(`${copy.details}: ${details || copy.detailsDefault(copy.custom[service])}`);
+      messageLines.push(`${copy.details}: ${details || copy.detailsDefault}`);
+      if (removalNeeded) conditions.push(copy.removal);
     }
 
-    const conditions = [];
-    if (removalNeeded) conditions.push(copy.removal);
     if (siteWork) conditions.push(copy.siteWork);
     if (conditions.length) {
       estimateNote.textContent += copy.notIncluded(conditions.join("; "));

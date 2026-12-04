@@ -20,6 +20,7 @@ Both deploy automatically when changes are pushed to `main`.
   - `scripts/captions-es.json`: Spanish photo captions (English captions are in `scripts/photos.json`).
   - `scripts/blog-posts.mjs`: blog articles in English and Spanish.
   - `dist/script.js`: chat answers and estimator messages in both languages (top of the file).
+- The estimator's price ranges (2026 installed prices per square foot, per step or light, or per feature) are in `estimateRates` in `dist/script.js`, with the label and source of each range in the `estimate.rates` text at the top of that file. The list of choices is `optionGroups` in `scripts/i18n.mjs`. Blog articles quote the same ranges, so update them in `scripts/blog-posts.mjs` when the prices change.
 - The build stops with an error if any Spanish text is missing, so nothing ships half translated.
 - `dist/assets/work/` holds the portfolio photos and the porcelain before/after pair (WebP). They are generated; do not edit them by hand.
 

@@ -31,7 +31,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
     <link rel="icon" href="../assets/logo.jpg" />
-    <link rel="stylesheet" href="../styles.css?v=34" />
+    <link rel="stylesheet" href="../styles.css?v=36" />
     <script>document.documentElement.classList.add("js");</script>
   </head>
   <body class="portfolio-page">
@@ -612,7 +612,7 @@
         <button class="chat-close" type="button" aria-label="Cerrar asistente" data-chat-close><i data-lucide="x"></i></button>
       </header>
       <div class="chat-log" role="log" aria-live="polite" aria-relevant="additions" data-chat-log>
-        <article class="chat-message is-bot"><p>¡Hola! Pregunte sobre servicios, presupuestos, tiempos o zonas de servicio. Para detalles de su propiedad, puedo comunicarlo con el equipo.</p></article>
+        <article class="chat-message is-bot"><p>¡Hola! Pregunte sobre servicios, presupuestos, tiempos o zonas de servicio. Puede escribir en español o en inglés. Para detalles de su propiedad, puedo comunicarlo con el equipo.</p></article>
         <div class="chat-suggestions" data-chat-suggestions aria-label="Preguntas frecuentes">
           <button type="button" data-chat-question="¿Qué servicios ofrecen?">Servicios</button>
           <button type="button" data-chat-question="¿Cómo puedo obtener un presupuesto?">Presupuestos</button>
@@ -622,7 +622,7 @@
       </div>
       <form class="chat-composer" data-chat-form>
         <label class="visually-hidden" for="chat-question">Hacer una pregunta</label>
-        <input id="chat-question" name="question" type="text" placeholder="Escriba su pregunta..." autocomplete="off" data-chat-input />
+        <input id="chat-question" name="question" type="text" placeholder="Escriba su pregunta..." autocomplete="off" enterkeyhint="send" maxlength="300" data-chat-input />
         <button type="submit" aria-label="Enviar pregunta"><i data-lucide="arrow-up"></i></button>
       </form>
       <div class="chat-contact-row"><span>¿Prefiere hablar con alguien?</span><button type="button" data-chat-contact>Contactar al equipo</button></div>
@@ -657,6 +657,6 @@
     </div>
 
     <script src="../assets/lucide.min.js"></script>
-    <script src="../script.js?v=34"></script>
+    <script src="../script.js?v=36"></script>
   </body>
 </html>

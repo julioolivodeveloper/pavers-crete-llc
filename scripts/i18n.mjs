@@ -79,7 +79,7 @@ const en = {
     title: "Project Questions",
     status: "Quick answers",
     close: "Close assistant",
-    greeting: "Hi! Ask about services, estimates, timing, or service areas. For details about your property, I can connect you with the team.",
+    greeting: "Hi! Ask about services, estimates, timing, or service areas. You can write in English or Spanish. For details about your property, I can connect you with the team.",
     suggestionsAria: "Popular questions",
     suggestions: [
       ["Services", "What services do you offer?"],
@@ -352,7 +352,7 @@ const es = {
     title: "Preguntas sobre proyectos",
     status: "Respuestas rápidas",
     close: "Cerrar asistente",
-    greeting: "¡Hola! Pregunte sobre servicios, presupuestos, tiempos o zonas de servicio. Para detalles de su propiedad, puedo comunicarlo con el equipo.",
+    greeting: "¡Hola! Pregunte sobre servicios, presupuestos, tiempos o zonas de servicio. Puede escribir en español o en inglés. Para detalles de su propiedad, puedo comunicarlo con el equipo.",
     suggestionsAria: "Preguntas frecuentes",
     suggestions: [
       ["Servicios", "¿Qué servicios ofrecen?"],

@@ -16,7 +16,11 @@ const i18n = {
       contact: "Call, text, or message Pavers' Crete LLC on WhatsApp at (843) 251-8864. Choose Contact the team below to pick an option.",
       services: "The team builds paver patios and walkways, pool decks, natural stone and porcelain surfaces, retaining walls and steps, fire pits and outdoor kitchens, outdoor lighting, and concrete. Browse the portfolio to see each kind of work.",
       fallback: "I don't have that detail. Contact the team at (843) 251-8864 and choose WhatsApp, text, or call to ask about your project.",
+      greeting: "Hi! I can answer questions about services, estimates, timing, and service areas, in English or Spanish. What would you like to know?",
+      thanks: "You're welcome! If you have another question, type it here. For details about your property, contact the team at (843) 251-8864.",
+      language: "You can write to me in English or Spanish, and I'll answer in the same language. To talk with the team, call, text, or WhatsApp (843) 251-8864.",
     },
+    siteInOtherLanguage: "View this site in English",
     estimate: {
       rates: {
         "paver-patio": { label: "Paver patio", unit: "sq ft", market: "Published Horry County paver-hardscape range" },
@@ -69,7 +73,11 @@ const i18n = {
       contact: "Llame, envíe un mensaje de texto o escriba por WhatsApp a Pavers' Crete LLC al (843) 251-8864. Elija “Contactar al equipo” abajo para escoger una opción.",
       services: "El equipo construye patios y caminos de adoquín, áreas de piscina, superficies de piedra natural y porcelanato, muros de contención y escalones, fogateros y cocinas exteriores, iluminación exterior y concreto. Vea el portafolio para conocer cada tipo de trabajo.",
       fallback: "No tengo ese dato. Contacte al equipo al (843) 251-8864 y elija WhatsApp, mensaje de texto o llamada para preguntar sobre su proyecto.",
+      greeting: "¡Hola! Puedo responder preguntas sobre servicios, presupuestos, tiempos y zonas de servicio, en español o en inglés. ¿Qué le gustaría saber?",
+      thanks: "¡Con gusto! Si tiene otra pregunta, escríbala aquí. Para detalles de su propiedad, contacte al equipo al (843) 251-8864.",
+      language: "Puede escribirme en español o en inglés y le respondo en el mismo idioma. Para hablar con el equipo, llame, envíe un mensaje de texto o escriba por WhatsApp al (843) 251-8864.",
     },
+    siteInOtherLanguage: "Ver este sitio en español",
     estimate: {
       rates: {
         "paver-patio": { label: "Patio de adoquín", unit: "pie cuadrado", market: "Rango publicado para adoquín en el condado de Horry" },
@@ -476,13 +484,18 @@ function closeContactModal() {
   }
 }
 
+const touchScreen = window.matchMedia("(pointer: coarse)");
+const phoneScreen = window.matchMedia("(max-width: 620px)");
+
 function openChat() {
   if (!chatPanel || !chatToggle) return;
   chatPanel.classList.add("is-open");
   chatPanel.setAttribute("aria-hidden", "false");
   chatToggle.setAttribute("aria-expanded", "true");
   document.body.classList.add("chat-open");
-  if (chatInput) chatInput.focus();
+  // On phones, opening the keyboard right away would hide the greeting and the suggestions.
+  if (chatInput && !touchScreen.matches) chatInput.focus();
+  fitChatToKeyboard();
 }
 
 function closeChat() {
@@ -491,67 +504,151 @@ function closeChat() {
   chatPanel.setAttribute("aria-hidden", "true");
   chatToggle.setAttribute("aria-expanded", "false");
   document.body.classList.remove("chat-open");
+  fitChatToKeyboard();
   chatToggle.focus();
 }
 
+// Phones keep the page size when the keyboard opens and only shrink the visible area,
+// so the panel is moved into that visible area to keep the header and the input on screen.
+function fitChatToKeyboard() {
+  if (!chatPanel) return;
+  const viewport = window.visualViewport;
+  const layoutHeight = document.documentElement.clientHeight;
+  const keyboardOpen =
+    chatPanel.classList.contains("is-open") &&
+    phoneScreen.matches &&
+    viewport &&
+    viewport.scale < 1.05 &&
+    layoutHeight - viewport.height > 120;
+
+  chatPanel.classList.toggle("is-keyboard", Boolean(keyboardOpen));
+  if (keyboardOpen) {
+    chatPanel.style.setProperty("--chat-top", `${Math.round(viewport.offsetTop + 8)}px`);
+    chatPanel.style.setProperty("--chat-height", `${Math.round(viewport.height - 16)}px`);
+  } else {
+    chatPanel.style.removeProperty("--chat-top");
+    chatPanel.style.removeProperty("--chat-height");
+  }
+  if (chatLog) chatLog.scrollTop = chatLog.scrollHeight;
+}
+
+if (window.visualViewport) {
+  window.visualViewport.addEventListener("resize", fitChatToKeyboard);
+  window.visualViewport.addEventListener("scroll", fitChatToKeyboard);
+}
+window.addEventListener("resize", fitChatToKeyboard);
+
 const faqTopics = [
-  ["price", /\b(price|pricing|cost|estimate|quote|budget|precios?|costos?|cuanto cuesta|cotizacion|presupuestos?|estimado)\b/],
-  ["time", /\b(how long|timeline|time|schedule|duration|days|weeks|cuanto tarda|cuanto tiempo|tiempos?|tarda|duracion|dias|semanas|fechas)\b/],
-  ["area", pageLang === "es" ? /\b(zonas?|ubicacion|donde|condado|ciudad|ciudades|where|service area|location)\b/ : /\b(area|areas|location|locations|serve|service area|where|zona|zonas|donde)\b/],
+  ["language", /\b(spanish|english|espanol|ingles|idioma|idiomas|language|languages)\b/],
+  ["price", /\b(price|prices|pricing|cost|costs|how much|estimate|estimates|quote|quotes|budget|rates?|precios?|costos?|cuesta|cuestan|cobran|cobra|cuanto sale|cotizacion|cotizar|presupuestos?|estimado)\b/],
+  ["time", /\b(how long|timeline|time|schedule|duration|days|weeks|cuanto tarda|cuanto tiempo|tiempos?|tarda|tardan|duracion|dias|semanas|fechas)\b/],
+  ["area", { en: /\b(area|areas|location|locations|serve|service area|where|work in|near me|come to|travel|county|city|zona|zonas|donde)\b/, es: /\b(zonas?|ubicacion|donde|condado|ciudad|ciudades|trabajan en|trabajan por|cubren|atienden|llegan|vienen a|where|service area|location)\b/ }],
   ["process", /\b(process|start|begin|first|steps|proceso|empezar|comenzar|iniciar|primer paso|pasos)\b/],
   ["reviews", /\b(review|reviews|rating|google|resenas?|calificacion|opiniones)\b/],
   ["care", /\b(clean|cleanup|maintenance|maintain|sealing|seal|limpieza|limpiar|mantenimiento|sellado|sellar|sellador)\b/],
   ["contact", /\b(contact|call|text|whatsapp|phone|human|person|talk|contacto|contactar|llamar|llamada|mensaje|telefono|persona|hablar)\b/],
-  ["services", /\b(services?|pavers?|patios?|pools?|walkways?|concrete|retaining wall|steps?|install|stone|travertine|porcelain|fire ?pits?|fireplaces?|kitchens?|grill|lights?|lighting|servicios?|adoquin|adoquines|piscinas?|albercas?|caminos?|concreto|muros?|escalones|piedra|travertino|porcelanato|porcelana|fogateros?|fogatas?|chimeneas?|cocinas?|parrillas?|asador|luces|iluminacion|instalan|ofrecen)\b/],
+  ["services", /\b(services?|pavers?|patios?|pools?|walkways?|driveways?|concrete|retaining wall|steps?|install|stone|travertine|porcelain|fire ?pits?|fireplaces?|kitchens?|grill|lights?|lighting|servicios?|adoquin|adoquines|piscinas?|albercas?|caminos?|cocheras?|entradas?|concreto|muros?|escalones|piedra|travertino|porcelanato|porcelana|fogateros?|fogatas?|chimeneas?|cocinas?|parrillas?|asador|luces|iluminacion|instalan|ofrecen)\b/],
 ];
 
-const normalizeQuestion = (question) => question.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'¿?¡!]/g, "").trim();
+const greetingPattern = /^(hi|hello|hey|good (morning|afternoon|evening)|hola|buen[oa]s( (dias|tardes|noches))?|que tal|saludos)\b/;
+const thanksPattern = /\b(thanks|thank you|thx|gracias)\b/;
+const greetingPhrases = /\b(buen[oa]s (dias|tardes|noches)|good (morning|afternoon|evening))\b/g;
 
-function getFaqAnswer(question) {
-  const value = normalizeQuestion(question);
-  const topic = faqTopics.find(([, pattern]) => pattern.test(value));
-  return text.faq[topic ? topic[0] : "fallback"];
+const normalizeQuestion = (question) => question.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'¿?¡!.,;:]/g, " ").replace(/\s+/g, " ").trim();
+
+const spanishWords = new Set(
+  "que como cuanto cuanta cuantos cuantas donde cuando cual cuales quien quienes hola gracias precio precios costo costos cuesta cuestan cobran cobra tienen hacen hace trabajan ofrecen quiero quisiera necesito puedo pueden podrian para por con una uno unos unas los las el la del al mi mis su sus es son esta estan hay de en y o buenos buenas dias tardes noches piscina piscinas alberca albercas adoquin adoquines concreto muro muros escalones cocina cocinas presupuesto cotizacion zona zonas ciudad hablan habla espanol ingles ayuda tiempo tarda tardan casa se lo le ustedes usted tambien pero porque si muy mucho hacer instalan servicio servicios piedra entrada cochera fogata luces patios"
+    .split(" ")
+);
+const englishWords = new Set(
+  "the is are do does did you your how what where when which who much many can could would will i im my we our us need want looking price prices cost costs quote quotes hi hello hey thanks thank please of for to in on and or with have has get long take takes area areas serve offer services service pool pools deck decks wall walls steps kitchen kitchens lighting lights english spanish speak it this that there any from about build install installation estimate estimates make work yard backyard driveway walkway stone"
+    .split(" ")
+);
+
+let chatLang = pageLang;
+
+function detectLanguage(question) {
+  const words = normalizeQuestion(question).split(/[^a-z]+/).filter(Boolean);
+  let spanish = /[áéíóúñü¿¡]/i.test(question) ? 2 : 0;
+  let english = 0;
+  words.forEach((word) => {
+    if (spanishWords.has(word)) spanish += 1;
+    if (englishWords.has(word)) english += 1;
+  });
+  if (spanish > english) return "es";
+  if (english > spanish) return "en";
+  return chatLang;
 }
 
-function appendChatMessage(message, sender, includeReviewLink = false) {
+function findTopic(value, lang) {
+  const withoutGreeting = value.replace(greetingPhrases, " ");
+  const match = faqTopics.find(([, pattern]) => (pattern instanceof RegExp ? pattern : pattern[lang]).test(withoutGreeting));
+  if (match) return match[0];
+  if (thanksPattern.test(value)) return "thanks";
+  if (greetingPattern.test(value)) return "greeting";
+  return "fallback";
+}
+
+function appendChatMessage(message, sender, options = {}) {
   if (!chatLog) return;
+  const lang = options.lang || pageLang;
+  const strings = i18n[lang];
   const article = document.createElement("article");
   article.className = `chat-message ${sender === "user" ? "is-user" : "is-bot"}`;
+  if (lang !== pageLang) article.lang = lang;
   const paragraph = document.createElement("p");
   paragraph.textContent = message;
   article.append(paragraph);
 
   if (sender === "bot") {
-    if (includeReviewLink) {
+    if (options.reviewLink) {
       const reviewLink = document.createElement("a");
       reviewLink.className = "chat-review-link";
       reviewLink.href = "https://www.google.com/maps?cid=13667308921485443592";
       reviewLink.target = "_blank";
       reviewLink.rel = "noopener";
-      reviewLink.textContent = text.viewOnGoogle;
+      reviewLink.textContent = strings.viewOnGoogle;
       article.append(reviewLink);
     }
     const contactButton = document.createElement("button");
     contactButton.className = "chat-contact-button";
     contactButton.type = "button";
     contactButton.dataset.chatContact = "";
-    contactButton.textContent = text.contactTeam;
+    contactButton.textContent = strings.contactTeam;
     article.append(contactButton);
+
+    const otherSite = document.querySelector(".lang-switch");
+    if (options.offerSite && otherSite) {
+      const siteLink = document.createElement("a");
+      siteLink.className = "chat-review-link chat-site-link";
+      siteLink.href = otherSite.href;
+      siteLink.hreflang = lang;
+      siteLink.textContent = strings.siteInOtherLanguage;
+      article.append(siteLink);
+    }
   }
 
   chatLog.append(article);
   chatLog.scrollTop = chatLog.scrollHeight;
 }
 
-function submitChatQuestion(question) {
+let siteOffered = false;
+
+function submitChatQuestion(question, { keepKeyboard = true } = {}) {
   const cleanQuestion = question.trim();
   if (!cleanQuestion) return;
-  appendChatMessage(cleanQuestion, "user");
-  const asksAboutReviews = faqTopics.find(([topic]) => topic === "reviews")[1].test(normalizeQuestion(cleanQuestion));
-  appendChatMessage(getFaqAnswer(cleanQuestion), "bot", asksAboutReviews);
+  const lang = detectLanguage(cleanQuestion);
+  chatLang = lang;
+  const topic = findTopic(normalizeQuestion(cleanQuestion), lang);
+  const offerSite = lang !== pageLang && !siteOffered;
+  if (offerSite) siteOffered = true;
+
+  appendChatMessage(cleanQuestion, "user", { lang });
+  appendChatMessage(i18n[lang].faq[topic], "bot", { lang, reviewLink: topic === "reviews", offerSite });
   if (chatSuggestions) chatSuggestions.hidden = true;
   if (chatInput) chatInput.value = "";
-  if (chatInput) chatInput.focus();
+  // Tapping a suggestion on a phone should not pop the keyboard open.
+  if (chatInput && (keepKeyboard || !touchScreen.matches)) chatInput.focus();
 }
 
 if (chatToggle) chatToggle.addEventListener("click", openChat);
@@ -562,12 +659,15 @@ if (chatForm && chatInput) {
     event.preventDefault();
     submitChatQuestion(chatInput.value);
   });
+  // Keep the input focused when the send button is tapped, so the phone keyboard stays open.
+  const sendButton = chatForm.querySelector('button[type="submit"]');
+  if (sendButton) sendButton.addEventListener("mousedown", (event) => event.preventDefault());
 }
 
 if (chatLog) {
   chatLog.addEventListener("click", (event) => {
     const questionButton = event.target.closest("[data-chat-question]");
-    if (questionButton) submitChatQuestion(questionButton.dataset.chatQuestion);
+    if (questionButton) submitChatQuestion(questionButton.dataset.chatQuestion, { keepKeyboard: false });
     if (event.target.closest("[data-chat-contact]")) openContactModal();
   });
 }

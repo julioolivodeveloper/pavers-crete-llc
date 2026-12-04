@@ -14,7 +14,7 @@ import { ui } from "./i18n.mjs";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(projectRoot, "dist");
-const ASSET_VERSION = "34";
+const ASSET_VERSION = "36";
 const PREVIEW_COUNT = 9;
 const LANGS = ["en", "es"];
 
@@ -358,7 +358,7 @@ function overlays(ctx) {
       </div>
       <form class="chat-composer" data-chat-form>
         <label class="visually-hidden" for="chat-question">${esc(t.chat.inputLabel)}</label>
-        <input id="chat-question" name="question" type="text" placeholder="${esc(t.chat.placeholder)}" autocomplete="off" data-chat-input />
+        <input id="chat-question" name="question" type="text" placeholder="${esc(t.chat.placeholder)}" autocomplete="off" enterkeyhint="send" maxlength="300" data-chat-input />
         <button type="submit" aria-label="${esc(t.chat.send)}"><i data-lucide="arrow-up"></i></button>
       </form>
       <div class="chat-contact-row"><span>${esc(t.chat.talk)}</span><button type="button" data-chat-contact>${esc(t.chat.contactTeam)}</button></div>

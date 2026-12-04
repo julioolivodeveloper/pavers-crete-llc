@@ -5428,3 +5428,50 @@ html:not(.js) .pf-group-more {
     transform: translateX(-100%);
   }
 }
+
+/* Chat and form fields on phones.
+   iOS zooms into any field with text smaller than 16px, so fields use 16px on touch screens. */
+@media (pointer: coarse), (max-width: 820px) {
+  input,
+  select,
+  textarea,
+  .chat-composer input,
+  .estimate-control input,
+  .estimate-control select,
+  .estimate-control textarea {
+    font-size: 16px;
+  }
+}
+
+.chat-site-link {
+  border-color: rgba(24, 76, 52, 0.28);
+  color: var(--forest);
+}
+
+.chat-site-link:hover {
+  color: #ffffff;
+  background: var(--forest);
+}
+
+@media (max-width: 620px) {
+  body.chat-open {
+    overflow: hidden;
+  }
+
+  /* While the keyboard is open, the panel fills the visible area above it (set from script.js). */
+  .faq-chat.is-keyboard {
+    top: var(--chat-top, 8px);
+    bottom: auto;
+    height: var(--chat-height, 60dvh);
+    animation: none;
+  }
+
+  .faq-chat.is-keyboard .chat-header {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .faq-chat.is-keyboard .chat-contact-row {
+    display: none;
+  }
+}

@@ -553,16 +553,6 @@
     {
      "src": "assets/work/pool-decks/pool-decks-10.webp",
      "thumb": "assets/work/pool-decks/thumbs/pool-decks-10.webp",
-     "width": 1080,
-     "height": 1440,
-     "thumbWidth": 520,
-     "thumbHeight": 693,
-     "ref": "D27",
-     "caption": "Pool deck under a shade sail"
-    },
-    {
-     "src": "assets/work/pool-decks/pool-decks-11.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-11.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -571,8 +561,8 @@
      "caption": "Paver deck around a spa and pool"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-12.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-12.webp",
+     "src": "assets/work/pool-decks/pool-decks-11.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-11.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -581,8 +571,8 @@
      "caption": "Herringbone brick inlay beside the pool"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-13.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-13.webp",
+     "src": "assets/work/pool-decks/pool-decks-12.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-12.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -591,8 +581,8 @@
      "caption": "Pool deck with wide coping at sunset"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-14.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-14.webp",
+     "src": "assets/work/pool-decks/pool-decks-13.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-13.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -601,8 +591,8 @@
      "caption": "Raised pool with paver steps and deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-15.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-15.webp",
+     "src": "assets/work/pool-decks/pool-decks-14.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-14.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -611,8 +601,8 @@
      "caption": "Pool deck with a decorative border"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-16.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-16.webp",
+     "src": "assets/work/pool-decks/pool-decks-15.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-15.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -621,8 +611,8 @@
      "caption": "Pool deck with a curved edge"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-17.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-17.webp",
+     "src": "assets/work/pool-decks/pool-decks-16.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-16.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -631,8 +621,8 @@
      "caption": "Curved pool coping and paver deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-18.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-18.webp",
+     "src": "assets/work/pool-decks/pool-decks-17.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-17.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -641,8 +631,8 @@
      "caption": "Pool and spa with a paver surround"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-19.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-19.webp",
+     "src": "assets/work/pool-decks/pool-decks-18.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-18.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -651,8 +641,8 @@
      "caption": "Kidney pool with a warm-toned paver deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-20.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-20.webp",
+     "src": "assets/work/pool-decks/pool-decks-19.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-19.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -661,8 +651,8 @@
      "caption": "Pool coping and border detail"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-21.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-21.webp",
+     "src": "assets/work/pool-decks/pool-decks-20.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-20.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -671,8 +661,8 @@
      "caption": "Waterfront pool and deck at sunrise"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-22.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-22.webp",
+     "src": "assets/work/pool-decks/pool-decks-21.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-21.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -681,8 +671,8 @@
      "caption": "Pool deck under a coastal home"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-23.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-23.webp",
+     "src": "assets/work/pool-decks/pool-decks-22.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-22.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -691,8 +681,8 @@
      "caption": "Paver steps down to the pool deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-24.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-24.webp",
+     "src": "assets/work/pool-decks/pool-decks-23.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-23.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -701,8 +691,8 @@
      "caption": "Pool deck steps and raised pool wall"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-25.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-25.webp",
+     "src": "assets/work/pool-decks/pool-decks-24.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-24.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -711,8 +701,8 @@
      "caption": "Large-format paver pool deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-26.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-26.webp",
+     "src": "assets/work/pool-decks/pool-decks-25.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-25.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -721,8 +711,8 @@
      "caption": "Pool deck with dark accent bands"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-27.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-27.webp",
+     "src": "assets/work/pool-decks/pool-decks-26.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-26.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -731,8 +721,8 @@
      "caption": "Paver deck with an inlaid border"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-28.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-28.webp",
+     "src": "assets/work/pool-decks/pool-decks-27.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-27.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -741,8 +731,8 @@
      "caption": "Covered patio flowing to the pool deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-29.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-29.webp",
+     "src": "assets/work/pool-decks/pool-decks-28.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-28.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -751,8 +741,8 @@
      "caption": "Bright pool deck with a black border"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-30.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-30.webp",
+     "src": "assets/work/pool-decks/pool-decks-29.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-29.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -761,8 +751,8 @@
      "caption": "Light pool deck with accent inserts"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-31.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-31.webp",
+     "src": "assets/work/pool-decks/pool-decks-30.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-30.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -771,8 +761,8 @@
      "caption": "Pool deck with palms and a lake view"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-32.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-32.webp",
+     "src": "assets/work/pool-decks/pool-decks-31.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-31.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -781,8 +771,8 @@
      "caption": "Checker-pattern pool deck by the water"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-33.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-33.webp",
+     "src": "assets/work/pool-decks/pool-decks-32.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-32.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -791,8 +781,8 @@
      "caption": "Lit pool deck steps at dusk"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-34.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-34.webp",
+     "src": "assets/work/pool-decks/pool-decks-33.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-33.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -801,8 +791,8 @@
      "caption": "Pool deck curving to the porch stairs"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-35.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-35.webp",
+     "src": "assets/work/pool-decks/pool-decks-34.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-34.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -811,8 +801,8 @@
      "caption": "Curved pool deck by the marsh"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-36.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-36.webp",
+     "src": "assets/work/pool-decks/pool-decks-35.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-35.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -821,8 +811,8 @@
      "caption": "Pool deck with dark accent pavers"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-37.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-37.webp",
+     "src": "assets/work/pool-decks/pool-decks-36.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-36.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -831,8 +821,8 @@
      "caption": "Pool deck with stone coping"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-38.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-38.webp",
+     "src": "assets/work/pool-decks/pool-decks-37.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-37.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -841,8 +831,8 @@
      "caption": "Screened pool with a travertine deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-39.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-39.webp",
+     "src": "assets/work/pool-decks/pool-decks-38.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-38.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -851,8 +841,8 @@
      "caption": "Screened lanai pool deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-40.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-40.webp",
+     "src": "assets/work/pool-decks/pool-decks-39.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-39.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -861,8 +851,8 @@
      "caption": "Covered lanai with a stone pool deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-41.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-41.webp",
+     "src": "assets/work/pool-decks/pool-decks-40.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-40.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -871,8 +861,8 @@
      "caption": "Pool deck with a herringbone border"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-42.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-42.webp",
+     "src": "assets/work/pool-decks/pool-decks-41.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-41.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -881,8 +871,8 @@
      "caption": "Wide paver steps at the pool deck"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-43.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-43.webp",
+     "src": "assets/work/pool-decks/pool-decks-42.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-42.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,
@@ -1057,8 +1047,8 @@
      "caption": "Stone walkway along the pool"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-40.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-40.webp",
+     "src": "assets/work/pool-decks/pool-decks-39.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-39.webp",
      "width": 1080,
      "height": 1440,
      "thumbWidth": 520,
@@ -1067,8 +1057,8 @@
      "caption": "Travertine covered patio with sliding doors"
     },
     {
-     "src": "assets/work/pool-decks/pool-decks-38.webp",
-     "thumb": "assets/work/pool-decks/thumbs/pool-decks-38.webp",
+     "src": "assets/work/pool-decks/pool-decks-37.webp",
+     "thumb": "assets/work/pool-decks/thumbs/pool-decks-37.webp",
      "width": 810,
      "height": 1440,
      "thumbWidth": 520,

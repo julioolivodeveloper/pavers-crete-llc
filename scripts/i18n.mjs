@@ -272,7 +272,7 @@ const en = {
     services: {
       kicker: "Services",
       title: "Paver patios, pool decks, and more.",
-      copy: "Choose a service to see what the work can include. The right layout, finish, and scope depend on the property and how you plan to use the space.",
+      copy: "Choose a service to see what the work can include. Each project is planned around your property.",
       estimateLink: "Plan your project range",
       learn: (title) => `Explore ${title}`,
     },
@@ -609,7 +609,7 @@ const es = {
     services: {
       kicker: "Servicios",
       title: "Patios de adoquín, áreas de piscina y más.",
-      copy: "Elija un servicio para ver qué puede incluir el trabajo. El trazo, el acabado y el alcance adecuados dependen de la propiedad y de cómo piensa usar el espacio.",
+      copy: "Elija un servicio para ver qué puede incluir el trabajo. Cada proyecto se planea según su propiedad.",
       estimateLink: "Calcule un rango para su proyecto",
       learn: (title) => `Ver ${title}`,
     },

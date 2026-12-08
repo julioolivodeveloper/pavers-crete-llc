@@ -54,7 +54,7 @@ export const servicesEs = {
   "paver-patios": {
     title: "Patios y caminos de adoquín",
     galleryTitle: "Patios y caminos que hemos construido.",
-    cardCopy: "Patios nuevos, ampliaciones, entradas y caminos de jardín, con diseños, bordes y orillas pensados para la forma en que usa su jardín.",
+    cardCopy: "Patios nuevos, ampliaciones, entradas, caminos de jardín. Diseños, bordes y orillas pensados para la forma en que usa su jardín.",
     description: "Instalación de patios y caminos de adoquín: patios nuevos, ampliaciones, entradas, pasillos laterales y caminos de jardín, con diseños, bordes y orillas planeados para cada terreno.",
     metaDescription: "Patios, caminos y entradas de adoquín en Myrtle Beach y el condado de Horry, SC, con bordes, diseños y base compactada. Vea proyectos o llame al (843) 780-0840.",
     heroAlt: "Patio de adoquín con fogatero de gas, pérgola y cocina exterior",
@@ -88,7 +88,7 @@ export const servicesEs = {
   "pool-decks": {
     title: "Áreas de piscina",
     galleryTitle: "Áreas de piscina que hemos construido.",
-    cardCopy: "Pisos alrededor de piscinas nuevas y existentes, planeados según el remate, los escalones, los accesos y cómo corre el agua.",
+    cardCopy: "Pisos alrededor de piscinas nuevas o existentes, planeados según el remate, los escalones, los accesos y el drenaje.",
     description: "Pisos de adoquín para áreas de piscina, planeados según el remate del borde, los accesos, el jardín y el drenaje de la superficie.",
     metaDescription: "Áreas de piscina de adoquín, travertino y porcelanato en Myrtle Beach y el condado de Horry, SC, con remates, escalones y drenaje. Llame al (843) 780-0840.",
     heroAlt: "Área de piscina con jacuzzi al atardecer y palmeras",
@@ -121,7 +121,7 @@ export const servicesEs = {
   "natural-stone": {
     title: "Piedra natural",
     galleryTitle: "Piedra natural que hemos instalado.",
-    cardCopy: "Travertino y otras piedras naturales para áreas de piscina, patios, caminos y terrazas techadas.",
+    cardCopy: "Travertino u otras piedras naturales para áreas de piscina, patios, caminos y terrazas techadas.",
     description: "Instalación de piedra natural para áreas de piscina, patios, caminos y terrazas techadas, incluyendo travertino y piedra clara con bordes en contraste.",
     metaDescription: "Travertino y piedra natural para piscinas, patios y caminos en Myrtle Beach y el condado de Horry, SC. Vea proyectos terminados o llame al (843) 780-0840.",
     heroAlt: "Área de piscina en piedra natural en una casa frente al mar",
@@ -187,7 +187,7 @@ export const servicesEs = {
   "retaining-walls": {
     title: "Muros de contención y escalones",
     galleryTitle: "Muros y escalones que hemos construido.",
-    cardCopy: "Muros de contención, muros de asiento, columnas y escaleras hechos de acuerdo con el terreno y el adoquín que los rodea.",
+    cardCopy: "Muros de contención, muros de asiento, columnas y escaleras hechos de acuerdo con la pendiente de su terreno.",
     description: "Muros de contención, muros de asiento, columnas, escaleras y descansos coordinados con el nivel del terreno y el adoquín cercano.",
     metaDescription: "Muros de contención, muros para sentarse, columnas y escalones en Myrtle Beach y el condado de Horry, SC, también junto a lagos. Llame al (843) 780-0840.",
     heroAlt: "Muro de contención escalonado con escaleras debajo de una casa frente al agua",
@@ -287,7 +287,7 @@ export const servicesEs = {
   "concrete-installation": {
     title: "Instalación de concreto",
     galleryTitle: "Trabajos recientes en concreto.",
-    cardCopy: "Patios y losas de concreto, contornos de piscina, rampas para lanchas y otras superficies, con acabado, orillas y juntas definidos desde el principio.",
+    cardCopy: "Patios y losas de concreto, contornos de piscina, rampas para lanchas y otras superficies, con cada detalle del acabado definido desde el principio.",
     description: "Patios y losas de concreto, contornos de piscina, rampas para lanchas y superficies planas, con el uso, las orillas, las juntas y el acabado definidos desde el principio.",
     metaDescription: "Patios, losas, áreas de piscina y rampas para botes de concreto en Myrtle Beach y el condado de Horry, SC, con acabado de escoba o estampado. Llame al (843) 780-0840.",
     heroAlt: "Rampa de concreto para lanchas con camino de adoquín y muros laterales",

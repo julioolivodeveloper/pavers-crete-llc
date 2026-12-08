@@ -8,7 +8,6 @@ The source is the client's logo on a black background (1448 x 1086). It writes:
     dist/assets/logo-plate.webp    full logo on black, for the light header
     dist/assets/logo-full.webp     full logo with a transparent background, for the dark footer
     dist/assets/logo.jpg           full logo on black, for structured data
-    dist/assets/logo-mark.webp     the diamond alone, for the small badge on the home page
     dist/favicon.ico, dist/apple-touch-icon.png, dist/assets/icons/icon-*.png
                                    the diamond from the logo, without the name band
 """
@@ -100,7 +99,6 @@ def main() -> None:
     padded.resize((1200, round(padded.height * 1200 / padded.width)), Image.LANCZOS).save(assets / "logo.jpg", "JPEG", quality=88, optimize=True, progressive=True)
 
     mark = diamond_mark(source)
-    mark.resize((128, 128), Image.LANCZOS).save(assets / "logo-mark.webp", "WEBP", quality=90, method=6)
     for size in (96, 192, 512):
         mark.resize((size, size), Image.LANCZOS).save(assets / "icons" / f"icon-{size}.png", optimize=True)
     mark.resize((180, 180), Image.LANCZOS).save(DIST / "apple-touch-icon.png", optimize=True)

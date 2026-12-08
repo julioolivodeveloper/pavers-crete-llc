@@ -1275,11 +1275,8 @@ function renderHome(lang) {
               <img src="${img("L37")}" width="${photo("L37").width}" height="${photo("L37").height}" alt="${esc(h.about.detailAlt)}" loading="lazy" decoding="async" />
             </figure>
             <div class="about-stamp reveal">
-              <img src="${root}assets/logo-mark.webp" width="128" height="128" alt="" aria-hidden="true" />
-              <span>
-                <strong>${esc(business.name)}</strong>
-                <small>${esc(h.about.stamp)}</small>
-              </span>
+              <img src="${root}assets/logo-full.webp" width="640" height="332" alt="${esc(business.name)}" loading="lazy" decoding="async" />
+              <small>${esc(h.about.stamp)}</small>
             </div>
           </div>
 

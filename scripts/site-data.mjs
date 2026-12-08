@@ -6,11 +6,21 @@ export const SITE_URL = "https://www.paverscretellc.com";
 
 export const business = {
   name: "Pavers' Crete LLC",
-  tagline: "Paving Stones and Concrete Installation",
-  phoneDisplay: "(843) 251-8864",
-  phoneE164: "+18432518864",
+  // The line under the name in the client's logo.
+  tagline: "Custom Hardscapes, Pool Decks & Outdoor Living",
+  // Calls and texts.
+  phoneDisplay: "(843) 780-0840",
+  phoneE164: "+18437800840",
+  // Texts only. WhatsApp is on this number too.
+  textPhoneDisplay: "(843) 251-8864",
+  textPhoneE164: "+18432518864",
   whatsapp: "https://wa.me/18432518864",
+  email: "paverscrete@gmail.com",
   googleProfile: "https://www.google.com/maps?cid=13667308921485443592",
+  instagram: "https://www.instagram.com/paverscrete.llc/",
+  facebook: "https://www.facebook.com/PaversJS",
+  // Builder of most of the pools in the photos; credited on the portfolio and the pool-related pages.
+  poolBuilder: "Grand Strand Custom Pools",
 };
 
 // One entry per gallery category, in the order they appear on the portfolio page.
@@ -75,7 +85,8 @@ export const homePhotos = {
     { ref: "F28", alt: "Fire pit patio at sunset" },
     { ref: "L11", alt: "Lit seat walls and steps at dusk" },
   ],
-  shareImage: "D55",
+  // Not a pool: the pool builder has a similar photo on its own site.
+  shareImage: "P03",
 };
 
 export const services = [
@@ -87,7 +98,7 @@ export const services = [
     category: "paver-patios",
     cardCopy: "New patios, patio extensions, entry walks, and garden paths, with patterns, borders, and edges planned for how you use the yard.",
     description: "Paver patio and walkway installation: new patios, extensions, entry walks, side-yard paths, and garden routes, with patterns, borders, and edges planned for the site.",
-    metaDescription: "Paver patios, walkways, and entries in Myrtle Beach and Horry County, SC, with borders, patterns, and a compacted base. See projects or call (843) 251-8864.",
+    metaDescription: "Paver patios, walkways, and entries in Myrtle Beach and Horry County, SC, with borders, patterns, and a compacted base. See projects or call (843) 780-0840.",
     heroImage: "P03",
     heroAlt: "Paver patio with a gas fire pit, pergola, and outdoor kitchen",
     lead: "Planning a new patio, extending an existing one, or adding a path to the front door or through the side yard? We can talk through the layout, pattern, borders, and how the paving connects to your home and yard.",
@@ -125,9 +136,11 @@ export const services = [
     title: "Pool Decks",
     galleryTitle: "Pool decks we have built.",
     category: "pool-decks",
+    // Most pools in these photos were built by business.poolBuilder; the page credits them.
+    poolCredit: true,
     cardCopy: "Decks around new and existing pools, planned around the coping, steps, access points, and how water moves across the area.",
     description: "Paver pool decks and pool surrounds, planned around the coping, access points, surrounding yard, and surface drainage.",
-    metaDescription: "Paver, travertine, and porcelain pool decks in Myrtle Beach and Horry County, SC, with coping, steps, and drainage planned around your pool. Call (843) 251-8864.",
+    metaDescription: "Paver, travertine, and porcelain pool decks in Myrtle Beach and Horry County, SC, with coping, steps, and drainage planned around your pool. Call (843) 780-0840.",
     heroImage: "D55",
     heroAlt: "Pool deck and spa at sunset with palm trees",
     lead: "A pool deck connects the pool area to the house and yard. We install pool decks in pavers, natural stone, and porcelain and can talk through the coping, walking space, access, and transitions around your pool.",
@@ -164,9 +177,11 @@ export const services = [
     title: "Natural Stone",
     galleryTitle: "Natural stone we have installed.",
     category: "natural-stone",
+    // Most pools in these photos were built by business.poolBuilder; the page credits them.
+    poolCredit: true,
     cardCopy: "Travertine and other natural stone for pool decks, patios, walkways, and covered lanais.",
     description: "Natural stone installation for pool decks, patios, walkways, and lanais, including travertine and light stone with contrasting borders.",
-    metaDescription: "Travertine and natural stone pool decks, patios, and walkways in Myrtle Beach and Horry County, SC. See finished stone projects or call (843) 251-8864.",
+    metaDescription: "Travertine and natural stone pool decks, patios, and walkways in Myrtle Beach and Horry County, SC. See finished stone projects or call (843) 780-0840.",
     heroImage: "N41",
     heroAlt: "Natural stone pool deck at a coastal home",
     lead: "Natural stone brings its own color and texture to a pool deck, patio, or entry. We install travertine and other natural stone and can talk through the layout, pattern, borders, and how the stone meets the pool, house, and yard.",
@@ -203,9 +218,11 @@ export const services = [
     title: "Porcelain Pavers",
     galleryTitle: "Porcelain we have installed.",
     category: "porcelain-pavers",
+    // Most pools in these photos were built by business.poolBuilder; the page credits them.
+    poolCredit: true,
     cardCopy: "Large-format porcelain pavers for pool decks, screened lanais, and patios with a clean, consistent finish.",
     description: "Porcelain paver installation for pool decks, screened lanais, and patios, with large-format layouts, borders, and coping planned for the site.",
-    metaDescription: "Porcelain paver pool decks, lanais, and patios in Myrtle Beach and Horry County, SC, with joint lines and coping planned up front. Call (843) 251-8864.",
+    metaDescription: "Porcelain paver pool decks, lanais, and patios in Myrtle Beach and Horry County, SC, with joint lines and coping planned up front. Call (843) 780-0840.",
     heroImage: "C49",
     heroAlt: "Porcelain pool deck with a pool house and fireplace",
     lead: "Porcelain pavers give a pool deck, lanai, or patio a clean, consistent finish. We can talk through the layout, joint lines, coping, and how the porcelain meets the pool, house, and yard.",
@@ -244,7 +261,7 @@ export const services = [
     category: "retaining-walls",
     cardCopy: "Retaining walls, seat walls, columns, and stairs built to work with the grade and the paving around them.",
     description: "Retaining walls, seat walls, columns, stairs, and landings coordinated with the site grade and nearby paving.",
-    metaDescription: "Retaining walls, seat walls, columns, and steps in Myrtle Beach and Horry County, SC, including walls along lakes and ponds. Call (843) 251-8864.",
+    metaDescription: "Retaining walls, seat walls, columns, and steps in Myrtle Beach and Horry County, SC, including walls along lakes and ponds. Call (843) 780-0840.",
     heroImage: "R40",
     heroAlt: "Terraced retaining wall with stairs below a waterfront home",
     lead: "We build retaining walls, seat walls, columns, and stairs. Tell us what needs to change in the yard and we can discuss how the wall and steps connect to nearby paving.",
@@ -284,7 +301,7 @@ export const services = [
     category: "fire-pits-outdoor-kitchens",
     cardCopy: "Fire pits, fire tables, outdoor fireplaces, and grill islands built into the patio around them.",
     description: "Fire pits, fire tables, outdoor fireplaces, grill islands, and outdoor kitchens planned with the patio, seating, and walkways around them.",
-    metaDescription: "Fire pits, fire tables, outdoor fireplaces, grill islands, and outdoor kitchens in Myrtle Beach and Horry County, SC. See projects or call (843) 251-8864.",
+    metaDescription: "Fire pits, fire tables, outdoor fireplaces, grill islands, and outdoor kitchens in Myrtle Beach and Horry County, SC. See projects or call (843) 780-0840.",
     heroImage: "F28",
     heroAlt: "Fire pit patio with seat walls at sunset",
     lead: "A fire feature or outdoor kitchen gives the patio a focal point. We build fire pits, fire tables, outdoor fireplaces, and grill islands and can talk through placement, size, finish, and how they fit the paving and seating around them.",
@@ -323,7 +340,7 @@ export const services = [
     category: "outdoor-lighting",
     cardCopy: "Lights built into seat walls, steps, columns, and paths so the space works after dark.",
     description: "Hardscape and landscape lighting built into seat walls, steps, columns, paths, and pool decks, planned together with the surfaces around them.",
-    metaDescription: "Hardscape lighting for seat walls, steps, columns, paths, and pool decks in Myrtle Beach and Horry County, SC. See lit projects or call (843) 251-8864.",
+    metaDescription: "Hardscape lighting for seat walls, steps, columns, paths, and pool decks in Myrtle Beach and Horry County, SC. See lit projects or call (843) 780-0840.",
     heroImage: "L11",
     heroAlt: "Lit seat walls and steps at dusk",
     lead: "Lighting lets you use the patio, steps, and paths after dark. We install lights in seat walls, steps, columns, and walkways and can talk through placement and the effect you want.",
@@ -363,7 +380,7 @@ export const services = [
     gallery: ["R04", "R06", "R05", "F42", "F37", "F38"],
     cardCopy: "Concrete patios, slabs, pool surrounds, boat ramps, and other flatwork, with the finish, edges, and joints discussed up front.",
     description: "Concrete patios, slabs, pool surrounds, boat ramps, and flatwork, with the surface use, edges, joints, and finish discussed up front.",
-    metaDescription: "Concrete patios, slabs, pool decks, and boat ramps in Myrtle Beach and Horry County, SC, with broom or stamped finishes. Call (843) 251-8864.",
+    metaDescription: "Concrete patios, slabs, pool decks, and boat ramps in Myrtle Beach and Horry County, SC, with broom or stamped finishes. Call (843) 780-0840.",
     heroImage: "R04",
     heroAlt: "Concrete boat ramp with a paver walkway and wing walls",
     lead: "Need a concrete patio, slab, pool surround, boat ramp, or another flat surface? We can discuss how the area will be used and which finish and edges fit the job.",

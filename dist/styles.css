@@ -91,15 +91,14 @@ a {
   min-width: 0;
 }
 
+/* The client's logo on its own black background. */
 .brand-mark {
-  width: 52px;
-  height: 52px;
+  width: auto;
+  height: 58px;
   flex: 0 0 auto;
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  border-radius: 6px;
-  background: #ffffff;
-  object-fit: contain;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  border-radius: 8px;
+  background: #000000;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
 }
 
 .brand strong {
@@ -1806,8 +1805,12 @@ a {
 
 @media (max-width: 620px) {
   .brand-mark {
-    width: 46px;
-    height: 46px;
+    height: 52px;
+  }
+
+  /* The logo already shows the name. */
+  .site-header .brand > span {
+    display: none;
   }
 
   .brand strong {
@@ -5397,7 +5400,7 @@ html:not(.js) .pf-group-more {
   order: 3;
 }
 
-@media (max-width: 1180px) and (min-width: 821px) {
+@media (max-width: 1280px) and (min-width: 821px) {
   .site-header .brand small {
     display: none;
   }
@@ -6300,7 +6303,10 @@ html:not(.js) .pf-group-more {
 }
 
 .not-found-brand img {
-  border-radius: 6px;
+  width: auto;
+  height: 58px;
+  border-radius: 8px;
+  background: #000000;
 }
 
 .not-found .not-found-code {
@@ -6357,4 +6363,183 @@ html:not(.js) .pf-group-more {
 .not-found-links a:hover {
   color: #ffffff;
   background: var(--navy);
+}
+
+/* ----- Logo in the footer, social links, contact options, pool credit (8-dec-2026) ----- */
+
+.footer-logo {
+  display: block;
+  width: min(260px, 100%);
+}
+
+.footer-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.footer-follow {
+  margin: 4px 0 -8px;
+  color: var(--gold);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.social-links {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+
+.social-links a {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 50%;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+  transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+
+.social-links a:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+  background: rgba(197, 147, 82, 0.18);
+}
+
+.social-links svg {
+  width: 20px;
+  height: 20px;
+}
+
+.social-links.is-light a {
+  border-color: rgba(22, 35, 52, 0.2);
+  color: var(--navy);
+  background: #ffffff;
+}
+
+.social-links.is-light a:hover {
+  border-color: var(--navy);
+  color: #ffffff;
+  background: var(--navy);
+}
+
+.footer-col li a {
+  overflow-wrap: anywhere;
+}
+
+.no-wrap {
+  white-space: nowrap;
+}
+
+.modal-actions {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.modal-actions a {
+  min-height: 104px;
+  gap: 6px;
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.modal-actions a span {
+  line-height: 1.1;
+}
+
+.modal-actions a small {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.modal-actions a.modal-email {
+  grid-column: 1 / -1;
+  min-height: 60px;
+  flex-direction: row;
+  gap: 10px;
+  color: var(--navy);
+  background: var(--cream);
+  border: 1px solid rgba(22, 35, 52, 0.16);
+}
+
+.modal-actions a.modal-email small {
+  color: var(--stone-dark);
+  font-size: 0.86rem;
+}
+
+.modal-follow {
+  margin-top: 20px;
+  padding-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid rgba(22, 35, 52, 0.12);
+}
+
+.modal-follow > span {
+  color: var(--stone-dark);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.pool-credit {
+  margin: 14px 0 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 680px;
+  color: var(--stone-dark);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.pool-credit svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  margin-top: 3px;
+  color: var(--gold);
+}
+
+.pf-credit {
+  max-width: none;
+  margin: 26px auto 0;
+}
+
+@media (max-width: 620px) {
+  .modal-actions {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .modal-actions a,
+  .modal-actions a.modal-email {
+    min-height: 58px;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 0 16px;
+    text-align: left;
+  }
+
+  .modal-actions a small {
+    margin-left: auto;
+  }
+
+  .modal-follow {
+    margin-top: 16px;
+    padding-top: 14px;
+  }
 }

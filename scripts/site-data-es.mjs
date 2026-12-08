@@ -1,7 +1,8 @@
 // Spanish versions of the content in site-data.mjs. The build fails if any text is missing here.
 
 export const businessEs = {
-  tagline: "Instalación de adoquines y concreto",
+  // The line from the client's logo stays in English on the Spanish pages too.
+  tagline: "Custom Hardscapes, Pool Decks & Outdoor Living",
 };
 
 export const galleryCategoriesEs = {
@@ -55,7 +56,7 @@ export const servicesEs = {
     galleryTitle: "Patios y caminos que hemos construido.",
     cardCopy: "Patios nuevos, ampliaciones, entradas y caminos de jardín, con diseños, bordes y orillas pensados para la forma en que usa su jardín.",
     description: "Instalación de patios y caminos de adoquín: patios nuevos, ampliaciones, entradas, pasillos laterales y caminos de jardín, con diseños, bordes y orillas planeados para cada terreno.",
-    metaDescription: "Patios, caminos y entradas de adoquín en Myrtle Beach y el condado de Horry, SC, con bordes, diseños y base compactada. Vea proyectos o llame al (843) 251-8864.",
+    metaDescription: "Patios, caminos y entradas de adoquín en Myrtle Beach y el condado de Horry, SC, con bordes, diseños y base compactada. Vea proyectos o llame al (843) 780-0840.",
     heroAlt: "Patio de adoquín con fogatero de gas, pérgola y cocina exterior",
     lead: "¿Está planeando un patio nuevo, ampliar el que tiene o hacer un camino hacia la puerta principal o por un costado de la casa? Podemos platicar sobre el trazo, el diseño, los bordes y cómo se conectará el adoquín con su casa y su jardín.",
     overviewTitle: "Empiece por cómo quiere usar el espacio.",
@@ -89,7 +90,7 @@ export const servicesEs = {
     galleryTitle: "Áreas de piscina que hemos construido.",
     cardCopy: "Pisos alrededor de piscinas nuevas y existentes, planeados según el remate, los escalones, los accesos y cómo corre el agua.",
     description: "Pisos de adoquín para áreas de piscina, planeados según el remate del borde, los accesos, el jardín y el drenaje de la superficie.",
-    metaDescription: "Áreas de piscina de adoquín, travertino y porcelanato en Myrtle Beach y el condado de Horry, SC, con remates, escalones y drenaje. Llame al (843) 251-8864.",
+    metaDescription: "Áreas de piscina de adoquín, travertino y porcelanato en Myrtle Beach y el condado de Horry, SC, con remates, escalones y drenaje. Llame al (843) 780-0840.",
     heroAlt: "Área de piscina con jacuzzi al atardecer y palmeras",
     lead: "El área de la piscina conecta el agua con la casa y el jardín. Instalamos pisos de adoquín, piedra natural y porcelanato alrededor de piscinas, y podemos platicar sobre el remate del borde, el espacio para caminar, los accesos y las transiciones.",
     overviewTitle: "Planee el piso a partir del borde de la piscina.",
@@ -122,7 +123,7 @@ export const servicesEs = {
     galleryTitle: "Piedra natural que hemos instalado.",
     cardCopy: "Travertino y otras piedras naturales para áreas de piscina, patios, caminos y terrazas techadas.",
     description: "Instalación de piedra natural para áreas de piscina, patios, caminos y terrazas techadas, incluyendo travertino y piedra clara con bordes en contraste.",
-    metaDescription: "Travertino y piedra natural para piscinas, patios y caminos en Myrtle Beach y el condado de Horry, SC. Vea proyectos terminados o llame al (843) 251-8864.",
+    metaDescription: "Travertino y piedra natural para piscinas, patios y caminos en Myrtle Beach y el condado de Horry, SC. Vea proyectos terminados o llame al (843) 780-0840.",
     heroAlt: "Área de piscina en piedra natural en una casa frente al mar",
     lead: "La piedra natural aporta su propio color y textura a un área de piscina, un patio o una entrada. Instalamos travertino y otras piedras naturales, y podemos platicar sobre el trazo, el diseño, los bordes y cómo se une la piedra con la piscina, la casa y el jardín.",
     overviewTitle: "Elija la piedra según el espacio y su uso.",
@@ -155,7 +156,7 @@ export const servicesEs = {
     galleryTitle: "Porcelanato que hemos instalado.",
     cardCopy: "Piezas grandes de porcelanato para áreas de piscina, terrazas con mosquitero y patios, con un acabado limpio y uniforme.",
     description: "Instalación de porcelanato para exteriores en áreas de piscina, terrazas con mosquitero y patios, con trazos de formato grande, bordes y remates planeados para cada sitio.",
-    metaDescription: "Porcelanato para áreas de piscina, terrazas y patios en Myrtle Beach y el condado de Horry, SC, con juntas y remates planeados. Llame al (843) 251-8864.",
+    metaDescription: "Porcelanato para áreas de piscina, terrazas y patios en Myrtle Beach y el condado de Horry, SC, con juntas y remates planeados. Llame al (843) 780-0840.",
     heroAlt: "Área de piscina en porcelanato con casa de piscina y chimenea",
     lead: "El porcelanato le da a un área de piscina, una terraza o un patio un acabado limpio y uniforme. Podemos platicar sobre el trazo, las líneas de las juntas, el remate y cómo se une el porcelanato con la piscina, la casa y el jardín.",
     overviewTitle: "Planee el trazo pensando en el formato grande.",
@@ -188,7 +189,7 @@ export const servicesEs = {
     galleryTitle: "Muros y escalones que hemos construido.",
     cardCopy: "Muros de contención, muros de asiento, columnas y escaleras hechos de acuerdo con el terreno y el adoquín que los rodea.",
     description: "Muros de contención, muros de asiento, columnas, escaleras y descansos coordinados con el nivel del terreno y el adoquín cercano.",
-    metaDescription: "Muros de contención, muros para sentarse, columnas y escalones en Myrtle Beach y el condado de Horry, SC, también junto a lagos. Llame al (843) 251-8864.",
+    metaDescription: "Muros de contención, muros para sentarse, columnas y escalones en Myrtle Beach y el condado de Horry, SC, también junto a lagos. Llame al (843) 780-0840.",
     heroAlt: "Muro de contención escalonado con escaleras debajo de una casa frente al agua",
     lead: "Construimos muros de contención, muros de asiento, columnas y escaleras. Cuéntenos qué necesita cambiar en su jardín y podemos platicar sobre cómo se conectarán el muro y los escalones con el adoquín cercano.",
     overviewTitle: "Empiece por el desnivel y la ubicación del muro.",
@@ -222,7 +223,7 @@ export const servicesEs = {
     galleryTitle: "Fogateros y cocinas que hemos construido.",
     cardCopy: "Fogateros, mesas de fuego, chimeneas exteriores e islas de parrilla integrados al patio que los rodea.",
     description: "Fogateros, mesas de fuego, chimeneas exteriores, islas de parrilla y cocinas exteriores planeados junto con el patio, los asientos y los caminos a su alrededor.",
-    metaDescription: "Fogateros, mesas de fuego, chimeneas exteriores, islas para asador y cocinas exteriores en Myrtle Beach y el condado de Horry, SC. Llame al (843) 251-8864.",
+    metaDescription: "Fogateros, mesas de fuego, chimeneas exteriores, islas para asador y cocinas exteriores en Myrtle Beach y el condado de Horry, SC. Llame al (843) 780-0840.",
     heroAlt: "Patio con fogatero y muros de asiento al atardecer",
     lead: "Un fogatero o una cocina exterior se vuelve el centro del patio. Construimos fogateros, mesas de fuego, chimeneas exteriores e islas de parrilla, y podemos platicar sobre la ubicación, el tamaño, el acabado y cómo se integran con el adoquín y los asientos.",
     overviewTitle: "Planee el fogatero o la cocina junto con el patio.",
@@ -255,7 +256,7 @@ export const servicesEs = {
     galleryTitle: "Iluminación que hemos instalado.",
     cardCopy: "Luces integradas en muros de asiento, escalones, columnas y caminos para disfrutar el espacio de noche.",
     description: "Iluminación integrada en muros de asiento, escalones, columnas, caminos y áreas de piscina, planeada junto con las superficies a su alrededor.",
-    metaDescription: "Iluminación en muros, escalones, columnas, caminos y áreas de piscina en Myrtle Beach y el condado de Horry, SC. Vea proyectos o llame al (843) 251-8864.",
+    metaDescription: "Iluminación en muros, escalones, columnas, caminos y áreas de piscina en Myrtle Beach y el condado de Horry, SC. Vea proyectos o llame al (843) 780-0840.",
     heroAlt: "Muros de asiento y escalones iluminados al anochecer",
     lead: "La iluminación le permite usar el patio, los escalones y los caminos de noche. Instalamos luces en muros de asiento, escalones, columnas y caminos, y podemos platicar sobre la ubicación y el efecto que busca.",
     overviewTitle: "Planee la luz mientras planea el patio.",
@@ -288,7 +289,7 @@ export const servicesEs = {
     galleryTitle: "Trabajos recientes en concreto.",
     cardCopy: "Patios y losas de concreto, contornos de piscina, rampas para lanchas y otras superficies, con acabado, orillas y juntas definidos desde el principio.",
     description: "Patios y losas de concreto, contornos de piscina, rampas para lanchas y superficies planas, con el uso, las orillas, las juntas y el acabado definidos desde el principio.",
-    metaDescription: "Patios, losas, áreas de piscina y rampas para botes de concreto en Myrtle Beach y el condado de Horry, SC, con acabado de escoba o estampado. Llame al (843) 251-8864.",
+    metaDescription: "Patios, losas, áreas de piscina y rampas para botes de concreto en Myrtle Beach y el condado de Horry, SC, con acabado de escoba o estampado. Llame al (843) 780-0840.",
     heroAlt: "Rampa de concreto para lanchas con camino de adoquín y muros laterales",
     lead: "¿Necesita un patio de concreto, una losa, un contorno de piscina, una rampa para lanchas u otra superficie plana? Podemos platicar sobre cómo se usará el área y qué acabado y orillas le convienen.",
     overviewTitle: "Defina para qué servirá la superficie.",

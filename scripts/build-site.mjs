@@ -136,6 +136,21 @@ function inlineIcons(html) {
 const cleanIndexLinks = (html) =>
   html.replace(/href="((?:\.\.\/)*(?:[a-z0-9-]+\/)*)index\.html(#[^"]*)?"/g, (_, folder, hash = "") => `href="${folder || "./"}${hash}"`);
 
+// Instagram and Facebook as drawn by Lucide; Lucide has no Google icon, so the G is drawn in the same style.
+const SOCIAL_ICONS = {
+  instagram: '<rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>',
+  facebook: '<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
+  google: '<path d="M17.66 6.34A8 8 0 1 0 20 12h-8"/>',
+};
+
+function socialLinks(className) {
+  const networks = [["instagram", "Instagram", business.instagram], ["facebook", "Facebook", business.facebook], ["google", "Google", business.googleProfile]];
+  const items = networks.map(([key, label, href]) => `<li><a href="${href}" target="_blank" rel="noopener" aria-label="${label}" title="${label}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SOCIAL_ICONS[key]}</svg></a></li>`);
+  return `<ul class="${className}">${items.join("")}</ul>`;
+}
+
+// Keeps each phone number in already-escaped text on one line.
+const noWrapPhones = (html) => html.replace(/\(\d{3}\) \d{3}-\d{4}/g, (phone) => `<span class="no-wrap">${phone}</span>`);
 const esc = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const pad = (value) => String(value).padStart(2, "0");
 const absolute = (sitePath) => `${SITE_URL}/${sitePath}`.replace(/\/index\.html$/, "/");
@@ -223,7 +238,7 @@ function siteHeader(ctx, { current, currentService = "" }) {
   const otherLang = ctx.lang === "es" ? "en" : "es";
   return `<header class="site-header" data-header>
       <a class="brand" href="${page}#home" aria-label="${esc(t.nav.home(business.name))}">
-        <img class="brand-mark" src="${ctx.root}assets/logo-128.webp" width="52" height="52" alt="" aria-hidden="true" />
+        <img class="brand-mark" src="${ctx.root}assets/logo-plate.webp" width="347" height="180" alt="" aria-hidden="true" />
         <span>
           <strong>${esc(business.name)}</strong>
           <small>${esc(c.business.tagline)}</small>
@@ -385,12 +400,13 @@ function pageFooter(ctx) {
   return `<footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-about">
-          <a class="brand footer-brand" href="${home}#home" aria-label="${esc(t.nav.home(business.name))}">
-            <img class="brand-mark" src="${ctx.root}assets/logo-128.webp" width="52" height="52" alt="" aria-hidden="true" />
-            <span><strong>${esc(business.name)}</strong><small>${esc(c.business.tagline)}</small></span>
+          <a class="footer-logo" href="${home}#home" aria-label="${esc(t.nav.home(business.name))}">
+            <img src="${ctx.root}assets/logo-full.webp" width="640" height="332" alt="${esc(`${business.name}: ${c.business.tagline}`)}" loading="lazy" decoding="async" />
           </a>
           <p class="footer-area">${esc(f.serviceArea)}</p>
           <a class="footer-contact" href="tel:${business.phoneE164}"><i data-lucide="phone"></i>${esc(business.phoneDisplay)}</a>
+          <p class="footer-follow">${esc(f.follow)}</p>
+          ${socialLinks("social-links")}
         </div>
         <nav class="footer-col" aria-label="${esc(f.servicesTitle)}">
           <p class="footer-title">${esc(f.servicesTitle)}</p>
@@ -412,7 +428,9 @@ function pageFooter(ctx) {
           <p class="footer-title">${esc(f.contactTitle)}</p>
           <ul>
             <li><a href="tel:${business.phoneE164}">${esc(f.callOrText)}: ${esc(business.phoneDisplay)}</a></li>
-            <li><a href="${business.whatsapp}" target="_blank" rel="noopener">${esc(f.whatsapp)}</a></li>
+            <li><a href="sms:${business.textPhoneE164}">${esc(f.textOnly)}: ${esc(business.textPhoneDisplay)}</a></li>
+            <li><a href="${business.whatsapp}" target="_blank" rel="noopener">${esc(f.whatsapp)}: ${esc(business.textPhoneDisplay)}</a></li>
+            <li><a href="mailto:${business.email}">${esc(f.email)}: ${esc(business.email)}</a></li>
           </ul>
         </div>
       </div>
@@ -453,11 +471,16 @@ function overlays(ctx) {
         <button class="modal-close" type="button" aria-label="${esc(t.modal.close)}" data-close-modal><i data-lucide="x"></i></button>
         <p class="section-kicker">${esc(t.modal.kicker)}</p>
         <h2 id="contact-modal-title">${esc(t.modal.title(business.name))}</h2>
-        <p class="modal-copy">${esc(t.modal.copy(business.name, business.phoneDisplay))}</p>
+        <p class="modal-copy">${noWrapPhones(esc(t.modal.copy(business.phoneDisplay, business.textPhoneDisplay)))}</p>
         <div class="modal-actions">
-          <a href="tel:${business.phoneE164}"><i data-lucide="phone-call"></i>${esc(t.modal.call)}</a>
-          <a href="sms:${business.phoneE164}"><i data-lucide="message-square"></i>${esc(t.modal.text)}</a>
-          <a href="${business.whatsapp}" target="_blank" rel="noopener" data-contact-whatsapp><i data-lucide="send"></i>${esc(t.modal.whatsapp)}</a>
+          <a href="tel:${business.phoneE164}"><i data-lucide="phone-call"></i><span>${esc(t.modal.call)}</span><small>${esc(business.phoneDisplay)}</small></a>
+          <a href="sms:${business.textPhoneE164}"><i data-lucide="message-square"></i><span>${esc(t.modal.text)}</span><small>${esc(business.textPhoneDisplay)}</small></a>
+          <a href="${business.whatsapp}" target="_blank" rel="noopener" data-contact-whatsapp><i data-lucide="send"></i><span>${esc(t.modal.whatsapp)}</span><small>${esc(business.textPhoneDisplay)}</small></a>
+          <a class="modal-email" href="mailto:${business.email}"><i data-lucide="mail"></i><span>${esc(t.modal.email)}</span><small>${esc(business.email)}</small></a>
+        </div>
+        <div class="modal-follow">
+          <span>${esc(t.modal.follow)}</span>
+          ${socialLinks("social-links is-light")}
         </div>
       </section>
     </div>
@@ -641,9 +664,11 @@ const BUSINESS_ID = `${SITE_URL}/#business`;
 const areaServed = [
   { "@type": "AdministrativeArea", name: "Horry County, South Carolina" },
   { "@type": "City", name: "Myrtle Beach, South Carolina" },
+  // The client also takes on projects out of state.
+  { "@type": "Country", name: "United States" },
 ];
 // Short reference to the business, used by every page; the full description is on the home page.
-const publisher = { "@type": "HomeAndConstructionBusiness", "@id": BUSINESS_ID, name: business.name, url: `${SITE_URL}/`, telephone: business.phoneE164, logo: { "@type": "ImageObject", url: absolute("assets/logo.jpg") } };
+const publisher = { "@type": "HomeAndConstructionBusiness", "@id": BUSINESS_ID, name: business.name, url: `${SITE_URL}/`, telephone: business.phoneE164, email: business.email, logo: { "@type": "ImageObject", url: absolute("assets/logo.jpg") } };
 const homeUrl = (lang) => absolute(lang === "es" ? "es/index.html" : "index.html");
 const breadcrumbs = (items) => ({
   "@type": "BreadcrumbList",
@@ -761,7 +786,7 @@ function renderBlogPost(lang, post) {
           <div class="post-cta">
             <p class="post-cta-kicker">${esc(b.asideKicker)}</p>
             <h2>${esc(b.asideTitle)}</h2>
-            <p>${esc(b.asideCopy(business.phoneDisplay))}</p>
+            <p>${noWrapPhones(esc(b.asideCopy(business.phoneDisplay, business.textPhoneDisplay, business.email)))}</p>
             <button class="primary-btn contact-trigger" type="button"><i data-lucide="message-circle"></i>${esc(b.asideContact)}</button>
             <ul class="post-cta-links">
               <li><a href="${ctx.base}services/${service.slug}.html">${esc(b.asideService(service.title))}<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></li>
@@ -906,6 +931,7 @@ function renderServicePage(lang, slug) {
               <p class="section-kicker reveal">${esc(s.photosKicker)}</p>
               <h2 class="section-title reveal" id="service-gallery-title">${esc(service.galleryTitle)}</h2>
               <p class="section-copy reveal">${esc(hasPortfolio ? s.photosCopyCategory : s.photosCopySet)}</p>
+              ${service.poolCredit ? `<p class="pool-credit reveal"><i data-lucide="info" aria-hidden="true"></i><span>${esc(s.poolCredit(business.poolBuilder))}</span></p>` : ""}
             </div>
             ${galleryAction}
           </div>
@@ -975,7 +1001,7 @@ function renderServicePage(lang, slug) {
         <div class="section-shell contact-content">
           <p class="section-kicker reveal">${esc(s.contactKicker(business.name))}</p>
           <h2 class="section-title reveal">${esc(s.contactTitle)}</h2>
-          <p class="section-copy reveal">${esc(s.contactCopy(business.phoneDisplay))}</p>
+          <p class="section-copy reveal">${noWrapPhones(esc(s.contactCopy(business.phoneDisplay, business.textPhoneDisplay, business.email)))}</p>
           <button class="primary-btn contact-trigger reveal" type="button"><i data-lucide="phone-call"></i>${esc(s.contactButton)}</button>
         </div>
       </section>
@@ -1102,6 +1128,8 @@ function renderPortfolio(lang) {
           </div>
         </nav>
 
+        <p class="pool-credit pf-credit section-shell"><i data-lucide="info" aria-hidden="true"></i><span>${esc(p.poolCredit(business.poolBuilder))}</span></p>
+
         <div class="pf-groups section-shell" data-pf-groups data-pf-mode="all">
         ${groups}
         </div>
@@ -1222,7 +1250,7 @@ function renderHome(lang) {
             <span data-typewriter data-phrases="${esc(h.hero.phrases.join("|"))}" aria-hidden="true">${esc(h.hero.phrases[0])}</span>
             <span class="typewriter-cursor" aria-hidden="true"></span>
           </p>
-          <p class="hero-copy reveal">${esc(h.hero.copy)}</p>
+          ${h.hero.copy.map((text) => `<p class="hero-copy reveal">${esc(text)}</p>`).join("\n          ")}
           <div class="hero-actions reveal">
             <button class="primary-btn contact-trigger" type="button"><i data-lucide="phone-call"></i>${esc(h.hero.start)}</button>
             <a class="secondary-btn" href="portfolio.html"><i data-lucide="images"></i>${esc(h.hero.portfolio)}</a>
@@ -1247,7 +1275,7 @@ function renderHome(lang) {
               <img src="${img("L37")}" width="${photo("L37").width}" height="${photo("L37").height}" alt="${esc(h.about.detailAlt)}" loading="lazy" decoding="async" />
             </figure>
             <div class="about-stamp reveal">
-              <img src="${root}assets/logo-128.webp" width="64" height="64" alt="" aria-hidden="true" />
+              <img src="${root}assets/logo-mark.webp" width="128" height="128" alt="" aria-hidden="true" />
               <span>
                 <strong>${esc(business.name)}</strong>
                 <small>${esc(h.about.stamp)}</small>
@@ -1493,7 +1521,7 @@ function renderHome(lang) {
             priceRange: "$$",
             areaServed,
             address: { "@type": "PostalAddress", addressRegion: "SC", addressCountry: "US" },
-            sameAs: [business.googleProfile],
+            sameAs: [business.googleProfile, business.instagram, business.facebook],
             hasOfferCatalog: {
               "@type": "OfferCatalog",
               name: h.services.title,
@@ -1587,7 +1615,7 @@ function renderNotFound() {
   </head>
   <body class="not-found-page">
     <main class="not-found">
-      <a class="not-found-brand" href="/"><img src="/assets/logo-128.webp" width="64" height="64" alt="" /><span>${esc(business.name)}</span></a>
+      <a class="not-found-brand" href="/"><img src="/assets/logo-plate.webp" width="347" height="180" alt="" /><span>${esc(business.name)}</span></a>
       <section>
         <p class="not-found-code">404</p>
         <h1>${esc(en.title)}</h1>

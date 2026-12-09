@@ -9,7 +9,7 @@ const i18n = {
     faq: {
       price: "There isn't one price for every project. Cost depends on the area, site, materials, and work involved. Call or text (843) 780-0840 to discuss an estimate.",
       time: "The time needed depends on the project size, materials, site conditions, and scope. Contact the team with a few details to discuss scheduling.",
-      area: "We are based in Myrtle Beach and work throughout Horry County, South Carolina. We also take on projects anywhere out of state. Call or text (843) 780-0840 with your city and a few details about the project.",
+      area: "We are based in Myrtle Beach and work throughout Horry County, South Carolina. We also take out-of-state projects: NC, VA, OH, NY, and more. Call or text (843) 780-0840 with your city and a few details about the project.",
       process: "Start by sharing what you want to build and where. The team can talk through the site, materials, scope, and next steps for your project.",
       reviews: "The Google review summaries mention punctuality, attention to detail, and cleanup. Use View on Google to read the original reviews.",
       care: "Care depends on the surface and materials. Ask the team about cleanup, sealing, and maintenance for the specific work at your property.",
@@ -74,7 +74,7 @@ const i18n = {
     faq: {
       price: "No hay un solo precio para todos los proyectos. El costo depende del área, el terreno, los materiales y el trabajo. Llame o envíe un mensaje al (843) 780-0840 para hablar de un presupuesto.",
       time: "El tiempo depende del tamaño del proyecto, los materiales, las condiciones del terreno y el alcance. Contacte al equipo con algunos detalles para platicar sobre las fechas.",
-      area: "Tenemos base en Myrtle Beach y trabajamos en todo el condado de Horry, Carolina del Sur. También aceptamos proyectos en cualquier lugar fuera del estado. Llame o envíe un mensaje al (843) 780-0840 con su ciudad y algunos detalles del proyecto.",
+      area: "Tenemos base en Myrtle Beach y trabajamos en todo el condado de Horry, Carolina del Sur. También aceptamos proyectos fuera del estado: NC, VA, OH, NY y más. Llame o envíe un mensaje al (843) 780-0840 con su ciudad y algunos detalles del proyecto.",
       process: "Empiece por contarnos qué quiere construir y dónde. El equipo puede platicar sobre el terreno, los materiales, el alcance y los siguientes pasos de su proyecto.",
       reviews: "Los resúmenes de reseñas de Google mencionan puntualidad, atención al detalle y limpieza. Use “Ver en Google” para leer las reseñas originales.",
       care: "El cuidado depende de la superficie y los materiales. Pregunte al equipo sobre limpieza, sellado y mantenimiento para el trabajo en su propiedad.",

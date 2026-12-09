@@ -150,7 +150,8 @@ function socialLinks(className) {
 }
 
 // Keeps each phone number in already-escaped text on one line.
-const noWrapPhones = (html) => html.replace(/\(\d{3}\) \d{3}-\d{4}/g, (phone) => `<span class="no-wrap">${phone}</span>`);
+// Keeps phone numbers and "out-of-state" on one line instead of breaking at a hyphen.
+const noWrap = (html) => html.replace(/\(\d{3}\) \d{3}-\d{4}|out-of-state/g, (text) => `<span class="no-wrap">${text}</span>`);
 const esc = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const pad = (value) => String(value).padStart(2, "0");
 const absolute = (sitePath) => `${SITE_URL}/${sitePath}`.replace(/\/index\.html$/, "/");
@@ -403,7 +404,7 @@ function pageFooter(ctx) {
           <a class="footer-logo" href="${home}#home" aria-label="${esc(t.nav.home(business.name))}">
             <img src="${ctx.root}assets/logo-full.webp" width="640" height="332" alt="${esc(`${business.name}: ${c.business.tagline}`)}" loading="lazy" decoding="async" />
           </a>
-          <p class="footer-area">${esc(f.serviceArea)}</p>
+          <p class="footer-area">${noWrap(esc(f.serviceArea))}</p>
           <a class="footer-contact" href="tel:${business.phoneE164}"><i data-lucide="phone"></i>${esc(business.phoneDisplay)}</a>
           <p class="footer-follow">${esc(f.follow)}</p>
           ${socialLinks("social-links")}
@@ -471,7 +472,7 @@ function overlays(ctx) {
         <button class="modal-close" type="button" aria-label="${esc(t.modal.close)}" data-close-modal><i data-lucide="x"></i></button>
         <p class="section-kicker">${esc(t.modal.kicker)}</p>
         <h2 id="contact-modal-title">${esc(t.modal.title(business.name))}</h2>
-        <p class="modal-copy">${noWrapPhones(esc(t.modal.copy(business.phoneDisplay, business.textPhoneDisplay)))}</p>
+        <p class="modal-copy">${noWrap(esc(t.modal.copy(business.phoneDisplay, business.textPhoneDisplay)))}</p>
         <div class="modal-actions">
           <a href="tel:${business.phoneE164}"><i data-lucide="phone-call"></i><span>${esc(t.modal.call)}</span><small>${esc(business.phoneDisplay)}</small></a>
           <a href="sms:${business.textPhoneE164}"><i data-lucide="message-square"></i><span>${esc(t.modal.text)}</span><small>${esc(business.textPhoneDisplay)}</small></a>
@@ -664,7 +665,11 @@ const BUSINESS_ID = `${SITE_URL}/#business`;
 const areaServed = [
   { "@type": "AdministrativeArea", name: "Horry County, South Carolina" },
   { "@type": "City", name: "Myrtle Beach, South Carolina" },
-  // The client also takes on projects out of state.
+  // The client also takes out-of-state projects; these are the states it names on the site.
+  { "@type": "State", name: "North Carolina" },
+  { "@type": "State", name: "Virginia" },
+  { "@type": "State", name: "Ohio" },
+  { "@type": "State", name: "New York" },
   { "@type": "Country", name: "United States" },
 ];
 // Short reference to the business, used by every page; the full description is on the home page.
@@ -786,7 +791,7 @@ function renderBlogPost(lang, post) {
           <div class="post-cta">
             <p class="post-cta-kicker">${esc(b.asideKicker)}</p>
             <h2>${esc(b.asideTitle)}</h2>
-            <p>${noWrapPhones(esc(b.asideCopy(business.phoneDisplay, business.textPhoneDisplay, business.email)))}</p>
+            <p>${noWrap(esc(b.asideCopy(business.phoneDisplay, business.textPhoneDisplay, business.email)))}</p>
             <button class="primary-btn contact-trigger" type="button"><i data-lucide="message-circle"></i>${esc(b.asideContact)}</button>
             <ul class="post-cta-links">
               <li><a href="${ctx.base}services/${service.slug}.html">${esc(b.asideService(service.title))}<i data-lucide="arrow-up-right" aria-hidden="true"></i></a></li>
@@ -1001,7 +1006,7 @@ function renderServicePage(lang, slug) {
         <div class="section-shell contact-content">
           <p class="section-kicker reveal">${esc(s.contactKicker(business.name))}</p>
           <h2 class="section-title reveal">${esc(s.contactTitle)}</h2>
-          <p class="section-copy reveal">${noWrapPhones(esc(s.contactCopy(business.phoneDisplay, business.textPhoneDisplay, business.email)))}</p>
+          <p class="section-copy reveal">${noWrap(esc(s.contactCopy(business.phoneDisplay, business.textPhoneDisplay, business.email)))}</p>
           <button class="primary-btn contact-trigger reveal" type="button"><i data-lucide="phone-call"></i>${esc(s.contactButton)}</button>
         </div>
       </section>
@@ -1283,7 +1288,7 @@ function renderHome(lang) {
           <div class="about-copy">
             <p class="section-kicker reveal">${esc(h.about.kicker(business.name))}</p>
             <h2 class="section-title reveal" id="about-title">${esc(h.about.title)}</h2>
-            ${h.about.paragraphs.map((text) => `<p class="section-copy reveal">${esc(text)}</p>`).join("\n            ")}
+            ${h.about.paragraphs.map((text) => `<p class="section-copy reveal">${noWrap(esc(text))}</p>`).join("\n            ")}
 
             <ul class="about-points">
               ${h.about.points.map((point) => `<li class="reveal"><i data-lucide="check" aria-hidden="true"></i><span>${esc(point)}</span></li>`).join("\n              ")}

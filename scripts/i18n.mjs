@@ -96,7 +96,7 @@ const en = {
     contactTeam: "Contact the team",
   },
   footer: {
-    serviceArea: "Based in Myrtle Beach, South Carolina. We work throughout Horry County and take on projects anywhere out of state.",
+    serviceArea: "Based in Myrtle Beach, South Carolina. We work throughout Horry County and take out-of-state projects too: NC, VA, OH, NY, and more!",
     servicesTitle: "Services",
     exploreTitle: "Explore",
     contactTitle: "Contact",
@@ -242,7 +242,7 @@ const en = {
       title: "Paver, stone, and concrete work for your yard.",
       paragraphs: [
         "Licensed and insured, we serve residential and commercial clients while providing professional subcontracting services for general contractors, builders, and pool companies.",
-        "We are based in Myrtle Beach, work throughout Horry County, and take on projects anywhere out of state.",
+        "We are based in Myrtle Beach, work throughout Horry County, and take out-of-state projects too: NC, VA, OH, NY, and more!",
         "Before work begins, the site, access, grade, water flow, and existing surfaces all matter. We discuss how you plan to use the space, the layout, and material choices so the scope is clear before installation starts.",
       ],
       points: ["Layout planned for the site", "Base and grade considered before installation", "Cuts and edges around existing features", "Finishing and cleanup reviewed at the end"],
@@ -434,7 +434,7 @@ const es = {
     contactTeam: "Contactar al equipo",
   },
   footer: {
-    serviceArea: "Con base en Myrtle Beach, Carolina del Sur. Trabajamos en todo el condado de Horry y aceptamos proyectos en cualquier lugar fuera del estado.",
+    serviceArea: "Con base en Myrtle Beach, Carolina del Sur. Trabajamos en todo el condado de Horry y también aceptamos proyectos fuera del estado: NC, VA, OH, NY ¡y más!",
     servicesTitle: "Servicios",
     exploreTitle: "Explorar",
     contactTitle: "Contacto",
@@ -579,7 +579,7 @@ const es = {
       title: "Trabajos de adoquín, piedra y concreto para su jardín.",
       paragraphs: [
         "Con licencia y seguro, atendemos a clientes residenciales y comerciales, y ofrecemos servicios profesionales de subcontratación a contratistas generales, constructoras y compañías de piscinas.",
-        "Tenemos base en Myrtle Beach, trabajamos en todo el condado de Horry y aceptamos proyectos en cualquier lugar fuera del estado.",
+        "Tenemos base en Myrtle Beach, trabajamos en todo el condado de Horry y también aceptamos proyectos fuera del estado: NC, VA, OH, NY ¡y más!",
         "Antes de empezar, importan el terreno, el acceso, el nivel, el escurrimiento del agua y las superficies existentes. Hablamos de cómo piensa usar el espacio, el trazo y los materiales para que el alcance quede claro antes de la instalación.",
       ],
       points: ["Trazo planeado para el terreno", "Base y nivel considerados antes de instalar", "Cortes y orillas alrededor de lo existente", "Acabados y limpieza revisados al final"],

@@ -443,7 +443,18 @@ function pageFooter(ctx) {
 
 function overlays(ctx) {
   const { t } = ctx;
-  const suggestions = t.chat.suggestions.map(([label, question]) => `<button type="button" data-chat-question="${esc(question)}">${esc(label)}</button>`).join("\n          ");
+  // Visitors pick a question instead of typing; some answers carry a link button.
+  const chatLinks = {
+    services: [`${ctx.base}portfolio.html`, t.chat.links.portfolio],
+    price: [`${ctx.base}index.html#estimate`, t.chat.links.estimate],
+    reviews: [business.googleProfile, t.chat.links.reviews],
+  };
+  const suggestions = t.chat.suggestions
+    .map(([topic, question]) => {
+      const link = chatLinks[topic] ? ` data-link-href="${esc(chatLinks[topic][0])}" data-link-label="${esc(chatLinks[topic][1])}"` : "";
+      return `<button type="button" data-chat-topic="${topic}"${link}>${esc(question)}</button>`;
+    })
+    .join("\n          ");
   return `<button class="chat-launcher" type="button" aria-label="${esc(t.chat.launcher)}" aria-expanded="false" aria-controls="faq-chat" data-chat-toggle><i data-lucide="messages-square"></i><span>${esc(t.chat.launcher)}</span></button>
 
     <section class="faq-chat" id="faq-chat" aria-label="${esc(t.chat.panel)}" aria-hidden="true" data-chat-panel>
@@ -454,15 +465,11 @@ function overlays(ctx) {
       </header>
       <div class="chat-log" role="log" aria-live="polite" aria-relevant="additions" data-chat-log>
         <article class="chat-message is-bot"><p>${esc(t.chat.greeting)}</p></article>
-        <div class="chat-suggestions" data-chat-suggestions aria-label="${esc(t.chat.suggestionsAria)}">
+        <div class="chat-suggestions" role="group" data-chat-suggestions aria-label="${esc(t.chat.suggestionsAria)}">
+          <p class="chat-suggestions-label" data-chat-more hidden>${esc(t.chat.more)}</p>
           ${suggestions}
         </div>
       </div>
-      <form class="chat-composer" data-chat-form>
-        <label class="visually-hidden" for="chat-question">${esc(t.chat.inputLabel)}</label>
-        <input id="chat-question" name="question" type="text" placeholder="${esc(t.chat.placeholder)}" autocomplete="off" enterkeyhint="send" maxlength="300" data-chat-input />
-        <button type="submit" aria-label="${esc(t.chat.send)}"><i data-lucide="arrow-up"></i></button>
-      </form>
       <div class="chat-contact-row"><span>${esc(t.chat.talk)}</span><button type="button" data-chat-contact>${esc(t.chat.contactTeam)}</button></div>
     </section>
 

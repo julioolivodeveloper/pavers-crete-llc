@@ -37,7 +37,7 @@
     <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
     <link rel="manifest" href="../site.webmanifest" />
     <link rel="preload" as="image" href="../assets/work/pool-decks/pool-decks-03.webp" fetchpriority="high" />
-    <link rel="stylesheet" href="../styles.css?v=af6c2c84c1" />
+    <link rel="stylesheet" href="../styles.css?v=4896e7151a" />
     <script>document.documentElement.classList.add("js");</script>
     <meta property="article:published_time" content="2026-12-03" />
     <meta property="article:section" content="Pool Decks" />
@@ -266,19 +266,21 @@
         <button class="chat-close" type="button" aria-label="Close assistant" data-chat-close><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
       </header>
       <div class="chat-log" role="log" aria-live="polite" aria-relevant="additions" data-chat-log>
-        <article class="chat-message is-bot"><p>Hi! Ask about services, estimates, timing, or service areas. You can write in English or Spanish. For details about your property, I can connect you with the team.</p></article>
-        <div class="chat-suggestions" data-chat-suggestions aria-label="Popular questions">
-          <button type="button" data-chat-question="What services do you offer?">Services</button>
-          <button type="button" data-chat-question="How can I get an estimate?">Estimates</button>
-          <button type="button" data-chat-question="How long does a project take?">Timing</button>
-          <button type="button" data-chat-question="What areas do you serve?">Service area</button>
+        <article class="chat-message is-bot"><p>Hi! Choose a question below to see the answer. For details about your property, you can contact the team.</p></article>
+        <div class="chat-suggestions" role="group" data-chat-suggestions aria-label="Questions you can ask">
+          <p class="chat-suggestions-label" data-chat-more hidden>Other questions</p>
+          <button type="button" data-chat-topic="services" data-link-href="../portfolio.html" data-link-label="See the portfolio">What services do you offer?</button>
+          <button type="button" data-chat-topic="price" data-link-href="../#estimate" data-link-label="Try the estimator">How can I get an estimate?</button>
+          <button type="button" data-chat-topic="area">What areas do you serve?</button>
+          <button type="button" data-chat-topic="time">How long does a project take?</button>
+          <button type="button" data-chat-topic="licensed">Are you licensed and insured?</button>
+          <button type="button" data-chat-topic="subcontract">Do you work as a subcontractor?</button>
+          <button type="button" data-chat-topic="process">How do I get started?</button>
+          <button type="button" data-chat-topic="care">How do I care for pavers and stone?</button>
+          <button type="button" data-chat-topic="reviews" data-link-href="https://www.google.com/maps?cid=13667308921485443592" data-link-label="View on Google">What do customers say?</button>
+          <button type="button" data-chat-topic="contact">How can I contact you?</button>
         </div>
       </div>
-      <form class="chat-composer" data-chat-form>
-        <label class="visually-hidden" for="chat-question">Ask a question</label>
-        <input id="chat-question" name="question" type="text" placeholder="Type your question..." autocomplete="off" enterkeyhint="send" maxlength="300" data-chat-input />
-        <button type="submit" aria-label="Send question"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up" aria-hidden="true" class="lucide lucide-arrow-up"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button>
-      </form>
       <div class="chat-contact-row"><span>Rather talk with someone?</span><button type="button" data-chat-contact>Contact the team</button></div>
     </section>
 
@@ -315,6 +317,6 @@
       <button class="pf-lightbox-nav is-next" type="button" aria-label="Next photo" data-pf-next><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true" class="lucide lucide-chevron-right"><path d="m9 18 6-6-6-6"/></svg></button>
     </div>
 
-    <script src="../script.js?v=af6c2c84c1"></script>
+    <script src="../script.js?v=4896e7151a"></script>
   </body>
 </html>

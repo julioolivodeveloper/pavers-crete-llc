@@ -4,10 +4,11 @@ const i18n = {
   en: {
     compareValue: (value) => `${value}% of the before photo revealed`,
     viewerLabel: "Project photos",
-    viewOnGoogle: "View on Google",
     contactTeam: "Contact the team",
     faq: {
-      price: "There isn't one price for every project. Cost depends on the area, site, materials, and work involved. Call or text (843) 780-0840 to discuss an estimate.",
+      price: "There isn't one price for every project. Cost depends on the area, site, materials, and work involved. Call or text (843) 780-0840 to discuss an estimate. You can also try the estimator on this site for a preliminary range.",
+      licensed: "Yes. Pavers' Crete LLC is licensed and insured, and we serve residential and commercial clients.",
+      subcontract: "Yes. We provide professional subcontracting services for general contractors, builders, and pool companies. Call or text (843) 780-0840 to talk about the job.",
       time: "The time needed depends on the project size, materials, site conditions, and scope. Contact the team with a few details to discuss scheduling.",
       area: "We are based in Myrtle Beach and work throughout Horry County, South Carolina. We also take out-of-state projects: NC, VA, OH, NY, and more. Call or text (843) 780-0840 with your city and a few details about the project.",
       process: "Start by sharing what you want to build and where. The team can talk through the site, materials, scope, and next steps for your project.",
@@ -15,12 +16,7 @@ const i18n = {
       care: "Care depends on the surface and materials. Ask the team about cleanup, sealing, and maintenance for the specific work at your property.",
       contact: "Call or text (843) 780-0840, text or WhatsApp (843) 251-8864, or email paverscrete@gmail.com. Choose Contact the team below to pick an option.",
       services: "Our services include custom paver patios, pool decks, natural stone, porcelain installations, retaining walls, outdoor kitchens, fire features, landscape lighting, concrete work, and much more. Browse the portfolio to see each kind of work.",
-      fallback: "I don't have that detail. Call or text the team at (843) 780-0840 to ask about your project.",
-      greeting: "Hi! I can answer questions about services, estimates, timing, and service areas, in English or Spanish. What would you like to know?",
-      thanks: "You're welcome! If you have another question, type it here. For details about your property, call or text the team at (843) 780-0840.",
-      language: "You can write to me in English or Spanish, and I'll answer in the same language. To talk with the team, call or text (843) 780-0840.",
     },
-    siteInOtherLanguage: "View this site in English",
     estimate: {
       // Labels and the source of each range. The numbers are in `estimateRates` below.
       rates: {
@@ -45,7 +41,6 @@ const i18n = {
       wallDimensions: (length, height) => `${length} ft long × ${height} ft average height`,
       surfaceDimensions: (length, width, area) => `${length} ft × ${width} ft (${area} sq ft)`,
       countDimensions: (label, count) => `${label}: ${count}`,
-      greeting: "Hi, I used the project estimator on your website.",
       project: "Project",
       heading: "Estimated project range",
       summary: (dimensions, low, high, unit) => `${dimensions} · ${low}–${high} per ${unit}.`,
@@ -69,10 +64,11 @@ const i18n = {
   es: {
     compareValue: (value) => `${value}% de la foto de antes visible`,
     viewerLabel: "Fotos de proyectos",
-    viewOnGoogle: "Ver en Google",
     contactTeam: "Contactar al equipo",
     faq: {
-      price: "No hay un solo precio para todos los proyectos. El costo depende del área, el terreno, los materiales y el trabajo. Llame o envíe un mensaje al (843) 780-0840 para hablar de un presupuesto.",
+      price: "No hay un solo precio para todos los proyectos. El costo depende del área, el terreno, los materiales y el trabajo. Llame o envíe un mensaje al (843) 780-0840 para hablar de un presupuesto. También puede probar la calculadora del sitio para ver un rango preliminar.",
+      licensed: "Sí. Pavers' Crete LLC tiene licencia y seguro, y atendemos a clientes residenciales y comerciales.",
+      subcontract: "Sí. Ofrecemos servicios profesionales de subcontratación a contratistas generales, constructoras y compañías de piscinas. Llame o envíe un mensaje al (843) 780-0840 para hablar del trabajo.",
       time: "El tiempo depende del tamaño del proyecto, los materiales, las condiciones del terreno y el alcance. Contacte al equipo con algunos detalles para platicar sobre las fechas.",
       area: "Tenemos base en Myrtle Beach y trabajamos en todo el condado de Horry, Carolina del Sur. También aceptamos proyectos fuera del estado: NC, VA, OH, NY y más. Llame o envíe un mensaje al (843) 780-0840 con su ciudad y algunos detalles del proyecto.",
       process: "Empiece por contarnos qué quiere construir y dónde. El equipo puede platicar sobre el terreno, los materiales, el alcance y los siguientes pasos de su proyecto.",
@@ -80,12 +76,7 @@ const i18n = {
       care: "El cuidado depende de la superficie y los materiales. Pregunte al equipo sobre limpieza, sellado y mantenimiento para el trabajo en su propiedad.",
       contact: "Llame o envíe un mensaje al (843) 780-0840, escriba por mensaje de texto o WhatsApp al (843) 251-8864, o mande un correo a paverscrete@gmail.com. Elija “Contactar al equipo” abajo para escoger una opción.",
       services: "Nuestros servicios incluyen patios de adoquín a la medida, áreas de piscina, piedra natural, instalaciones de porcelanato, muros de contención, cocinas exteriores, elementos de fuego, iluminación de jardín, trabajos de concreto y mucho más. Vea el portafolio para conocer cada tipo de trabajo.",
-      fallback: "No tengo ese dato. Llame o envíe un mensaje al equipo al (843) 780-0840 para preguntar sobre su proyecto.",
-      greeting: "¡Hola! Puedo responder preguntas sobre servicios, presupuestos, tiempos y zonas de servicio, en español o en inglés. ¿Qué le gustaría saber?",
-      thanks: "¡Con gusto! Si tiene otra pregunta, escríbala aquí. Para detalles de su propiedad, llame o envíe un mensaje al equipo al (843) 780-0840.",
-      language: "Puede escribirme en español o en inglés y le respondo en el mismo idioma. Para hablar con el equipo, llame o envíe un mensaje al (843) 780-0840.",
     },
-    siteInOtherLanguage: "Ver este sitio en español",
     estimate: {
       rates: {
         "paver-patio": { label: "Patio de adoquín", unit: "pie cuadrado", market: "Rango instalado de 2026 para adoquines de concreto en el área de Myrtle Beach y la costa de Carolina del Sur" },
@@ -109,7 +100,6 @@ const i18n = {
       wallDimensions: (length, height) => `${length} pies de largo × ${height} pies de altura promedio`,
       surfaceDimensions: (length, width, area) => `${length} × ${width} pies (${area} pies cuadrados)`,
       countDimensions: (label, count) => `${label}: ${count}`,
-      greeting: "Hola, usé la calculadora de proyectos de su sitio web.",
       project: "Proyecto",
       heading: "Rango estimado del proyecto",
       summary: (dimensions, low, high, unit) => `${dimensions} · ${low}–${high} por ${unit}.`,
@@ -163,8 +153,7 @@ const chatPanel = document.querySelector("[data-chat-panel]");
 const chatClose = document.querySelector("[data-chat-close]");
 const chatLog = document.querySelector("[data-chat-log]");
 const chatSuggestions = document.querySelector("[data-chat-suggestions]");
-const chatForm = document.querySelector("[data-chat-form]");
-const chatInput = document.querySelector("[data-chat-input]");
+const chatMore = document.querySelector("[data-chat-more]");
 const estimatorForm = document.querySelector("[data-estimator]");
 const estimateService = document.querySelector("[data-estimate-service]");
 const estimateFieldGroups = Array.from(document.querySelectorAll("[data-estimate-fields]"));
@@ -496,18 +485,14 @@ function closeContactModal() {
   }
 }
 
-const touchScreen = window.matchMedia("(pointer: coarse)");
-const phoneScreen = window.matchMedia("(max-width: 620px)");
-
 function openChat() {
   if (!chatPanel || !chatToggle) return;
   chatPanel.classList.add("is-open");
   chatPanel.setAttribute("aria-hidden", "false");
   chatToggle.setAttribute("aria-expanded", "true");
   document.body.classList.add("chat-open");
-  // On phones, opening the keyboard right away would hide the greeting and the suggestions.
-  if (chatInput && !touchScreen.matches) chatInput.focus();
-  fitChatToKeyboard();
+  const firstQuestion = chatSuggestions && chatSuggestions.querySelector("[data-chat-topic]:not([hidden])");
+  if (firstQuestion) firstQuestion.focus({ preventScroll: true });
 }
 
 function closeChat() {
@@ -516,171 +501,71 @@ function closeChat() {
   chatPanel.setAttribute("aria-hidden", "true");
   chatToggle.setAttribute("aria-expanded", "false");
   document.body.classList.remove("chat-open");
-  fitChatToKeyboard();
   chatToggle.focus();
 }
 
-// Phones keep the page size when the keyboard opens and only shrink the visible area,
-// so the panel is moved into that visible area to keep the header and the input on screen.
-function fitChatToKeyboard() {
-  if (!chatPanel) return;
-  const viewport = window.visualViewport;
-  const layoutHeight = document.documentElement.clientHeight;
-  const keyboardOpen =
-    chatPanel.classList.contains("is-open") &&
-    phoneScreen.matches &&
-    viewport &&
-    viewport.scale < 1.05 &&
-    layoutHeight - viewport.height > 120;
-
-  chatPanel.classList.toggle("is-keyboard", Boolean(keyboardOpen));
-  if (keyboardOpen) {
-    chatPanel.style.setProperty("--chat-top", `${Math.round(viewport.offsetTop + 8)}px`);
-    chatPanel.style.setProperty("--chat-height", `${Math.round(viewport.height - 16)}px`);
-  } else {
-    chatPanel.style.removeProperty("--chat-top");
-    chatPanel.style.removeProperty("--chat-height");
-  }
-  if (chatLog) chatLog.scrollTop = chatLog.scrollHeight;
-}
-
-if (window.visualViewport) {
-  window.visualViewport.addEventListener("resize", fitChatToKeyboard);
-  window.visualViewport.addEventListener("scroll", fitChatToKeyboard);
-}
-window.addEventListener("resize", fitChatToKeyboard);
-
-const faqTopics = [
-  ["language", /\b(spanish|english|espanol|ingles|idioma|idiomas|language|languages)\b/],
-  ["price", /\b(price|prices|pricing|cost|costs|how much|estimate|estimates|quote|quotes|budget|rates?|precios?|costos?|cuesta|cuestan|cobran|cobra|cuanto sale|cotizacion|cotizar|presupuestos?|estimado)\b/],
-  ["time", /\b(how long|timeline|time|schedule|duration|days|weeks|cuanto tarda|cuanto tiempo|tiempos?|tarda|tardan|duracion|dias|semanas|fechas)\b/],
-  ["area", { en: /\b(area|areas|location|locations|serve|service area|where|work in|near me|come to|travel|county|city|state|states|out of state|outside|zona|zonas|donde)\b/, es: /\b(zonas?|ubicacion|donde|condado|ciudad|ciudades|trabajan en|trabajan por|cubren|atienden|llegan|vienen a|estado|estados|fuera|where|service area|location)\b/ }],
-  ["process", /\b(process|start|begin|first|steps|proceso|empezar|comenzar|iniciar|primer paso|pasos)\b/],
-  ["reviews", /\b(review|reviews|rating|google|resenas?|calificacion|opiniones)\b/],
-  ["care", /\b(clean|cleanup|maintenance|maintain|sealing|seal|limpieza|limpiar|mantenimiento|sellado|sellar|sellador)\b/],
-  ["contact", /\b(contact|call|text|whatsapp|phone|email|e-mail|mail|human|person|talk|contacto|contactar|llamar|llamada|mensaje|telefono|correo|persona|hablar)\b/],
-  ["services", /\b(services?|pavers?|patios?|pools?|walkways?|driveways?|concrete|retaining wall|steps?|install|stone|travertine|porcelain|fire ?pits?|fireplaces?|kitchens?|grill|lights?|lighting|servicios?|adoquin|adoquines|piscinas?|albercas?|caminos?|cocheras?|entradas?|concreto|muros?|escalones|piedra|travertino|porcelanato|porcelana|fogateros?|fogatas?|chimeneas?|cocinas?|parrillas?|asador|luces|iluminacion|instalan|ofrecen)\b/],
-];
-
-const greetingPattern = /^(hi|hello|hey|good (morning|afternoon|evening)|hola|buen[oa]s( (dias|tardes|noches))?|que tal|saludos)\b/;
-const thanksPattern = /\b(thanks|thank you|thx|gracias)\b/;
-const greetingPhrases = /\b(buen[oa]s (dias|tardes|noches)|good (morning|afternoon|evening))\b/g;
-
-const normalizeQuestion = (question) => question.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'¿?¡!.,;:]/g, " ").replace(/\s+/g, " ").trim();
-
-const spanishWords = new Set(
-  "que como cuanto cuanta cuantos cuantas donde cuando cual cuales quien quienes hola gracias precio precios costo costos cuesta cuestan cobran cobra tienen hacen hace trabajan ofrecen quiero quisiera necesito puedo pueden podrian para por con una uno unos unas los las el la del al mi mis su sus es son esta estan hay de en y o buenos buenas dias tardes noches piscina piscinas alberca albercas adoquin adoquines concreto muro muros escalones cocina cocinas presupuesto cotizacion zona zonas ciudad hablan habla espanol ingles ayuda tiempo tarda tardan casa se lo le ustedes usted tambien pero porque si muy mucho hacer instalan servicio servicios piedra entrada cochera fogata luces patios"
-    .split(" ")
-);
-const englishWords = new Set(
-  "the is are do does did you your how what where when which who much many can could would will i im my we our us need want looking price prices cost costs quote quotes hi hello hey thanks thank please of for to in on and or with have has get long take takes area areas serve offer services service pool pools deck decks wall walls steps kitchen kitchens lighting lights english spanish speak it this that there any from about build install installation estimate estimates make work yard backyard driveway walkway stone"
-    .split(" ")
-);
-
-let chatLang = pageLang;
-
-function detectLanguage(question) {
-  const words = normalizeQuestion(question).split(/[^a-z]+/).filter(Boolean);
-  let spanish = /[áéíóúñü¿¡]/i.test(question) ? 2 : 0;
-  let english = 0;
-  words.forEach((word) => {
-    if (spanishWords.has(word)) spanish += 1;
-    if (englishWords.has(word)) english += 1;
-  });
-  if (spanish > english) return "es";
-  if (english > spanish) return "en";
-  return chatLang;
-}
-
-function findTopic(value, lang) {
-  const withoutGreeting = value.replace(greetingPhrases, " ");
-  const match = faqTopics.find(([, pattern]) => (pattern instanceof RegExp ? pattern : pattern[lang]).test(withoutGreeting));
-  if (match) return match[0];
-  if (thanksPattern.test(value)) return "thanks";
-  if (greetingPattern.test(value)) return "greeting";
-  return "fallback";
-}
-
-function appendChatMessage(message, sender, options = {}) {
-  if (!chatLog) return;
-  const lang = options.lang || pageLang;
-  const strings = i18n[lang];
+// Messages go above the question list, so the questions always stay at the end of the chat.
+function appendChatMessage(message, sender, link) {
   const article = document.createElement("article");
   article.className = `chat-message ${sender === "user" ? "is-user" : "is-bot"}`;
-  if (lang !== pageLang) article.lang = lang;
   const paragraph = document.createElement("p");
   paragraph.textContent = message;
   article.append(paragraph);
 
   if (sender === "bot") {
-    if (options.reviewLink) {
-      const reviewLink = document.createElement("a");
-      reviewLink.className = "chat-review-link";
-      reviewLink.href = "https://www.google.com/maps?cid=13667308921485443592";
-      reviewLink.target = "_blank";
-      reviewLink.rel = "noopener";
-      reviewLink.textContent = strings.viewOnGoogle;
-      article.append(reviewLink);
+    if (link) {
+      const anchor = document.createElement("a");
+      anchor.className = "chat-link";
+      anchor.href = link.href;
+      if (/^https?:/.test(link.href)) {
+        anchor.target = "_blank";
+        anchor.rel = "noopener";
+      }
+      anchor.textContent = link.label;
+      article.append(anchor);
     }
     const contactButton = document.createElement("button");
     contactButton.className = "chat-contact-button";
     contactButton.type = "button";
     contactButton.dataset.chatContact = "";
-    contactButton.textContent = strings.contactTeam;
+    contactButton.textContent = text.contactTeam;
     article.append(contactButton);
-
-    const otherSite = document.querySelector(".lang-switch");
-    if (options.offerSite && otherSite) {
-      const siteLink = document.createElement("a");
-      siteLink.className = "chat-review-link chat-site-link";
-      siteLink.href = otherSite.href;
-      siteLink.hreflang = lang;
-      siteLink.textContent = strings.siteInOtherLanguage;
-      article.append(siteLink);
-    }
   }
 
-  chatLog.append(article);
-  chatLog.scrollTop = chatLog.scrollHeight;
+  chatLog.insertBefore(article, chatSuggestions);
+  return article;
 }
 
-let siteOffered = false;
+// Visitors can only pick from the questions the chat has answers for; there is no text box.
+function askChatQuestion(button) {
+  const answer = text.faq[button.dataset.chatTopic];
+  if (!answer || !chatLog || !chatSuggestions) return;
+  const link = button.dataset.linkHref ? { href: button.dataset.linkHref, label: button.dataset.linkLabel } : null;
+  const question = appendChatMessage(button.textContent.trim(), "user");
+  appendChatMessage(answer, "bot", link);
 
-function submitChatQuestion(question, { keepKeyboard = true } = {}) {
-  const cleanQuestion = question.trim();
-  if (!cleanQuestion) return;
-  const lang = detectLanguage(cleanQuestion);
-  chatLang = lang;
-  const topic = findTopic(normalizeQuestion(cleanQuestion), lang);
-  const offerSite = lang !== pageLang && !siteOffered;
-  if (offerSite) siteOffered = true;
+  // Hide the question just asked; once every question was asked, show them all again.
+  button.hidden = true;
+  const questions = Array.from(chatSuggestions.querySelectorAll("[data-chat-topic]"));
+  if (questions.every((item) => item.hidden)) questions.forEach((item) => (item.hidden = false));
+  if (chatMore) chatMore.hidden = false;
+  const nextQuestion = questions.find((item) => !item.hidden);
+  if (nextQuestion) nextQuestion.focus({ preventScroll: true });
 
-  appendChatMessage(cleanQuestion, "user", { lang });
-  appendChatMessage(i18n[lang].faq[topic], "bot", { lang, reviewLink: topic === "reviews", offerSite });
-  if (chatSuggestions) chatSuggestions.hidden = true;
-  if (chatInput) chatInput.value = "";
-  // Tapping a suggestion on a phone should not pop the keyboard open.
-  if (chatInput && (keepKeyboard || !touchScreen.matches)) chatInput.focus();
+  // Bring the question to the top so the answer is read first, with the other questions under it.
+  chatLog.scrollTop += question.getBoundingClientRect().top - chatLog.getBoundingClientRect().top - 14;
 }
 
 if (chatToggle) chatToggle.addEventListener("click", openChat);
 if (chatClose) chatClose.addEventListener("click", closeChat);
 
-if (chatForm && chatInput) {
-  chatForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    submitChatQuestion(chatInput.value);
-  });
-  // Keep the input focused when the send button is tapped, so the phone keyboard stays open.
-  const sendButton = chatForm.querySelector('button[type="submit"]');
-  if (sendButton) sendButton.addEventListener("mousedown", (event) => event.preventDefault());
-}
-
 if (chatLog) {
   chatLog.addEventListener("click", (event) => {
-    const questionButton = event.target.closest("[data-chat-question]");
-    if (questionButton) submitChatQuestion(questionButton.dataset.chatQuestion, { keepKeyboard: false });
+    const questionButton = event.target.closest("[data-chat-topic]");
+    if (questionButton) askChatQuestion(questionButton);
     if (event.target.closest("[data-chat-contact]")) openContactModal();
+    // A link to another part of this site closes the chat so the page is visible.
+    if (event.target.closest("a.chat-link:not([target])")) closeChat();
   });
 }
 

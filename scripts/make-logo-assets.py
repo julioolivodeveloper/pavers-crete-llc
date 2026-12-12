@@ -9,9 +9,11 @@ The source is the client's logo on a black background (1448 x 1086). It writes:
     dist/assets/logo-full.webp     full logo with a transparent background, for the dark footer
     dist/assets/logo.jpg           full logo on black, for structured data
     dist/favicon.ico, dist/apple-touch-icon.png, dist/assets/icons/icon-*.png
-                                   the diamond from the logo, without the name band
+                                   the full logo on a black square, sized to fit inside a
+                                   circle because Google shows the icon round in its results
 """
 
+import math
 import sys
 from pathlib import Path
 
@@ -22,10 +24,7 @@ DIST = ROOT / "dist"
 
 # Regions of the 1448 x 1086 source, in pixels.
 FULL_LOGO = (40, 180, 1410, 890)  # everything drawn, with a little black around it
-DIAMOND_TOP = (470, 190, 1010, 401)  # the two peaks above the name band
-DIAMOND_BOTTOM = (570, 705, 935, 880)  # the point below the name band
-BOTTOM_OFFSET_X = 86  # lines the bottom point up with the center of the peaks
-DIAMOND_GAP = 34
+ICON_FILL = 0.97  # share of the icon's circle the logo reaches, leaving a hair of black
 
 
 def transparent(image: Image.Image) -> Image.Image:
@@ -63,18 +62,23 @@ def transparent(image: Image.Image) -> Image.Image:
     return out
 
 
-def diamond_mark(source: Image.Image) -> Image.Image:
-    """The diamond from the logo with the name band taken out, centered on a black square."""
-    top = source.crop(DIAMOND_TOP)
-    bottom = source.crop(DIAMOND_BOTTOM)
-    width = top.width
-    height = top.height + DIAMOND_GAP + bottom.height
-    mark = Image.new("RGB", (width, height), (0, 0, 0))
-    mark.paste(top, (0, 0))
-    mark.paste(bottom, (BOTTOM_OFFSET_X, top.height + DIAMOND_GAP))
-    side = int(max(width, height) * 1.2)
-    square = Image.new("RGB", (side, side), (0, 0, 0))
-    square.paste(mark, ((side - width) // 2, (side - height) // 2 + 6))
+def icon_square(source: Image.Image) -> Image.Image:
+    """The full logo centered on a black square, small enough to fit the circle inside it."""
+    drawn = source.convert("L").point(lambda value: 255 if value > 45 else 0)
+    left, top, right, bottom = drawn.getbbox()
+    cx, cy = (left + right) / 2, (top + bottom) / 2
+    # The farthest drawn pixel from the center sets the radius, so the ends of the
+    # horizontal lines survive a round crop. Every other pixel is enough to measure it.
+    pixels = drawn.load()
+    radius = max(
+        math.hypot(x - cx, y - cy)
+        for y in range(top, bottom, 2)
+        for x in range(left, right, 2)
+        if pixels[x, y]
+    )
+    half = math.ceil(radius / ICON_FILL)
+    square = Image.new("RGB", (2 * half, 2 * half), (0, 0, 0))
+    square.paste(source, (round(half - cx), round(half - cy)))
     return square
 
 
@@ -98,11 +102,11 @@ def main() -> None:
     padded.paste(full, (60, 60))
     padded.resize((1200, round(padded.height * 1200 / padded.width)), Image.LANCZOS).save(assets / "logo.jpg", "JPEG", quality=88, optimize=True, progressive=True)
 
-    mark = diamond_mark(source)
+    mark = icon_square(source)
     for size in (96, 192, 512):
         mark.resize((size, size), Image.LANCZOS).save(assets / "icons" / f"icon-{size}.png", optimize=True)
     mark.resize((180, 180), Image.LANCZOS).save(DIST / "apple-touch-icon.png", optimize=True)
-    mark.resize((48, 48), Image.LANCZOS).save(DIST / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
+    mark.resize((192, 192), Image.LANCZOS).save(DIST / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
 
     print("Logo files written to dist/assets, dist/favicon.ico, and dist/apple-touch-icon.png")
 

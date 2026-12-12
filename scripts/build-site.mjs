@@ -25,6 +25,15 @@ const ASSET_VERSION = createHash("sha256")
   .update(await readFile(path.join(dist, "script.js")))
   .digest("hex")
   .slice(0, 10);
+// The icon URLs carry a hash of the icons too, so Google and browsers fetch a new logo
+// instead of keeping the icon they saved before.
+const ICON_VERSION = createHash("sha256")
+  .update(await readFile(path.join(dist, "favicon.ico")))
+  .update(await readFile(path.join(dist, "apple-touch-icon.png")))
+  .update(await readFile(path.join(dist, "assets", "icons", "icon-192.png")))
+  .update(await readFile(path.join(dist, "assets", "icons", "icon-512.png")))
+  .digest("hex")
+  .slice(0, 10);
 const PREVIEW_COUNT = 9;
 const LANGS = ["en", "es"];
 
@@ -213,9 +222,9 @@ function headTags(ctx, { title, description, imageRef, imageAlt, ogType = "websi
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
-    <link rel="icon" href="${ctx.root}favicon.ico" sizes="48x48" />
-    <link rel="icon" href="${ctx.root}assets/icons/icon-192.png" type="image/png" sizes="192x192" />
-    <link rel="apple-touch-icon" href="${ctx.root}apple-touch-icon.png" />
+    <link rel="icon" href="${ctx.root}favicon.ico?v=${ICON_VERSION}" sizes="48x48" />
+    <link rel="icon" href="${ctx.root}assets/icons/icon-192.png?v=${ICON_VERSION}" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="${ctx.root}apple-touch-icon.png?v=${ICON_VERSION}" />
     <link rel="manifest" href="${ctx.root}site.webmanifest" />${preloadImage ? `\n    <link rel="preload" as="image" href="${ctx.root}${preloadImage}" fetchpriority="high" />` : ""}
     <link rel="stylesheet" href="${ctx.root}styles.css?v=${ASSET_VERSION}" />
     <script>document.documentElement.classList.add("js");</script>${extra}`;
@@ -1619,7 +1628,7 @@ function renderNotFound() {
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
-    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.ico?v=${ICON_VERSION}" sizes="48x48" />
     <link rel="stylesheet" href="/styles.css?v=${ASSET_VERSION}" />
   </head>
   <body class="not-found-page">
@@ -1653,8 +1662,8 @@ const webManifest = () =>
       background_color: "#fffdf8",
       theme_color: "#162334",
       icons: [
-        { src: "/assets/icons/icon-192.png", sizes: "192x192", type: "image/png" },
-        { src: "/assets/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+        { src: `/assets/icons/icon-192.png?v=${ICON_VERSION}`, sizes: "192x192", type: "image/png" },
+        { src: `/assets/icons/icon-512.png?v=${ICON_VERSION}`, sizes: "512x512", type: "image/png" },
       ],
     },
     null,
